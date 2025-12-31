@@ -1,0 +1,277 @@
+{
+  "id": "crotchet-and-style-roodepoort",
+  "service": "Crotchet & Style",
+  "serviceSlug": "crotchet-and-style",
+  "location": "Roodepoort",
+  "locationSlug": "roodepoort",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Crochet & Style Roodepoort - King Tea | Complete Loc Service R300",
+  "metaDescription": "Professional crochet and styling in Roodepoort from R300. King Tea at Cosmo City - expert crochet maintenance plus creative styling in 2.5 hours. Book now!",
+  "heroHeadline": "Crochet & Style Dreadlock Service in Roodepoort",
+  "heroSubheadline": "King Tea Dreadlocks - Premium Crochet Maintenance + Beautiful Styling R300",
+
+  "description": "Experience the ultimate in dreadlock care with King Tea Dreadlocks' Crochet & Style service in Roodepoort! Located at 2 Chisnau Crescent, Cosmo City, we combine professional crochet maintenance with artistic styling to give you the complete package - tight, well-maintained locs beautifully styled for any occasion. With over 10 years serving the Roodepoort community, we deliver exceptional results that exceed expectations.\n\nOur Crochet & Style service is perfect for those who want their locs to look absolutely stunning. We begin with thorough crochet work - using specialized hooks to tighten new growth, address frizz, reinforce loose areas, and create that polished, mature appearance. Then we take it further with creative styling that showcases your locs beautifully - from elegant updos to trendy half-up styles, braided designs, and more.\n\nThis 2.5-hour premium service at our Cosmo City location gives you both structural maintenance and aesthetic beauty. The crochet technique creates exceptionally tight, neat locs that hold styles beautifully, making it the perfect foundation for stunning styling. Whether you need to look professional for work, elegant for a special event, or just want to feel amazing, this service delivers.\n\nServing Roodepoort, Cosmo City, Honeydew, Florida, and surrounding western Johannesburg areas, we understand that your locs are both a commitment and a statement. At R300 for comprehensive crochet maintenance plus creative styling, you get exceptional value and walk out feeling confident, beautiful, and ready to take on the world with your perfectly maintained and styled dreadlocks.",
+
+  "shortDescription": "Professional crochet and styling service in Roodepoort for R300. King Tea Dreadlocks at Cosmo City combines expert crochet maintenance with creative styling in 2.5 hours. Tight, beautiful locs ready for anything. Over 10 years of loc artistry!",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R400",
+    "currency": "ZAR",
+    "pricingNote": "R300 includes crochet maintenance plus styling. Complex or elaborate styles may incur additional fee. Consultation provided."
+  },
+
+  "duration": "2.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments highly recommended, especially for events.",
+
+  "benefits": [
+    "Complete crochet maintenance and creative styling",
+    "Exceptionally tight, neat locs",
+    "Beautiful styles that last for days",
+    "Perfect for special occasions and events",
+    "Professional appearance for work settings",
+    "Expert crochet technique with artistic flair",
+    "Save time with combined service",
+    "Great value at R300 for premium service",
+    "Local Roodepoort expertise at Cosmo City",
+    "Over 10 years of crochet and styling mastery"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Comprehensive Consultation",
+      "description": "We discuss your maintenance needs and desired style, assess your loc condition, and plan both the crochet work and styling approach. Bring reference photos if you have a specific style in mind."
+    },
+    {
+      "step": 2,
+      "title": "Detailed Crochet Maintenance",
+      "description": "Using specialized crochet hooks, we work methodically through each loc - tightening new growth, addressing loose areas, eliminating frizz, and creating tight, uniform dreadlocks throughout."
+    },
+    {
+      "step": 3,
+      "title": "Root, Body, and Tip Refinement",
+      "description": "Special attention to roots (for tightness), body (for uniformity), and tips (for rounded, sealed ends). This creates a polished foundation perfect for styling."
+    },
+    {
+      "step": 4,
+      "title": "Creative Style Application",
+      "description": "With your locs freshly crocheted and tight, we create your chosen style - whether elegant updo, braided design, ponytail, or other creative arrangement that showcases your beautiful locs."
+    },
+    {
+      "step": 5,
+      "title": "Style Securing and Finishing",
+      "description": "Your style is properly secured using loc-safe techniques and accessories. We ensure it's comfortable, beautiful, and will last for days with proper care."
+    },
+    {
+      "step": 6,
+      "title": "Final Review and Care Instructions",
+      "description": "Complete satisfaction check and detailed aftercare instructions for both the crochet work and your styled locs. You'll know how to maintain both aspects until your next visit."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Discussion about maintenance needs and styling goals. We'll recommend styles that work beautifully with your loc length and the crochet technique.",
+    "preparation": "Come with dry locs. Wear comfortable clothing for the 2.5-hour session. Bring any accessories you'd like incorporated into your style.",
+    "duringService": "You'll feel the pulling sensation of crochet work followed by gentle styling manipulation. The process should be comfortable overall with periodic position changes.",
+    "aftercare": "Your locs will be exceptionally tight, neat, and beautifully styled. Follow care instructions to maintain both the tightness and the style for maximum longevity."
+  },
+
+  "qualifications": [
+    "10+ years crochet and styling specialization",
+    "Expert in crochet hook techniques",
+    "Trained in diverse loc styling methods",
+    "Knowledge of protective styling for crocheted locs",
+    "Trusted Roodepoort community artist"
+  ],
+
+  "yearsExperience": "10+ years specializing in crochet dreadlocks and styling",
+  "guarantees": [
+    "Professional crochet technique and creative styling",
+    "Tight, durable locs with beautiful styles",
+    "Protective methods that preserve loc health",
+    "Complete customer satisfaction",
+    "Local Roodepoort excellence and artistry"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful crochet and styled dreadlocks at King Tea Roodepoort",
+      "caption": "Crochet & Style Service - King Tea, Cosmo City, Roodepoort"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Styled crocheted dreadlocks in elegant updo",
+        "caption": "Crochet maintenance meets creative styling"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional crochet and styling process",
+        "caption": "Expert technique for stunning results"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautiful crocheted and styled locs",
+        "caption": "Tight locs, beautiful styles - King Tea expertise"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Perfectly maintained and styled dreadlocks",
+        "caption": "Premium loc care - Roodepoort's best"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Crochet & Style Service?",
+    "The Perfect Combination: Maintenance Meets Artistry",
+    "Popular Crochet Loc Styling Options in Roodepoort",
+    "How Crochet Creates the Best Foundation for Styling",
+    "Serving Roodepoort with Premium Loc Care",
+    "Crochet & Style FAQs",
+    "Book Your R300 Crochet & Style in Roodepoort"
+  ],
+
+  "faq": [
+    {
+      "question": "Why combine crochet with styling instead of getting them separately?",
+      "answer": "Combining crochet and styling in one service saves you time and money! The crochet work creates exceptionally tight, uniform locs that hold styles better and longer. By styling immediately after crocheting, we take advantage of that fresh tightness for maximum style longevity. You get both maintenance and beauty in one 2.5-hour session at our Cosmo City location, versus separate appointments. Plus, freshly crocheted locs style more beautifully than locs needing maintenance."
+    },
+    {
+      "question": "Will the crochet work damage my locs before styling?",
+      "answer": "No! Professional crochet work at King Tea strengthens your locs, not damages them. We use proper tension and technique to create tight, durable locs that are in optimal condition for styling. The crochet work actually makes styling safer because the locs are more structurally sound. We never over-crochet or use excessive tension. Our 10+ years of experience ensures your locs are both well-maintained and beautifully styled without any damage."
+    },
+    {
+      "question": "How long will my style last after the crochet & style service?",
+      "answer": "Styles on freshly crocheted locs typically last longer than on locs needing maintenance. Simple styles like buns or ponytails can last 5-10 days with proper care. More elaborate styles may last 3-7 days. The tight structure from crocheting helps hold styles better. We provide detailed care instructions to maximize style longevity. The crochet maintenance itself lasts 4-8 weeks as normal, so you can re-style at home between professional styling sessions."
+    },
+    {
+      "question": "What styles work best with freshly crocheted locs?",
+      "answer": "Freshly crocheted locs are perfect for almost any style! Popular options include high buns, low buns, braided updos using your locs, ponytails, half-up styles, twisted crowns, side-swept looks, and intricate designs. The tight structure from crocheting allows for more elaborate styles that hold beautifully. During consultation at our Roodepoort location, we'll recommend styles based on your loc length, the occasion, and your preferences."
+    },
+    {
+      "question": "Can I get crochet & style if my locs are quite mature?",
+      "answer": "Absolutely! Crochet & Style works for locs at any stage - from relatively new (3+ months) to decade-old mature locs. Mature locs benefit from periodic crochet maintenance to tighten any loose areas and refresh their appearance. The combination with styling is perfect for special occasions or when you want to look extra polished. We'll adjust the crochet technique based on your loc maturity at King Tea."
+    },
+    {
+      "question": "Is R300 a good value compared to separate services?",
+      "answer": "Yes, it's excellent value! If you booked crochet maintenance (R250) and styling separately (which would be R100-150), you'd pay R350-400 total. Our combined service at R300 saves you money while also saving time with one appointment instead of two. Plus, you get the benefit of styling on freshly crocheted locs, which looks better and lasts longer. It's our premium offering at competitive pricing for the Roodepoort community."
+    },
+    {
+      "question": "Should I wash my locs before the crochet & style service?",
+      "answer": "You can, but we also offer our R50 wash service which can be combined for a complete pampering experience. Many clients do Wash + Crochet & Style as the ultimate loc care session. If you wash at home, ensure locs are completely dry before your appointment. Clean locs are easier to crochet and style, and the results look even better. We can discuss the best approach during your consultation at our Cosmo City location."
+    }
+  ],
+
+  "keywords": [
+    "crochet and style",
+    "loc styling with crochet",
+    "dreadlock crochet styling",
+    "professional loc styling",
+    "crochet updo",
+    "styled crocheted locs",
+    "loc maintenance and styling"
+  ],
+
+  "localKeywords": [
+    "crochet and style Roodepoort",
+    "loc styling Roodepoort",
+    "Cosmo City crochet styling",
+    "dreadlock styling Roodepoort",
+    "crochet locs Roodepoort",
+    "loc specialist Roodepoort",
+    "King Tea Dreadlocks Roodepoort"
+  ],
+
+  "serviceArea": "Roodepoort, Cosmo City, Honeydew, Florida, Northgate, Randburg, Constantia Kloof",
+  "nearbyLandmarks": [
+    "Cosmo City Shopping Centre",
+    "Clearwater Mall",
+    "Northgate Shopping Centre",
+    "Johannesburg Botanical Garden",
+    "Florida Lake"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet & Style - R300",
+  "ctaSecondary": "WhatsApp for Style Consultation",
+
+  "testimonials": [
+    {
+      "name": "Nomvula D.",
+      "location": "Cosmo City, Roodepoort",
+      "text": "Got the crochet and style service for my sister's wedding and I looked stunning! My locs were so tight and the updo was gorgeous. Everyone asked where I got them done. King Tea is the best!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    },
+    {
+      "name": "Mandla R.",
+      "location": "Honeydew",
+      "text": "This service is worth every cent. My locs are always tight and neat, and the styling options are endless. King Tea's team in Roodepoort really knows their craft. Been a client for 3 years!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "twist-and-style",
+    "invisible-locks"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin or silk scarf to protect your style and crochet work",
+    "Avoid washing for 5-7 days after crochet work",
+    "Limit manipulation of your styled locs",
+    "Refresh style gently as needed without disturbing crochet work",
+    "Keep scalp moisturized if needed with light oil",
+    "Remove styling accessories before bed if applicable",
+    "Schedule next crochet maintenance in 4-8 weeks"
+  ],
+
+  "contraindications": [
+    "Severe scalp conditions or active infections",
+    "Extremely damaged or breaking locs",
+    "Very recent chemical treatments"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations, 48 hours for events",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Perfect for all seasons and occasions! Crochet creates durable locs that style beautifully year-round in Roodepoort's climate. Popular for summer weddings and events.",
+  "specialOffers": "Ask about our Wash + Crochet & Style combo - the ultimate loc pampering package!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Crochet and Style Dreadlock Service",
+    "description": "Professional crochet maintenance and creative styling in Roodepoort. Complete crochet and style service for R300 in 2.5 hours at Cosmo City.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Chisnau Crescent, Cosmo City",
+        "addressLocality": "Roodepoort",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "+27747903768"
+    },
+    "areaServed": "Roodepoort, Cosmo City, Honeydew, Florida, and Western Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

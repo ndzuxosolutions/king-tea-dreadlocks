@@ -1,0 +1,262 @@
+{
+  "id": "dreadlock-wash-boksburg",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Boksburg",
+  "locationSlug": "boksburg",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Boksburg - Fresh, Clean Locs R50 | King Tea",
+  "metaDescription": "Professional dreadlock wash in Boksburg from R50. Expert loc cleansing in 30 minutes. Residue-free products, scalp massage included. Call King Tea 074 790 3768!",
+  "heroHeadline": "Professional Dreadlock Wash Service in Boksburg",
+  "heroSubheadline": "Keep Your Locs Fresh, Clean & Healthy - Only R50 for 30 Minutes",
+
+  "description": "Maintaining clean and healthy dreadlocks is essential for their longevity and appearance. At King Tea Dreadlocks, we bring professional loc washing services to Boksburg residents who value their dreadlocks. Our specialized washing technique thoroughly cleanses your locs without causing damage, loosening, or unraveling.\n\nBoksburg is a vibrant East Rand community where maintaining professional appearances matters. Whether you're working in the industrial sector, running a business, or simply taking pride in your locs, our washing service ensures your dreadlocks always look and feel their best. We understand the unique needs of dreadlocks and use specialized techniques to remove buildup, dirt, and product residue while preserving the integrity of your locs.\n\nUnlike regular hair washing, dreadlock cleansing requires specific methods to prevent unraveling and maintain the tight, mature structure you've worked hard to achieve. We use gentle, residue-free shampoos specifically formulated for dreadlocks that won't leave behind wax or buildup. Our washing process includes a relaxing scalp massage to promote healthy hair growth and circulation, ensuring your scalp remains clean and free from dandruff or itchiness.\n\nServing Boksburg and the greater East Rand area, King Tea Dreadlocks has built a reputation over 10+ years for exceptional loc care. Whether you're maintaining established locs or caring for newer dreadlocks, our washing service is an essential part of your loc care routine. Regular professional washing (recommended monthly to bi-monthly) helps prevent odor, removes environmental pollutants from Boksburg's urban environment, and keeps your locs looking fresh and professional.",
+
+  "shortDescription": "Expert dreadlock washing in Boksburg for just R50. Professional cleansing in 30 minutes using residue-free products. Keep your locs fresh, clean, and healthy without damage. Scalp massage included. 10+ years experience. Call 074 790 3768 today!",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Additional services may incur extra charges."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, flexible appointment times. Call 074 790 3768 to book.",
+
+  "benefits": [
+    "Removes buildup and residue without damaging locs",
+    "Prevents odor and keeps Boksburg locs fresh",
+    "Promotes healthy scalp and hair growth",
+    "Uses residue-free, loc-safe shampoo",
+    "Includes relaxing scalp massage",
+    "Maintains loc structure and tightness",
+    "Affordable at only R50",
+    "Quick 30-minute service perfect for busy Boksburg schedules",
+    "10+ years dreadlock expertise"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We begin by examining your locs to identify any specific needs, buildup areas, or scalp concerns. This helps us tailor the washing process to your individual requirements and ensure optimal results for your Boksburg lifestyle."
+    },
+    {
+      "step": 2,
+      "title": "Pre-Wash Preparation",
+      "description": "Your locs are carefully sectioned and prepared for washing. We check for any areas requiring special attention and ensure all locs are accessible for thorough cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Gentle Shampooing",
+      "description": "Using residue-free, loc-safe shampoo, we carefully wash each section of your dreadlocks. The shampoo penetrates deep into the locs to remove dirt, oil, and buildup while maintaining their structure."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage",
+      "description": "We perform a relaxing scalp massage to promote circulation, stimulate hair growth, and ensure your scalp is thoroughly cleansed and free from flakes or irritation."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Your locs are rinsed completely to remove all shampoo and loosened debris. We ensure no residue remains, as this is crucial for maintaining healthy, clean dreadlocks."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Aftercare Advice",
+      "description": "Locs are gently squeezed to remove excess water. We provide aftercare advice to help you maintain cleanliness between professional washes in Boksburg's climate."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of your loc condition and any specific concerns about your scalp or dreadlocks.",
+    "preparation": "Your hair will be sectioned for easy access. Wear comfortable clothing as you'll be seated for about 30 minutes.",
+    "duringService": "Relaxing experience with gentle handling of your locs. You may feel slight pulling during sectioning but the process should be comfortable.",
+    "aftercare": "Your locs will feel lighter and fresher. Allow adequate air drying time (4-8 hours depending on thickness). Avoid heavy products immediately after washing."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Trained in multiple loc maintenance techniques",
+    "Expert in all hair types and textures",
+    "Knowledge of loc-safe products"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling to prevent loc damage",
+    "Residue-free shampooing",
+    "Satisfaction guaranteed",
+    "Professional service every time"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1673388695194-916bc5020ddf?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Boksburg",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Boksburg"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautiful clean dreadlocks after professional wash",
+        "caption": "Fresh, clean locs after King Tea service"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1664870883201-1e83ac35e3eb?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock scalp massage during wash",
+        "caption": "Relaxing scalp massage included"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Healthy maintained dreadlocks",
+        "caption": "Healthy locs with regular professional washing"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Professional Dreadlock Washing Matters in Boksburg",
+    "Our Loc-Safe Washing Process",
+    "Benefits of Regular Dreadlock Maintenance",
+    "What Makes King Tea Different in Boksburg",
+    "Dreadlock Washing FAQs for Boksburg Residents",
+    "Book Your Dreadlock Wash in Boksburg Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks professionally washed in Boksburg?",
+      "answer": "We recommend professional washing every 4-6 weeks, depending on your lifestyle and activity level. If you work in Boksburg's industrial areas, exercise frequently, or deal with East Rand pollution, you may benefit from monthly washes. Regular professional washing prevents buildup and odor while maintaining loc health. Between professional washes, you can rinse with water, but avoid over-washing which can weaken new locs."
+    },
+    {
+      "question": "Will washing my dreadlocks cause them to unravel?",
+      "answer": "No, not when done professionally by King Tea Dreadlocks. Our expert technique and loc-safe products are specifically designed to cleanse without loosening your dreadlocks. We use gentle squeezing motions rather than rubbing, and our residue-free shampoo won't create slippage. Mature locs (6+ months old) are quite stable during washing. For newer locs, we take extra care to maintain their structure while still providing thorough cleansing."
+    },
+    {
+      "question": "What products do you use for dreadlock washing?",
+      "answer": "We use premium, residue-free shampoos specifically formulated for dreadlocks. These products contain no wax, heavy oils, or conditioning agents that could create buildup inside your locs. Our shampoos are pH-balanced to cleanse effectively while maintaining scalp health. We avoid products with silicones, sulfates, or heavy fragrances that can accumulate over time and cause loc problems."
+    },
+    {
+      "question": "Can you wash dreadlocks of any age or type?",
+      "answer": "Yes! We wash dreadlocks at all stages - from brand new starter locs to decade-old mature locs. We also work with all installation methods including twist, crochet, interlocking, freeform, and sisterlocks/microlocs. Our technique adjusts based on your loc age, hair texture, and specific needs. Even if you have loc extensions or colored locs, we can safely wash them."
+    },
+    {
+      "question": "How do I book a dreadlock wash appointment in Boksburg?",
+      "answer": "Simply call or WhatsApp King Tea Dreadlocks at 074 790 3768. We serve Boksburg and the entire East Rand area with flexible appointment times Monday to Saturday. Our 30-minute service fits easily into your busy Boksburg schedule, and at only R50, it's an affordable investment in your loc health."
+    },
+    {
+      "question": "Do you offer dreadlock washing for all hair types?",
+      "answer": "Absolutely! We specialize in washing dreadlocks on all hair types - African, Caucasian, Asian, and mixed textures. Different hair types form locs differently and have unique washing needs. Our 10+ years experience means we understand how to care for every hair texture while maintaining loc integrity and promoting scalp health for all Boksburg residents."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional dreadlock care",
+    "loc cleansing",
+    "dreadlock maintenance",
+    "residue-free shampoo",
+    "loc scalp care"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Boksburg",
+    "loc care Boksburg",
+    "Boksburg dreadlock specialist",
+    "East Rand dreadlock wash",
+    "dreadlocks Boksburg",
+    "Boksburg loc maintenance",
+    "King Tea Dreadlocks Boksburg"
+  ],
+
+  "serviceArea": "Boksburg, Benoni, Brakpan, Germiston, Kempton Park, East Rand",
+  "nearbyLandmarks": [
+    "East Rand Mall",
+    "Boksburg Lake",
+    "Carnival City",
+    "Boksburg Stadium",
+    "OR Tambo Airport"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Dreadlock Wash - R50",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {
+      "name": "Thabo M.",
+      "location": "Boksburg",
+      "text": "Best loc wash in the East Rand! My dreads feel so fresh and clean. King Tea knows exactly how to handle locs without damage. Great value for R50!",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "Lerato K.",
+      "location": "Benoni",
+      "text": "I drive from Benoni to Boksburg for King Tea's service. No damage, no loosening, just perfectly clean healthy dreadlocks. Highly recommended!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely before sleeping (4-12 hours depending on thickness)",
+    "Sit in sunlight or use a fan to speed drying if needed",
+    "Avoid applying heavy products immediately after washing",
+    "Don't re-twist or palm roll for at least 24 hours",
+    "Keep locs loose and separated while drying to prevent mildew",
+    "Schedule your next professional wash in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections (seek medical treatment first)",
+    "Severe scalp sensitivity or open wounds",
+    "Brand new locs (less than 1 week old) - consult first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "In Gauteng's dry winter months (May-August), you may need more frequent washing to address dry scalp. In summer (November-February), increased sweating may require more regular maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Expert dreadlock washing service in Boksburg using residue-free products. Includes scalp massage and thorough cleansing for healthy locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Boksburg",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Boksburg and East Rand",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

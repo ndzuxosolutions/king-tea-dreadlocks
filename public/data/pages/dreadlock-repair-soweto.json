@@ -1,0 +1,277 @@
+{
+  "id": "dreadlock-repair-soweto",
+  "service": "Dread Repair",
+  "serviceSlug": "dreadlock-repair",
+  "location": "Soweto",
+  "locationSlug": "soweto",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Repair Soweto - Fix Damaged Locs R300 | King Tea",
+  "metaDescription": "Professional dreadlock repair in Soweto from R300. Fix thin, breaking, or damaged locs in 2 hours. Expert repair techniques. Serving Soweto. Book 074 790 3768!",
+
+  "heroHeadline": "Expert Dreadlock Repair Service in Soweto",
+  "heroSubheadline": "Restore Your Damaged Locs - R300 for 2 Hours of Professional Repair",
+
+  "description": "Are your dreadlocks thinning, breaking, or damaged? Don't give up on your locs! At King Tea Dreadlocks, we specialize in professional dreadlock repair services for Soweto residents who want to save and restore their beloved locs rather than starting over.\n\nDreadlock damage can happen for many reasons - excessive tension, improper maintenance, breakage, thinning roots, loose sections, or even accidental damage. Our expert repair techniques can address most loc problems, restoring strength, thickness, and health to your dreadlocks. Whether you have one problematic loc or multiple areas needing attention, we have the skills and experience to help.\n\nWith over 10 years of dreadlock expertise, we use various repair methods depending on your specific issue. For thin locs, we can combine them with adjacent locs or add extensions. For loose, unraveling sections, we use crochet techniques to re-tighten and restructure. For broken locs, we can reattach, splice, or rebuild them. Each repair is customized to your unique situation.\n\nServing Soweto and greater Johannesburg, we understand how important your locs are to your identity and journey. Our R300 repair service focuses on preserving your locs while addressing damage comprehensively. We don't just patch problems - we repair them properly so they stay strong and healthy going forward. Whether your damage came from over-maintenance, under-maintenance, or accidents, we can help restore your locs to health.",
+
+  "shortDescription": "Professional dreadlock repair in Soweto for R300. Fix thin, breaking, loose, or damaged locs in 2 hours. Expert techniques restore loc health and strength. Save your locs rather than starting over. Book King Tea Dreadlocks - 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R500",
+    "currency": "ZAR",
+    "pricingNote": "Price depends on extent of damage. Minor repairs R300, extensive repairs may cost more."
+  },
+
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments required for assessment.",
+
+  "benefits": [
+    "Save your locs rather than starting over",
+    "Expert repair of thin, broken, or damaged locs",
+    "Multiple repair techniques available",
+    "Restores loc strength and health",
+    "Addresses root thinning and breakage",
+    "Can combine locs or add extensions",
+    "Professional crochet repair method",
+    "Honest assessment and recommendations",
+    "Comprehensive aftercare guidance"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Comprehensive Damage Assessment",
+      "description": "We thoroughly examine your locs to identify all problem areas - thinning, breakage, loosening, weak spots. We determine the cause of damage and assess what can be repaired versus what might need to be replaced or combined."
+    },
+    {
+      "step": 2,
+      "title": "Repair Planning & Consultation",
+      "description": "We explain what we found, recommend the best repair approach for each problem area, and provide honest advice about expected outcomes. We'll discuss whether to combine thin locs, add extensions, crochet tighten, or use other techniques."
+    },
+    {
+      "step": 3,
+      "title": "Targeted Repair Work",
+      "description": "Using appropriate techniques for each problem, we repair your locs. This might include crocheting loose sections, combining thin locs, reattaching broken sections, reinforcing weak areas, or adding hair to rebuild thickness."
+    },
+    {
+      "step": 4,
+      "title": "Strengthening & Restructuring",
+      "description": "We strengthen repaired areas using crochet hook technique to interlock and tighten the hair structure. This ensures repairs are durable and will withstand normal wear and maintenance going forward."
+    },
+    {
+      "step": 5,
+      "title": "Overall Refinement",
+      "description": "Beyond just damaged areas, we tighten and refine your entire loc set to ensure uniform appearance. Repaired locs are blended to match surrounding locs as closely as possible."
+    },
+    {
+      "step": 6,
+      "title": "Prevention Education",
+      "description": "We identify what caused the damage and educate you on how to prevent future problems. You'll learn proper maintenance techniques, appropriate tension, and warning signs to watch for."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Honest assessment of what can be repaired. We'll never promise miracles but we can save most locs with appropriate techniques.",
+    "preparation": "Come with clean, dry locs if possible. Be prepared for an honest discussion about your loc health and care practices.",
+    "duringService": "Repair work can involve significant manipulation and crochet work. You'll feel tension but it shouldn't be painful. The process takes patience.",
+    "aftercare": "Repaired locs will be stronger but need gentle care initially. Follow our specific aftercare instructions carefully to ensure repairs hold."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in loc repair techniques",
+    "Advanced crochet hook skills",
+    "Knowledge of loc damage causes and prevention",
+    "Experience with all repair scenarios"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Honest assessment of repairability",
+    "Professional repair techniques",
+    "Durable, long-lasting repairs",
+    "Education to prevent future damage",
+    "Satisfaction with repair results"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock repair service in Soweto",
+      "caption": "Expert Loc Repair - King Tea Dreadlocks Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Healthy repaired dreadlocks",
+        "caption": "Restored locs, healthy and strong"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional loc repair work",
+        "caption": "Expert repair techniques"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Well-maintained healthy dreadlocks",
+        "caption": "Strong, healthy locs after repair"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Mature healthy locs",
+        "caption": "Locs restored to full health"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Common Dreadlock Problems We Repair",
+    "Expert Repair Techniques We Use",
+    "The Professional Loc Repair Process",
+    "Preventing Future Dreadlock Damage",
+    "When to Repair vs When to Replace Locs",
+    "Dreadlock Repair FAQs for Soweto Residents",
+    "Book Your Loc Repair Consultation Today"
+  ],
+
+  "faq": [
+    {
+      "question": "What types of dreadlock damage can you repair?",
+      "answer": "We can repair most types of loc damage including: thinning locs (especially at roots), broken or snapped locs, loose or unraveling sections, locs combining unintentionally, weak spots that feel fragile, locs with holes or gaps, and locs damaged by over-twisting or chemical treatments. During assessment, we'll tell you honestly what can be repaired and what might need alternative solutions like combining with adjacent locs or adding extensions."
+    },
+    {
+      "question": "Can you repair locs that are thinning at the roots?",
+      "answer": "Root thinning is one of the most common problems we address. Depending on severity, we can use several approaches: reinforcing the root with crochet technique, combining the thinning loc with an adjacent loc to create one stronger loc, or adding hair extensions to rebuild root thickness. We assess the cause of thinning (usually excessive tension or poor technique) and educate you on preventing further thinning. Many Soweto clients have successfully saved their locs from severe root thinning with our repair techniques."
+    },
+    {
+      "question": "How do you repair a broken dreadlock?",
+      "answer": "For broken locs, we have several techniques depending on where and how it broke. We can reattach broken sections using interlocking methods, splice new hair into the broken area to rebuild it, or crochet the broken ends together to fuse them. If the break is severe and leaves one section very short, we might recommend combining it with a neighboring loc or adding an extension. The repair method depends on the break location, remaining length, and your goals for that loc."
+    },
+    {
+      "question": "Will repaired locs look different from my other locs?",
+      "answer": "Our goal is to make repairs as invisible as possible. In most cases, repaired locs blend well with surrounding locs after a few weeks of settling. Initially, the repaired area might look slightly different in texture or tightness, but as it matures and you continue normal maintenance, it integrates with the rest of the loc. Severe repairs (like combining multiple locs) will be somewhat visible but we work to make them as natural-looking as possible."
+    },
+    {
+      "question": "How long do dreadlock repairs last?",
+      "answer": "When done properly and followed with appropriate care, our repairs are permanent and should last the life of your locs. The key is addressing the cause of the original damage and changing the behavior that led to it. If you continue practices that caused the damage (excessive tension, poor maintenance, harsh treatments), you'll likely see problems again. If you follow our aftercare advice and maintenance recommendations, repaired locs should remain healthy indefinitely."
+    },
+    {
+      "question": "Is R300 enough to repair all my damaged locs?",
+      "answer": "R300 covers minor to moderate repairs affecting a few locs or specific problem areas. If you have extensive damage across many locs, the repair might cost more (R350-R500) depending on the work required. We provide honest pricing during assessment before starting any work. We'll never overcharge - our pricing reflects the actual time and skill needed for your specific repairs. Many Soweto clients find that even R400-R500 to save years-old locs is excellent value compared to starting over."
+    },
+    {
+      "question": "Can you repair locs that were damaged by another stylist?",
+      "answer": "Absolutely. We frequently repair damage caused by inexperienced stylists, DIY attempts gone wrong, or inappropriate techniques. We don't judge - we just focus on fixing the problem. Common issues we see include damage from excessive tension, over-crocheting, improper interlocking, or using the wrong products. Bring your locs to us and we'll assess honestly what can be done to restore them, regardless of how the damage occurred."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock repair",
+    "loc repair",
+    "fix dreadlocks",
+    "thin locs repair",
+    "broken dreadlock",
+    "loc damage",
+    "dreadlock restoration"
+  ],
+
+  "localKeywords": [
+    "dreadlock repair Soweto",
+    "loc repair Soweto",
+    "fix dreadlocks Soweto",
+    "Soweto loctician",
+    "thin locs Soweto",
+    "King Tea Dreadlocks Soweto",
+    "dreadlock repair Johannesburg"
+  ],
+
+  "serviceArea": "Soweto, Diepkloof, Orlando, Meadowlands, Dobsonville, Kliptown, Pimville, surrounding townships",
+  "nearbyLandmarks": [
+    "Baragwanath Hospital",
+    "Soweto Towers",
+    "Vilakazi Street",
+    "FNB Stadium",
+    "Maponya Mall",
+    "Hector Pieterson Museum"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Repair - R300",
+  "ctaSecondary": "WhatsApp for Assessment",
+
+  "testimonials": [
+    {
+      "name": "Siphiwe M.",
+      "location": "Soweto, Orlando West",
+      "text": "My locs were thinning badly at the roots and I thought I'd have to cut them off. King Tea repaired them perfectly! My locs are strong again. I'm so grateful!",
+      "rating": 5,
+      "service": "Dread Repair"
+    },
+    {
+      "name": "Thandi N.",
+      "location": "Soweto, Diepkloof",
+      "text": "Two of my locs broke from over-twisting. King Tea reattached them and now I can't even tell which ones were broken. Excellent repair work!",
+      "rating": 5,
+      "service": "Dread Repair"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "dreadlock-twist",
+    "dreadlock-wash"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing for 2 weeks after repairs to allow them to set",
+    "Be very gentle with repaired locs during maintenance",
+    "Don't over-twist or apply excessive tension",
+    "Sleep with satin/silk scarf to protect repairs",
+    "Watch for warning signs of new damage",
+    "Follow recommended maintenance schedule",
+    "Return for check-up in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Locs damaged beyond repair may need to be cut and restarted",
+    "Active scalp infections (treat first before repair work)",
+    "Chemical damage so severe hair is dissolving"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "Dreadlock damage can worsen if left untreated. Don't wait - address problems as soon as you notice them to prevent more extensive damage requiring more expensive repairs.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Repair Service in Soweto",
+    "description": "Expert repair of damaged, thin, broken, or loose dreadlocks. Restore your locs to health with professional techniques.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Soweto and Greater Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

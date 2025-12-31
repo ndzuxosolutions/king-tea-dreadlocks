@@ -1,0 +1,261 @@
+{
+  "id": "dreadlock-twist-sandton",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Sandton",
+  "locationSlug": "sandton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Sandton - R150 Professional Retwist | King Tea",
+  "metaDescription": "Expert dreadlock twisting in Sandton from R150. Professional 1-hour retwist service to maintain and tighten your locs. Call 074 790 3768 - King Tea Dreadlocks.",
+  "heroHeadline": "Professional Dreadlock Twist Service in Sandton",
+  "heroSubheadline": "Keep Your Locs Tight & Neat - R150 for 1 Hour Expert Twisting",
+
+  "description": "Maintaining well-groomed dreadlocks is essential for Sandton's professional environment. King Tea Dreadlocks offers expert twisting services that keep your locs tight, neat, and looking their absolute best. Whether you're presenting in boardrooms, networking at Sandton City, or making an impression in Africa's business capital, your locs should reflect your commitment to excellence.\n\nOur professional twisting technique goes beyond basic maintenance. With over 10 years of experience, we understand the delicate balance between achieving tight, defined locs and maintaining healthy hair and scalp. Using the palm-rolling and twisting method, we work systematically through your locs to tighten new growth at the roots while preserving the integrity of mature sections.\n\nRegular twisting every 4-6 weeks is recommended for maintaining that polished, professional appearance Sandton demands. New growth can make locs appear loose or unkempt - our expert service addresses this, giving you consistently fresh-looking dreadlocks. We use quality, lightweight products that hold without buildup, ensuring your locs stay clean and healthy between visits.\n\nServing Sandton, Morningside, Rivonia, and surrounding areas, we've become the trusted choice for professionals who refuse to compromise on their loc maintenance. Our 1-hour service is designed for busy schedules - efficient, thorough, and delivering results that last. Book your appointment today at 074 790 3768 and experience the King Tea difference.",
+
+  "shortDescription": "Professional dreadlock twisting in Sandton for R150. Expert 1-hour retwist service maintaining tight, neat locs. Perfect for busy professionals. Quality products, lasting results. Call King Tea Dreadlocks at 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard twist service. Serving Sandton and northern suburbs."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, flexible scheduling. Call 074 790 3768 for appointments.",
+
+  "benefits": [
+    "Maintains tight, professional-looking locs for Sandton's business environment",
+    "Prevents unraveling and promotes healthy loc maturation",
+    "Expert palm-rolling technique perfected over 10+ years",
+    "Quality lightweight products prevent buildup",
+    "Tightens new growth at roots for neat appearance",
+    "Promotes uniform loc development",
+    "Efficient 1-hour service for busy schedules",
+    "Affordable R150 pricing with expert results",
+    "Trusted by Sandton professionals"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Assessment & Consultation",
+      "description": "We examine your locs to assess new growth, identify any problem areas, and discuss your maintenance goals. This ensures personalized service tailored to your needs."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning & Preparation",
+      "description": "Your locs are systematically sectioned for easy access. We prepare each loc for twisting, ensuring we can work efficiently through your entire head."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting",
+      "description": "Using expert palm-rolling and twisting techniques, we tighten new growth at the roots. This is where precision matters most - too tight causes discomfort, too loose looks unkempt."
+    },
+    {
+      "step": 4,
+      "title": "Palm Rolling",
+      "description": "Each loc is palm-rolled to maintain cylindrical shape and encourage proper maturation. This technique has been perfected over years of experience with diverse hair types."
+    },
+    {
+      "step": 5,
+      "title": "Product Application",
+      "description": "We apply lightweight, quality products that hold your twist without creating buildup. The right product makes all the difference in longevity and appearance."
+    },
+    {
+      "step": 6,
+      "title": "Final Inspection & Styling",
+      "description": "We inspect each loc to ensure consistent tightness and appearance. Any necessary adjustments are made before final styling and aftercare guidance."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Quick assessment of loc condition and new growth. We discuss your maintenance schedule and any concerns.",
+    "preparation": "Come with clean, dry locs for best results. Wear comfortable clothing for the 1-hour session.",
+    "duringService": "You'll feel gentle pulling at the roots - this is normal. Communicate immediately if anything feels too tight or uncomfortable.",
+    "aftercare": "Your locs will feel tighter and look neater. Avoid wetting for 24 hours to allow the twist to set properly. Some scalp tenderness is normal for 1-2 days."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in palm-rolling and twisting techniques",
+    "Trained in all hair types and textures",
+    "Trusted by Sandton business professionals"
+  ],
+
+  "yearsExperience": "10+ years specializing in professional dreadlock maintenance",
+  "guarantees": [
+    "Expert twisting technique every time",
+    "Consistent, professional results",
+    "Scalp-safe comfortable tightness",
+    "Customer satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1920&q=80",
+      "alt": "Professional dreadlock twist service in Sandton",
+      "caption": "Expert Loc Twisting - King Tea Dreadlocks Sandton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1200&q=80",
+        "alt": "Dreadlock palm rolling technique",
+        "caption": "Professional palm-rolling for tight, neat locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1594306657852-73f47f2afb0b?w=1200&q=80",
+        "alt": "Fresh professional dreadlock twist results",
+        "caption": "Tight, professional locs after expert twisting"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=1200&q=80",
+        "alt": "Dreadlock maintenance in progress",
+        "caption": "Expert technique perfected over 10+ years"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Professional Dreadlock Twisting Matters in Sandton",
+    "Our Expert Palm-Rolling & Twisting Process",
+    "Benefits of Regular Loc Maintenance for Professionals",
+    "King Tea Dreadlocks: Sandton's Trusted Loc Specialist",
+    "Dreadlock Twist FAQs - Sandton Clients",
+    "Book Your R150 Dreadlock Twist in Sandton"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks twisted in Sandton?",
+      "answer": "Most clients benefit from professional twisting every 4-6 weeks. Your hair growth rate and desired level of neatness determine the ideal schedule. Sandton professionals who maintain an immaculate appearance often prefer monthly twisting. Faster-growing hair may require more frequent maintenance. We'll help you establish the perfect schedule during your first visit. Consistency is key - regular twisting prevents excessive looseness and maintains that polished look essential in business environments."
+    },
+    {
+      "question": "Will twisting my locs too often damage them?",
+      "answer": "Not when done professionally. The key is proper technique and appropriate tension. Our expert twisting applies just enough pressure to tighten roots without stressing hair follicles or causing breakage. Over-twisting or excessive tension can damage locs, but with 10+ years of experience, we know exactly how to maintain the perfect balance. We recommend 4-6 week intervals which allows adequate new growth while preventing damage. Quality over frequency always delivers better results."
+    },
+    {
+      "question": "What's the difference between twisting and retwisting?",
+      "answer": "Twisting is the general maintenance technique we use on established dreadlocks. Retwisting specifically refers to addressing new growth at the roots - tightening loose hair that's grown since your last service. Both terms are often used interchangeably in the loc community. At King Tea Dreadlocks, our R150 twist service includes root retwisting, palm rolling, and overall loc maintenance to ensure your dreadlocks look consistently fresh and professional."
+    },
+    {
+      "question": "Do you serve all of Sandton and surrounding areas?",
+      "answer": "Yes! While our studios are in Roodepoort and Kensington, we serve the entire Sandton area including Morningside, Rivonia, Bryanston, Sunninghill, Woodmead, Hyde Park, and the northern suburbs. Many Sandton professionals choose King Tea Dreadlocks for our expertise, affordable pricing, and quality service. Call 074 790 3768 to discuss the most convenient studio location for your schedule."
+    },
+    {
+      "question": "Can I twist my own dreadlocks between professional visits?",
+      "answer": "While self-maintenance is possible, professional twisting delivers superior results, especially for back and crown areas that are difficult to see and reach. If you do twist between visits, be gentle and avoid over-tightening. Use minimal product and focus on palm rolling rather than aggressive twisting. However, regular professional maintenance every 4-6 weeks is the best approach for maintaining healthy, attractive locs. Our 1-hour service is efficient and affordable at R150."
+    },
+    {
+      "question": "What products do you use for twisting locs?",
+      "answer": "We use lightweight, quality products specifically formulated for dreadlocks. These provide hold without creating heavy buildup that can accumulate inside locs over time. We avoid products with petroleum, mineral oil, or heavy waxes which can cause problems. Our product selection is based on years of experience determining what works best for different hair types and textures. The right product makes your twist last longer and keeps locs healthier."
+    },
+    {
+      "question": "Why is King Tea Dreadlocks the best choice in Sandton?",
+      "answer": "With 10+ years of specialized experience, we've perfected the art of dreadlock maintenance. We understand the needs of Sandton professionals who demand excellence. Our affordable R150 pricing doesn't compromise on quality - you receive expert service every visit. We work with all hair types and textures, have flexible scheduling for busy professionals, and deliver consistent, professional results. Our reputation is built on satisfied clients who trust us with their locs month after month."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc retwist",
+    "dreadlock maintenance",
+    "palm rolling locs",
+    "professional loc care",
+    "loc tightening",
+    "dreadlock grooming"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Sandton",
+    "loc retwist Sandton",
+    "Sandton dreadlock maintenance",
+    "professional loc care Sandton",
+    "Johannesburg dreadlock twist",
+    "King Tea Dreadlocks Sandton",
+    "Morningside loc retwist",
+    "Rivonia dreadlock care"
+  ],
+
+  "serviceArea": "Sandton, Morningside, Rivonia, Bryanston, Sunninghill, Woodmead, Fourways, Hyde Park",
+  "nearbyLandmarks": [
+    "Sandton City",
+    "Nelson Mandela Square",
+    "Sandton Convention Centre",
+    "Gautrain Sandton Station",
+    "Alice Lane Towers",
+    "Sandton Sun Hotel"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R150 Dreadlock Twist in Sandton",
+  "ctaSecondary": "Call 074 790 3768 for Expert Loc Care",
+
+  "testimonials": [
+    {
+      "name": "Lindiwe S.",
+      "location": "Sandton",
+      "text": "King Tea keeps my locs looking professional and neat for my corporate job in Sandton. The twisting technique is perfect - tight without being uncomfortable. Best R150 I spend every month!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid wetting locs for 24-48 hours after twisting",
+    "Sleep with a silk or satin scarf to maintain twist",
+    "Avoid excessive touching or manipulation for first 2-3 days",
+    "Some scalp tenderness is normal for 1-2 days",
+    "Apply light oil to scalp if dry, but avoid heavy products",
+    "Schedule next twist in 4-6 weeks for optimal maintenance"
+  ],
+
+  "contraindications": [
+    "Severe scalp irritation or open wounds",
+    "Very recent chemical treatments (wait 2 weeks)",
+    "Active scalp infections (seek medical treatment first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice requested for cancellations",
+    "reschedulingPolicy": "Flexible rescheduling with advance notice"
+  },
+
+  "seasonalNotes": "Johannesburg's dry winter months may require more frequent scalp moisturizing between twists. Summer humidity can affect twist longevity - communicate with your stylist.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twist Service",
+    "description": "Expert dreadlock twisting and retwisting in Sandton. Professional 1-hour service to maintain tight, neat locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sandton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Sandton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "dreadlock-twist-johannesburg-cbd",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Johannesburg CBD",
+  "locationSlug": "johannesburg-cbd",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Twist Johannesburg CBD - King Tea | Expert Retwist R150",
+  "metaDescription": "Professional dreadlock twisting in Johannesburg CBD from R150. King Tea serving city professionals - expert loc maintenance in 1 hour. Book now!",
+  "heroHeadline": "Expert Dreadlock Twisting in Johannesburg CBD",
+  "heroSubheadline": "King Tea Serving City Center - R150 for Professional Loc Maintenance",
+  "description": "Maintain tight, professional dreadlocks with King Tea Dreadlocks' twisting service in Johannesburg CBD! Perfect for busy city professionals, our 1-hour retwisting keeps your locs looking sharp for the office. With over 10 years of expertise, we understand CBD professionals need quality results fast. Our expert palm rolling techniques tighten new growth, address frizz, and maintain your professional appearance. Serving Johannesburg CBD, Marshalltown, Newtown, Braamfontein, and city center at just R150 for professional service that fits your schedule.",
+  "shortDescription": "Professional dreadlock twisting in Johannesburg CBD for R150. Quick 1-hour loc maintenance for busy city professionals. Expert service!",
+  "pricing": {"basePrice": "R150", "priceRange": "R150", "currency": "ZAR", "pricingNote": "Fixed price. Convenient CBD scheduling."},
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Flexible appointments for CBD professionals.",
+  "benefits": ["Professional appearance for work", "Quick 1-hour service", "Expert palm rolling", "Tightens new growth", "Addresses frizz", "Maintains loc structure", "Affordable at R150", "CBD convenient location", "Serving city professionals", "10+ years expertise"],
+  "process": [
+    {"step": 1, "title": "Assessment", "description": "Quick loc condition check."},
+    {"step": 2, "title": "Sectioning", "description": "Efficient systematic sectioning."},
+    {"step": 3, "title": "Root Tightening", "description": "Expert palm rolling technique."},
+    {"step": 4, "title": "Frizz Management", "description": "Address loose hairs for neat professional look."},
+    {"step": 5, "title": "Shape Refinement", "description": "Ensure proper cylindrical form."},
+    {"step": 6, "title": "Final Check", "description": "Quality inspection and quick aftercare tips."}
+  ],
+  "whatToExpect": {"consultation": "Brief maintenance discussion.", "preparation": "Dry locs, 1 hour service.", "duringService": "Gentle professional twisting.", "aftercare": "Fresh tight professional locs."},
+  "qualifications": ["10+ years specialization", "Expert palm rolling", "Fast professional service", "CBD-friendly"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Gentle technique", "Professional results", "Proper tension", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Professional loc twisting in Johannesburg CBD", "caption": "Expert Twisting - King Tea, Serving Joburg CBD"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Fresh retwist", "caption": "Professional maintenance"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Palm rolling", "caption": "Expert technique"},
+      {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Maintained locs", "caption": "Sharp professional locs"}
+    ]
+  },
+  "h2Headings": ["Why CBD Professionals Choose King Tea", "Quick Professional Loc Maintenance", "Our Expert Process", "Serving Johannesburg City Center", "Twisting FAQs", "Book Your R150 CBD Retwist"],
+  "faq": [
+    {"question": "Can I get this done during lunch?", "answer": "Yes! Our 1-hour service is perfect for lunch breaks. Book ahead or walk in."},
+    {"question": "How often should CBD professionals retwist?", "answer": "Every 4-6 weeks to maintain that sharp professional appearance for work environments."},
+    {"question": "Where are you located in the CBD?", "answer": "Conveniently accessible from Johannesburg CBD and city center. Call 074 790 3768!"}
+  ],
+  "keywords": ["dreadlock twist", "loc retwist", "professional loc maintenance", "corporate dreadlocks"],
+  "localKeywords": ["dreadlock twist Johannesburg CBD", "loc retwist Joburg city", "CBD loc maintenance", "King Tea CBD"],
+  "serviceArea": "Johannesburg CBD, Marshalltown, Newtown, Braamfontein, Central Johannesburg",
+  "nearbyLandmarks": ["Carlton Centre", "Gandhi Square", "Constitution Hill", "Park Station"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book R150 CBD Retwist",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+  "testimonials": [{"name": "Sipho M.", "location": "Johannesburg CBD", "text": "Perfect for busy professionals! Quick, professional service. My locs always look sharp for client meetings!", "rating": 5, "service": "Twist"}],
+  "relatedServices": ["dreadlock-wash", "twist-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["Avoid washing 3-4 days", "Satin scarf protection", "Schedule next retwist in 4-6 weeks"],
+  "contraindications": ["Severe scalp infections", "Recent chemical treatment", "Extremely damaged locs"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice preferred", "reschedulingPolicy": "Flexible for CBD professionals"},
+  "seasonalNotes": "Year-round professional maintenance for city professionals.",
+  "specialOffers": "Ask about Wash + Twist combo for CBD professionals!",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Dreadlock Twisting", "description": "Professional dreadlock twisting in Johannesburg CBD for R150 in 1 hour.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Johannesburg CBD", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Johannesburg CBD and City Center", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "ZAR"}}
+}

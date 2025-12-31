@@ -1,0 +1,66 @@
+{
+  "id": "crotchet-dreadlocks-midrand",
+  "service": "Crotchet",
+  "serviceSlug": "crotchet-dreadlocks",
+  "location": "Midrand",
+  "locationSlug": "midrand",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Crotchet Dreadlocks Midrand - Instant Locs R250 | King Tea",
+  "metaDescription": "Professional crochet loc method in Midrand from R250. Instant locs and maintenance in 2 hours. Serving Midrand, Waterfall & Kyalami. Book now!",
+  "heroHeadline": "Crochet Dreadlocks Method in Midrand",
+  "heroSubheadline": "Instant Locs & Expert Maintenance - Only R250",
+  "description": "The crochet method is one of the most effective techniques for creating and maintaining dreadlocks. At King Tea Dreadlocks serving Midrand, we offer expert crochet services that create tight, well-formed locs or maintain existing dreadlocks with precision. For new locs, crochet creates instant dreadlocks using a specialized hook. For existing locs, it tightens loose sections and addresses frizz. Midrand residents appreciate the immediate results and long-lasting effects. In 2 hours, we transform loose hair into tight locs or refresh existing dreadlocks.",
+  "shortDescription": "Expert crochet dreadlocks in Midrand for R250. Instant locs or maintenance in 2 hours. Precision technique for tight, well-formed locs. Serving Midrand & Waterfall.",
+  "pricing": {"basePrice": "R250", "priceRange": "R250-R400", "currency": "ZAR", "pricingNote": "R250 for maintenance. New installation varies by hair."},
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM.",
+  "benefits": ["Instant locs", "All hair types", "Tightens sections", "Reduces frizz", "Long-lasting", "Professional", "2 hours", "Immediate results"],
+  "process": [
+    {"step": 1, "title": "Assessment", "description": "Evaluate hair/locs."},
+    {"step": 2, "title": "Sectioning", "description": "Precise sections."},
+    {"step": 3, "title": "Crochet", "description": "Hook technique."},
+    {"step": 4, "title": "Detail", "description": "Address imperfections."},
+    {"step": 5, "title": "Check", "description": "Quality assurance."},
+    {"step": 6, "title": "Aftercare", "description": "Maintenance guidance."}
+  ],
+  "whatToExpect": {"consultation": "New or maintenance discussion.", "preparation": "Clean, dry hair. 2 hours.", "duringService": "Some pulling normal.", "aftercare": "Immediately tight locs."},
+  "qualifications": ["10+ years", "Crochet expert", "All types", "Precision"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Professional", "Tight locs", "Long-lasting", "Satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Crochet dreadlocks Midrand", "caption": "Crochet Locs - King Tea Midrand"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Crochet method", "caption": "Professional crochet"},
+      {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Tight locs", "caption": "Tight, neat locs"},
+      {"url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Maintained locs", "caption": "Well-maintained"}
+    ]
+  },
+  "h2Headings": ["What is Crochet", "Benefits", "New vs Maintenance", "Serving Midrand", "FAQs", "Book Service"],
+  "faq": [
+    {"question": "What is crochet?", "answer": "Specialized hook interlocks hair for instant tight locs. Works on all hair types."},
+    {"question": "New or maintenance?", "answer": "Both! Creates instant new locs or maintains existing ones."},
+    {"question": "Damage hair?", "answer": "Not with proper technique. We use appropriate tension."},
+    {"question": "How often maintenance?", "answer": "Every 6-8 weeks. New locs may need 4-6 weeks first year."},
+    {"question": "Price for new locs?", "answer": "Varies by hair. R250 is maintenance. Contact for quote."}
+  ],
+  "keywords": ["crochet locs", "crochet method", "instant locs"],
+  "localKeywords": ["crochet Midrand", "instant locs Midrand", "Waterfall crochet dreadlocks"],
+  "serviceArea": "Midrand, Waterfall, Kyalami, Carlswald",
+  "nearbyLandmarks": ["Mall of Africa", "Waterfall City"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet - R250",
+  "ctaSecondary": "WhatsApp",
+  "testimonials": [
+    {"name": "Siya K.", "location": "Midrand", "text": "Excellent crochet work! My locs are perfect. Great value!", "rating": 5, "service": "Crotchet"},
+    {"name": "Michelle P.", "location": "Waterfall", "text": "Professional service. Best crochet maintenance in Midrand!", "rating": 5, "service": "Crotchet"}
+  ],
+  "relatedServices": ["dreadlock-twist", "crotchet-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["No washing 1 week", "Gentle washing", "Minimal touch", "Satin bonnet", "Maintenance 6-8 weeks"],
+  "contraindications": ["Scalp conditions", "Breakage"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours", "reschedulingPolicy": "4 hours"},
+  "seasonalNotes": "",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Crochet Dreadlocks", "description": "Professional crochet locs in Midrand.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Midrand", "addressRegion": "Gauteng", "addressCountry": "ZA"}}, "areaServed": "Midrand, Waterfall", "offers": {"@type": "Offer", "price": "250", "priceCurrency": "ZAR"}}
+}

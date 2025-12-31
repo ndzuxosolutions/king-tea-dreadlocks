@@ -1,0 +1,61 @@
+{
+  "id": "crotchet-dreadlocks-kensington",
+  "service": "Crotchet",
+  "serviceSlug": "crotchet-dreadlocks",
+  "location": "Kensington",
+  "locationSlug": "kensington",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Crochet Dreadlocks Kensington - King Tea | Instant Locs R250",
+  "metaDescription": "Professional crochet dreadlocks in Kensington from R250. King Tea - instant locs in 2 hours. Expert crochet technique. Book today!",
+  "heroHeadline": "Professional Crochet Dreadlock Service in Kensington",
+  "heroSubheadline": "King Tea Serving Kensington - Instant Locs & Maintenance from R250",
+  "description": "Experience professional crochet dreadlock installation and maintenance with King Tea Dreadlocks, proudly serving Kensington! With over 10 years of crochet expertise, we create instant, mature-looking locs using specialized techniques. The crochet method uses hooks to interweave loose hair into tight, immediately locked dreadlocks - perfect for instant results or maintaining existing locs. Our 2-hour service can create new locs, maintain existing ones, repair damaged sections, or add extensions. Serving Kensington, Fairview, Bez Valley, Jeppe, and eastern Johannesburg at just R250 for professional crochet service.",
+  "shortDescription": "Professional crochet dreadlocks in Kensington from R250. Instant locs or maintenance in 2 hours. Expert technique serving eastern Johannesburg!",
+  "pricing": {"basePrice": "R250", "priceRange": "R250 - R400", "currency": "ZAR", "pricingNote": "R250 for maintenance. New installation varies by length/thickness."},
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended.",
+  "benefits": ["Instant mature-looking locs", "Works on shorter hair", "Tighter than palm rolling", "Excellent for maintenance", "Addresses loose sections", "Long-lasting results", "All hair types", "Serving Kensington", "10+ years expertise"],
+  "process": [
+    {"step": 1, "title": "Consultation", "description": "Discuss goals and assess hair."},
+    {"step": 2, "title": "Preparation", "description": "Section hair and plan approach."},
+    {"step": 3, "title": "Crochet Application", "description": "Interweave loose hairs with specialized hook."},
+    {"step": 4, "title": "Detailed Work", "description": "Work through each loc methodically."},
+    {"step": 5, "title": "Root/Tip Refinement", "description": "Tighten roots and round tips."},
+    {"step": 6, "title": "Care Guidance", "description": "Aftercare instructions provided."}
+  ],
+  "whatToExpect": {"consultation": "Goals discussion and technique explanation.", "preparation": "Clean, dry, detangled hair. Comfortable clothing, 2 hours.", "duringService": "Pulling sensations - normal. Some scalp sensitivity expected.", "aftercare": "Tight, mature-looking locs. Some tenderness 1-2 days."},
+  "qualifications": ["10+ years crochet specialization", "Expert in crochet techniques", "All hair types", "Proper tension knowledge"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Professional technique", "Tight, durable locs", "Proper tension", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Professional crochet locs in Kensington", "caption": "Expert Crochet - King Tea, Serving Kensington"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Tight crochet locs", "caption": "Instant mature locs"},
+      {"url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Crochet maintenance", "caption": "Expert crochet technique"},
+      {"url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Maintained crochet locs", "caption": "Professional results"}
+    ]
+  },
+  "h2Headings": ["What is Crochet Method?", "Benefits vs Traditional Methods", "Our Crochet Process", "New Locs vs Maintenance", "Serving Kensington", "Crochet FAQs", "Book Crochet Service"],
+  "faq": [
+    {"question": "What is crochet method?", "answer": "Uses specialized hook to interweave loose hairs into loc body, creating immediate tightness and mature appearance. Perfect for new or existing locs."},
+    {"question": "Does crochet damage locs?", "answer": "No, when done professionally with proper tension. We use gentle, expert technique. DIY attempts can cause damage."},
+    {"question": "Do you serve Kensington?", "answer": "Yes! We serve Kensington, Fairview, Bez Valley, and all eastern Johannesburg. Call 074 790 3768!"}
+  ],
+  "keywords": ["crochet dreadlocks", "crochet locs", "instant locs", "crochet method"],
+  "localKeywords": ["crochet dreadlocks Kensington", "crochet locs Kensington", "instant locs Kensington", "King Tea Kensington"],
+  "serviceArea": "Kensington, Fairview, Bez Valley, Jeppe, Observatory, Bedfordview, Eastern Johannesburg",
+  "nearbyLandmarks": ["Ellis Park Stadium", "Eastgate Shopping Centre"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet Locs - R250",
+  "ctaSecondary": "WhatsApp for Consultation",
+  "testimonials": [{"name": "Bongani L.", "location": "Kensington", "text": "King Tea's crochet work is amazing! My locs look professional from day one. Perfect for corporate!", "rating": 5, "service": "Crotchet"}],
+  "relatedServices": ["crotchet-and-style", "dreadlock-repair", "invisible-locks"],
+  "aftercareInstructions": ["Avoid washing 5-7 days", "Satin scarf protection", "Some frizz normal", "Don't manipulate excessively", "Light scalp oil if needed", "Schedule maintenance 4-8 weeks"],
+  "contraindications": ["Severe scalp conditions", "Extremely damaged hair", "Very recent chemical treatments"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "R100 for new installations", "cancellationPolicy": "24 hours notice", "reschedulingPolicy": "Reschedule up to 4 hours before"},
+  "seasonalNotes": "Works beautifully year-round in Johannesburg's climate.",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Crochet Dreadlocks", "description": "Expert crochet dreadlocks in Kensington from R250 in 2 hours.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Kensington", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Kensington and Eastern Johannesburg", "offers": {"@type": "Offer", "price": "250", "priceCurrency": "ZAR"}}
+}

@@ -1,0 +1,121 @@
+{
+  "id": "dreadlock-wash-kensington",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Kensington",
+  "locationSlug": "kensington",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Kensington - King Tea | Fresh Locs R50 Near You",
+  "metaDescription": "Professional dreadlock wash in Kensington from R50. King Tea Dreadlocks serving Kensington - expert loc cleansing in 30 minutes. Fresh, clean locs. Book now!",
+  "heroHeadline": "Professional Dreadlock Wash Service in Kensington",
+  "heroSubheadline": "King Tea Dreadlocks Serving Kensington - Only R50 for Fresh, Clean Locs",
+
+  "description": "Keep your dreadlocks fresh, clean, and healthy with King Tea Dreadlocks' professional washing service, proudly serving the Kensington community! With our secondary location conveniently accessible to Kensington residents, and over 10 years of dreadlock expertise, we're your trusted local loc care specialists providing the same exceptional service that's made us Roodepoort's favorite.\n\nMaintaining clean dreadlocks is crucial for their health, appearance, and longevity. Our expert stylists understand the unique needs of locs and use specialized residue-free products that cleanse thoroughly without causing damage or loosening. Unlike regular hair washing, dreadlock cleansing requires specific techniques to prevent unraveling while removing buildup, dirt, and product residue.\n\nWe use gentle, loc-safe shampoos that won't leave behind wax or heavy residues. Our 30-minute washing process includes a relaxing scalp massage to promote healthy circulation and hair growth, ensuring your scalp stays clean and fresh - essential for Kensington residents dealing with Johannesburg's urban environment.\n\nServing Kensington, Fairview, Bez Valley, Jeppe, Observatory, and surrounding eastern Johannesburg areas, we're conveniently located to provide affordable, professional dreadlock care. Whether you're maintaining established locs or caring for newer dreadlocks, regular professional washing (recommended monthly to bi-monthly) helps prevent odor, removes urban pollutants, and keeps your locs looking their absolute best at just R50.",
+
+  "shortDescription": "Expert dreadlock washing service in Kensington for just R50. King Tea Dreadlocks serves Kensington with professional cleansing in 30 minutes using residue-free products. Keep your locs fresh and healthy. Your trusted eastern Johannesburg loc specialists.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Combination packages available."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended.",
+
+  "benefits": [
+    "Removes buildup without damaging locs",
+    "Prevents odor, keeps locs fresh",
+    "Promotes healthy scalp and hair growth",
+    "Residue-free, loc-safe products",
+    "Relaxing scalp massage included",
+    "Maintains loc structure",
+    "Extremely affordable at only R50",
+    "Quick 30-minute service",
+    "Serving Kensington and eastern Johannesburg",
+    "Over 10 years of expertise"
+  ],
+
+  "process": [
+    {"step": 1, "title": "Consultation & Assessment", "description": "We examine your locs to identify specific needs, buildup areas, or scalp concerns, tailoring the washing process to your requirements."},
+    {"step": 2, "title": "Pre-Wash Preparation", "description": "Your locs are carefully sectioned and prepared for thorough washing."},
+    {"step": 3, "title": "Gentle Shampooing", "description": "Using residue-free shampoo, we wash each section to remove dirt, oil, and buildup while maintaining structure."},
+    {"step": 4, "title": "Scalp Massage", "description": "Relaxing scalp massage promotes circulation and ensures thorough cleansing."},
+    {"step": 5, "title": "Thorough Rinsing", "description": "Complete removal of all shampoo and debris - crucial for healthy locs."},
+    {"step": 6, "title": "Drying & Aftercare", "description": "Gentle water removal and personalized aftercare advice."}
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of your loc condition and any specific concerns.",
+    "preparation": "Wear comfortable clothing for the 30-minute service.",
+    "duringService": "Relaxing experience with gentle handling of your locs.",
+    "aftercare": "Locs will feel lighter and fresher. Allow 4-8 hours air drying time."
+  },
+
+  "qualifications": ["10+ years dreadlock specialization", "Trained in multiple loc techniques", "Expert in all hair types", "Loc-safe products knowledge"],
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": ["Gentle handling", "100% residue-free shampooing", "Customer satisfaction", "Professional service every time"],
+
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Professional dreadlock washing at King Tea serving Kensington", "caption": "Expert Loc Washing - King Tea Dreadlocks, Serving Kensington"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Clean healthy dreadlocks", "caption": "Fresh, clean locs - King Tea quality"},
+      {"url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Scalp massage during wash", "caption": "Relaxing scalp massage included"},
+      {"url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Well-maintained locs", "caption": "Healthy locs through professional care"}
+    ]
+  },
+
+  "h2Headings": ["Why Professional Dreadlock Washing Matters", "Our Loc-Safe Washing Process", "Benefits of Regular Maintenance", "Serving Kensington & Eastern Johannesburg", "Dreadlock Washing FAQs", "Book Your R50 Wash in Kensington"],
+
+  "faq": [
+    {"question": "How often should I get my locs professionally washed?", "answer": "We recommend every 4-6 weeks depending on your lifestyle. If you're active or exposed to Johannesburg's pollution, monthly washes are beneficial. Between professional washes, you can rinse with water."},
+    {"question": "Will washing cause locs to unravel?", "answer": "No, not with professional technique. Our expert methods and loc-safe products cleanse without loosening. We use gentle squeezing motions rather than rubbing."},
+    {"question": "What products do you use?", "answer": "Premium, residue-free shampoos specifically for dreadlocks. No wax, heavy oils, silicones, or sulfates that could cause buildup."},
+    {"question": "Do you serve Kensington residents?", "answer": "Absolutely! We proudly serve Kensington, Fairview, Bez Valley, Jeppe, Observatory, and all eastern Johannesburg areas. Call 074 790 3768 for directions or to book."}
+  ],
+
+  "keywords": ["dreadlock wash", "loc washing", "professional dreadlock care", "loc cleansing"],
+  "localKeywords": ["dreadlock wash Kensington", "loc care Kensington", "Kensington dreadlock specialist", "dreadlocks Kensington", "King Tea Dreadlocks Kensington"],
+
+  "serviceArea": "Kensington, Fairview, Bez Valley, Jeppe, Observatory, Bedfordview, Troyeville, Eastern Johannesburg",
+  "nearbyLandmarks": ["Kensington Ridge", "Ellis Park Stadium", "Eastgate Shopping Centre", "Bedfordview Shopping Centre"],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R50 Dreadlock Wash",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {"name": "Senzo D.", "location": "Kensington", "text": "King Tea is my go-to for loc care! So convenient for Kensington residents. R50 for professional wash is unbeatable. My locs never felt better!", "rating": 5, "service": "Wash"},
+    {"name": "Busisiwe M.", "location": "Fairview", "text": "Finally found quality loc care in eastern Joburg! King Tea's wash service is thorough and affordable. The scalp massage is a bonus!", "rating": 5, "service": "Wash"}
+  ],
+
+  "relatedServices": ["dreadlock-twist", "twist-and-style", "dreadlock-repair"],
+
+  "aftercareInstructions": ["Allow 4-12 hours air drying", "Use fan or sunlight to speed drying", "Avoid heavy products after washing", "Don't re-twist for 24 hours", "Keep locs separated while drying", "Schedule next wash in 4-6 weeks"],
+
+  "contraindications": ["Active scalp infections", "Severe scalp sensitivity", "Brand new locs (less than 1 week)"],
+
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice please", "reschedulingPolicy": "Reschedule up to 4 hours before without penalty"},
+
+  "seasonalNotes": "In Johannesburg's dry winter, more frequent washing may help with dry scalp. Summer sweating may require more regular maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Expert dreadlock washing in Kensington, Johannesburg using residue-free products. R50 with scalp massage.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {"@type": "PostalAddress", "addressLocality": "Kensington", "addressRegion": "Gauteng", "addressCountry": "ZA"},
+      "telephone": "+27747903768"
+    },
+    "areaServed": "Kensington, Fairview, and Eastern Johannesburg",
+    "offers": {"@type": "Offer", "price": "50", "priceCurrency": "ZAR"}
+  }
+}

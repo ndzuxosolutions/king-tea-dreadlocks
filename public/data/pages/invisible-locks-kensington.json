@@ -1,0 +1,61 @@
+{
+  "id": "invisible-locks-kensington",
+  "service": "Invisible Locks",
+  "serviceSlug": "invisible-locks",
+  "location": "Kensington",
+  "locationSlug": "kensington",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Invisible Locks Kensington - King Tea | Seamless Extensions R500",
+  "metaDescription": "Professional invisible locs in Kensington from R500. King Tea - seamless loc extensions in 4 hours. Natural length & volume. Book now!",
+  "heroHeadline": "Invisible Locks Installation in Kensington",
+  "heroSubheadline": "King Tea Serving Kensington - Seamless Loc Extensions from R500",
+  "description": "Transform your loc length and volume instantly with King Tea Dreadlocks' Invisible Locks service, proudly serving Kensington! With over 10 years of extension expertise, we create seamless loc extensions that blend perfectly with your natural locs. Invisible locs add natural-looking length, thickness, or fullness using techniques that completely conceal attachment points. Our 4-hour installation delivers dramatically longer, fuller dreadlocks that look completely natural. Serving Kensington, Fairview, Bez Valley, and eastern Johannesburg at R500 for professional invisible loc installation.",
+  "shortDescription": "Professional invisible locs in Kensington from R500. Seamless loc extensions in 4 hours. Natural-looking length and volume!",
+  "pricing": {"basePrice": "R500", "priceRange": "R500 - R800", "currency": "ZAR", "pricingNote": "R500 starting price for partial. Full head costs more. Varies by amount needed and hair quality."},
+  "duration": "4 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments required - book 1 week ahead.",
+  "benefits": ["Instant length and volume", "Completely invisible attachment", "Natural-looking results", "Add fullness to thin areas", "Dream length without waiting years", "Secure attachment lasts 4-6 months", "Quality matched extension hair", "Versatile styling with longer locs", "Serving Kensington", "10+ years extension expertise"],
+  "process": [
+    {"step": 1, "title": "Consultation & Matching", "description": "Assess locs, discuss goals, select matching extension hair."},
+    {"step": 2, "title": "Extension Preparation", "description": "Prepare and pre-lock extension hair."},
+    {"step": 3, "title": "Attachment Planning", "description": "Plan where each extension will be attached."},
+    {"step": 4, "title": "Invisible Installation", "description": "Attach each extension using invisible technique."},
+    {"step": 5, "title": "Blending", "description": "Blend extensions with natural locs."},
+    {"step": 6, "title": "Styling & Education", "description": "Style and provide care instructions."}
+  ],
+  "whatToExpect": {"consultation": "Detailed discussion and extension samples.", "preparation": "Clean, maintained locs (3-6 months old minimum). Comfortable clothing, 4 hours.", "duringService": "Gentle pulling during attachment. Methodical process with breaks.", "aftercare": "Dramatically longer/fuller! Some scalp tenderness 1-2 days. Maintenance every 4-6 months."},
+  "qualifications": ["10+ years extension specialization", "Invisible installation expert", "Color/texture matching trained", "Extension hair quality knowledge"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Invisible attachment guaranteed", "Secure lasting installation", "Matched extensions", "Natural results", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Invisible loc extensions in Kensington", "caption": "Invisible Locks - King Tea, Serving Kensington"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Long locs with extensions", "caption": "Instant length"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Installation process", "caption": "Expert invisible technique"},
+      {"url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Full voluminous locs", "caption": "Natural volume"}
+    ]
+  },
+  "h2Headings": ["What Are Invisible Loc Extensions?", "Benefits vs Traditional Extensions", "Our Installation Process", "How Long Do They Last?", "Caring for Extensions", "Invisible Locks FAQs", "Book in Kensington"],
+  "faq": [
+    {"question": "What makes invisible locs 'invisible'?", "answer": "Traditional methods show visible attachment points. Our invisible technique completely conceals where extension starts - seamless blend with no visible line. Most natural-looking result possible."},
+    {"question": "How long must my natural locs be?", "answer": "At least 10-15cm (4-6 inches) long and 3-6 months old for secure attachment. We'll assess during consultation."},
+    {"question": "Do you serve Kensington?", "answer": "Yes! We serve Kensington, Fairview, Bez Valley, and eastern Johannesburg. Call 074 790 3768 for extension consultation!"}
+  ],
+  "keywords": ["invisible locs", "loc extensions", "invisible loc extensions", "dreadlock extensions"],
+  "localKeywords": ["invisible locs Kensington", "loc extensions Kensington", "dreadlock extensions Kensington", "King Tea Kensington"],
+  "serviceArea": "Kensington, Fairview, Bez Valley, Jeppe, Observatory, Bedfordview, Eastern Johannesburg",
+  "nearbyLandmarks": ["Ellis Park Stadium", "Eastgate Shopping Centre"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Invisible Locs - R500",
+  "ctaSecondary": "WhatsApp for Extension Consultation",
+  "testimonials": [{"name": "Zinhle T.", "location": "Kensington", "text": "King Tea gave me the long locs I dreamed of! No one can tell where extensions begin. Worth every cent!", "rating": 5, "service": "Invisible Locks"}],
+  "relatedServices": ["micro-locks", "crotchet-dreadlocks", "dreadlock-repair"],
+  "aftercareInstructions": ["Avoid washing 1-2 weeks", "Satin scarf protection", "Be gentle styling", "Residue-free shampoo only", "Don't pick at attachments", "Careful scalp moisturizing", "Maintenance every 4-6 months", "Report loosening immediately"],
+  "contraindications": ["Locs under 3 months or shorter than 10cm", "Severely damaged natural locs", "Active scalp conditions", "Excessive hair loss"],
+  "bookingInfo": {"depositRequired": true, "depositAmount": "R200 (non-refundable, applied to cost)", "cancellationPolicy": "48 hours notice or forfeit deposit", "reschedulingPolicy": "Reschedule once with 48 hours notice"},
+  "seasonalNotes": "Year-round service. Popular before summer for length and winter for warmth.",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Invisible Loc Extensions", "description": "Professional invisible loc extensions in Kensington from R500 in 4 hours.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Kensington", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Kensington and Eastern Johannesburg", "offers": {"@type": "Offer", "price": "500", "priceCurrency": "ZAR"}}
+}

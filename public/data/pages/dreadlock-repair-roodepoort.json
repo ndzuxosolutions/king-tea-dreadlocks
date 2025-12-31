@@ -1,0 +1,278 @@
+{
+  "id": "dreadlock-repair-roodepoort",
+  "service": "Dread Repair",
+  "serviceSlug": "dreadlock-repair",
+  "location": "Roodepoort",
+  "locationSlug": "roodepoort",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Repair Roodepoort - King Tea | Fix Damaged Locs R300",
+  "metaDescription": "Professional dreadlock repair in Roodepoort from R300. King Tea at Cosmo City - fix thinning, breaking, or damaged locs in 2 hours. Expert repair service. Book now!",
+  "heroHeadline": "Expert Dreadlock Repair Service in Roodepoort",
+  "heroSubheadline": "King Tea Dreadlocks - Restore Your Damaged Locs from R300",
+
+  "description": "Don't give up on damaged dreadlocks! King Tea Dreadlocks in Roodepoort specializes in professional loc repair that can save even severely damaged locs. Located at 2 Chisnau Crescent, Cosmo City, we've spent over 10 years mastering repair techniques that restore thinning, breaking, loose, or problematic dreadlocks back to health and strength.\n\nDreadlock damage happens for various reasons - over-tightening, chemical treatments, neglect, DIY mishaps, or natural wear over time. Whatever the cause, our expert repair service addresses thinning sections, weak spots, broken locs, unraveling areas, combining locs, and other structural issues. Using specialized techniques including crochet repair, interlocking, reinforcement, and even loc grafting when needed, we restore your locs' integrity.\n\nDuring your 2-hour repair session at our Cosmo City location, we carefully assess each problematic loc, determine the best repair approach, and work methodically to strengthen and restore them. For thinning locs, we reinforce weak areas. For breaking locs, we rebuild structure. For loose or unraveling locs, we re-tighten and secure them. Our goal is always preservation - saving your locs whenever possible rather than resorting to cutting or removal.\n\nServing Roodepoort, Cosmo City, Honeydew, Florida, and surrounding western Johannesburg areas, we understand the emotional investment in your loc journey. At R300 for professional repair service, you can save years of loc growth and avoid starting over. Trust the Roodepoort community's loc repair specialists to restore your dreadlocks to their former glory.",
+
+  "shortDescription": "Professional dreadlock repair service in Roodepoort from R300. King Tea Dreadlocks at Cosmo City fixes thinning, breaking, or damaged locs in 2 hours. Expert repair techniques save your locs. Over 10 years repairing dreadlocks in Roodepoort!",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R500",
+    "currency": "ZAR",
+    "pricingNote": "R300 starting price for standard repair work. Extensive damage or multiple problematic locs may cost more. Consultation provided first."
+  },
+
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended for repair consultations.",
+
+  "benefits": [
+    "Save years of loc growth instead of starting over",
+    "Expert diagnosis of damage causes",
+    "Multiple repair techniques for different issues",
+    "Strengthen thinning or weak locs",
+    "Rebuild broken or damaged sections",
+    "Prevent future damage with proper technique",
+    "Restore loc appearance and health",
+    "Affordable at R300 starting price",
+    "Local Roodepoort expertise at Cosmo City",
+    "Over 10 years of repair specialization"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Comprehensive Damage Assessment",
+      "description": "We thoroughly examine all your locs to identify damaged areas, determine the extent and cause of damage, and develop a customized repair plan. This assessment is crucial for effective repair."
+    },
+    {
+      "step": 2,
+      "title": "Repair Strategy Planning",
+      "description": "Based on assessment, we explain what's repairable, what techniques we'll use (crochet, interlocking, reinforcement, grafting), realistic outcomes, and estimated time. You'll understand the full repair process before we begin."
+    },
+    {
+      "step": 3,
+      "title": "Targeted Repair Work",
+      "description": "We work on each damaged loc using appropriate techniques - crocheting to tighten and rebuild, interlocking to strengthen, grafting to replace severely damaged sections, or combining methods as needed."
+    },
+    {
+      "step": 4,
+      "title": "Structural Reinforcement",
+      "description": "For thinning or weak locs, we reinforce the structure using careful crochet work that adds strength without excessive tension. This prevents further thinning and promotes healthy growth."
+    },
+    {
+      "step": 5,
+      "title": "Quality Check and Testing",
+      "description": "Each repaired loc is tested for strength and durability. We ensure repairs are solid, properly integrated, and will hold up to normal wear while continuing to mature healthily."
+    },
+    {
+      "step": 6,
+      "title": "Prevention Education and Aftercare",
+      "description": "We explain what caused the damage and how to prevent recurrence. You'll receive specific aftercare instructions for repaired locs and general maintenance guidance to protect your entire head of locs."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Honest assessment of damage and repair feasibility. We'll explain what can be fixed, what can't, and set realistic expectations for results.",
+    "preparation": "Come with clean, dry locs so we can properly assess and work on damage. Bring photos if you've noticed progressive thinning or changes over time.",
+    "duringService": "Some pulling and tension as we work on damaged areas. Repair work can be more intensive than regular maintenance. Communicate any discomfort immediately.",
+    "aftercare": "Repaired locs will be stronger but need gentle care for 2-4 weeks while repairs settle. Follow instructions carefully to avoid re-damage."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock repair specialization",
+    "Expert in multiple repair techniques",
+    "Trained in damage assessment and prevention",
+    "Knowledge of all loc damage types and causes",
+    "Trusted Roodepoort community repair specialist"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlock repair",
+  "guarantees": [
+    "Honest assessment of repairability",
+    "Expert repair techniques applied",
+    "Strengthened, restored locs when possible",
+    "Damage prevention education provided",
+    "Complete customer satisfaction commitment"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock repair service at King Tea Roodepoort",
+      "caption": "Expert Dreadlock Repair - King Tea, Cosmo City, Roodepoort"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Restored healthy dreadlocks after repair",
+        "caption": "Professional repair restores loc health and strength"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Expert loctician performing repair work",
+        "caption": "Specialized repair techniques at King Tea"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Strong, healthy locs after professional repair",
+        "caption": "Save your locs - expert repair in Roodepoort"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautiful maintained locs after repair service",
+        "caption": "Restored and strengthened - Roodepoort's repair specialists"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Common Types of Dreadlock Damage We Repair",
+    "Our Professional Loc Repair Process in Roodepoort",
+    "Causes of Dreadlock Damage and How to Prevent It",
+    "When Can Damaged Locs Be Saved?",
+    "Why Choose King Tea for Dreadlock Repair",
+    "Dreadlock Repair FAQs",
+    "Book Your Loc Repair Consultation in Roodepoort"
+  ],
+
+  "faq": [
+    {
+      "question": "What types of dreadlock damage can you repair?",
+      "answer": "At King Tea in Roodepoort, we repair various types of loc damage including: thinning locs (weak spots along the length), breakage (locs that have snapped or are about to), loose or unraveling sections, combining locs (two locs merging together), damaged roots from over-tightening, split or fraying ends, and locs weakened by chemical treatments. We assess each case individually during consultation at our Cosmo City location to determine the best repair approach."
+    },
+    {
+      "question": "Can all damaged dreadlocks be repaired, or do some need to be cut?",
+      "answer": "Most damaged locs can be repaired to some degree, but severe cases may require partial cutting or removal. Very thin locs (less than 50% of original thickness), completely broken locs, or locs with severe structural damage throughout may not be salvageable. During your consultation, we'll honestly assess what's repairable and what isn't. Our philosophy is always to save what we can - even if only part of a loc needs removal, we preserve the rest whenever possible."
+    },
+    {
+      "question": "What causes dreadlocks to thin, break, or become damaged?",
+      "answer": "Common causes include: over-tightening during maintenance (excessive tension), chemical treatments (relaxers, harsh dyes), neglect (going too long without maintenance), improper DIY techniques, using wrong products (heavy waxes, non-residue-free shampoos), physical stress (tight ponytails, heavy styling), and natural weak spots in some hair types. At King Tea, we identify the specific cause of your damage and teach you prevention strategies to protect your repaired locs."
+    },
+    {
+      "question": "How long do dreadlock repairs last?",
+      "answer": "When done professionally and properly maintained, repairs should be permanent. The repaired sections become integrated into the loc structure and continue maturing normally. However, if the cause of damage isn't addressed (like over-tightening or wrong products), damage can recur. We provide education on preventing re-damage. With proper care following our guidance, your repaired locs should remain strong and healthy indefinitely."
+    },
+    {
+      "question": "Will repaired locs look different from undamaged ones?",
+      "answer": "Our goal is seamless repair. With expert technique, repaired locs blend naturally with healthy locs. Fresh repairs may look slightly different initially but integrate and mature over 2-3 months. For severe repairs requiring grafting or major reconstruction, there may be subtle differences, but we work to minimize visibility. Most clients find that after the settling period, they can't even identify which locs were repaired."
+    },
+    {
+      "question": "How much does dreadlock repair cost at King Tea Roodepoort?",
+      "answer": "Repair pricing starts at R300 for standard repair work on a few problematic locs. More extensive damage affecting multiple locs or requiring complex techniques may cost R400-500. We provide consultation before service where we assess damage and give accurate pricing. We believe in transparent pricing and never surprise you with unexpected costs. For the value of saving years of loc growth, repair is almost always worth the investment."
+    },
+    {
+      "question": "Can I prevent my locs from getting damaged in the future?",
+      "answer": "Absolutely! Prevention is key. Best practices include: getting professional maintenance every 4-6 weeks (avoid over-tightening by going too frequently), using only residue-free, loc-safe products, avoiding harsh chemicals, being gentle when styling, sleeping with satin/silk protection, addressing problems early before they worsen, and choosing an experienced loctician like King Tea. We provide personalized prevention advice based on your specific hair type and damage history."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock repair",
+    "loc repair",
+    "fix damaged dreadlocks",
+    "thinning locs repair",
+    "broken dreadlock repair",
+    "loc restoration",
+    "dreadlock damage repair"
+  ],
+
+  "localKeywords": [
+    "dreadlock repair Roodepoort",
+    "loc repair Roodepoort",
+    "fix damaged locs Roodepoort",
+    "Cosmo City loc repair",
+    "dreadlock specialist Roodepoort",
+    "loc restoration Roodepoort",
+    "King Tea Dreadlocks Roodepoort"
+  ],
+
+  "serviceArea": "Roodepoort, Cosmo City, Honeydew, Florida, Northgate, Randburg, Constantia Kloof",
+  "nearbyLandmarks": [
+    "Cosmo City Shopping Centre",
+    "Clearwater Mall",
+    "Northgate Shopping Centre",
+    "Johannesburg Botanical Garden",
+    "Florida Lake"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Repair Consultation - R300",
+  "ctaSecondary": "WhatsApp for Damage Assessment",
+
+  "testimonials": [
+    {
+      "name": "Kgotso M.",
+      "location": "Cosmo City, Roodepoort",
+      "text": "I thought I'd have to cut my thinning locs and start over. King Tea saved them! The repair work is incredible - you can't even tell which ones were damaged. So grateful for their expertise!",
+      "rating": 5,
+      "service": "Dread Repair"
+    },
+    {
+      "name": "Precious N.",
+      "location": "Florida",
+      "text": "Had several breaking locs from over-tightening at another salon. King Tea not only repaired them but taught me how to prevent it happening again. My locs are stronger than ever. Best R300 I ever spent!",
+      "rating": 5,
+      "service": "Dread Repair"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "dreadlock-twist",
+    "dreadlock-wash"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing for 7-10 days after repair to allow repairs to set",
+    "Be extra gentle with repaired locs for first 2-4 weeks",
+    "Sleep with satin or silk scarf protection",
+    "Avoid tight styling that stresses repaired areas",
+    "Use only recommended loc-safe products",
+    "Monitor repaired areas and contact us if concerns arise",
+    "Follow prevention strategies we discussed",
+    "Schedule regular maintenance to prevent future damage"
+  ],
+
+  "contraindications": [
+    "Active scalp infections in damaged areas",
+    "Locs damaged by severe burns or injuries",
+    "Extremely compromised hair health requiring medical attention first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Repair can be done year-round. However, protecting repaired locs from excessive sun, chlorine, and harsh weather helps healing. Johannesburg's moderate climate is ideal for loc repair recovery.",
+  "specialOffers": "Combine repair with our wash service for freshly clean, repaired locs!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Repair Service",
+    "description": "Expert dreadlock repair in Roodepoort, Cosmo City. Fix thinning, breaking, or damaged locs from R300. Professional restoration techniques.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Chisnau Crescent, Cosmo City",
+        "addressLocality": "Roodepoort",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "+27747903768"
+    },
+    "areaServed": "Roodepoort, Cosmo City, Honeydew, Florida, and Western Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

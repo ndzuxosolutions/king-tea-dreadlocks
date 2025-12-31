@@ -1,0 +1,274 @@
+{
+  "id": "twist-and-style-orange-farm",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Orange Farm",
+  "locationSlug": "orange-farm",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Twist & Style Orange Farm - Loc Styling R200 | King Tea",
+  "metaDescription": "Twist & style dreadlocks in Orange Farm R200. Professional retwist plus creative styling in 1.5 hours. Perfect for events. Call 074 790 3768!",
+  "heroHeadline": "Twist & Style Dreadlocks in Orange Farm",
+  "heroSubheadline": "Fresh Retwist + Creative Styling - R200 for 1.5 Hours",
+
+  "description": "Twist & Style is our premium service combining professional retwisting with creative styling options for Orange Farm's vibrant loc community. This 1.5-hour service gives you tight, freshly maintained locs plus beautiful styling perfect for special occasions, photoshoots, work events, or when you simply want to look your absolute best.\n\nServing Orange Farm's 180,000 residents, we understand that your dreadlocks are a powerful expression of identity, culture, and personal style. Our Twist & Style service goes beyond basic maintenance to create stunning looks that showcase your locs' versatility and beauty. Whether you prefer elegant updos, intricate braided patterns, half-up styles, or adorned looks with loc jewelry, our 10+ years of experience ensures flawless execution.\n\nOrange Farm's dynamic social scene—from community events to family celebrations—means you need loc styling that makes a statement. Our stylists are skilled in both traditional African styling techniques and contemporary loc fashion trends. We'll work with you to create a look that fits your vision, face shape, and the occasion while maintaining the health and integrity of your locs.\n\nAt R200, our Twist & Style service offers exceptional value—less than booking retwist and styling separately. We serve Orange Farm and surrounding southern Johannesburg areas with the same expert care and creativity that has made us trusted loc specialists across the region. Book your Twist & Style appointment today and experience the King Tea difference.",
+
+  "shortDescription": "Professional twist & style in Orange Farm for R200. Combines expert retwist with creative styling in 1.5 hours. Perfect for events, photos, or special occasions. Updos, braids, and custom designs. Call King Tea Dreadlocks at 074 790 3768 to book.",
+
+  "pricing": {
+    "basePrice": "R200",
+    "priceRange": "R200 - R250",
+    "currency": "ZAR",
+    "pricingNote": "Price includes retwist plus one styling option. Elaborate designs or loc jewelry may incur small additional charge."
+  },
+
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book in advance for weekend appointments in Orange Farm.",
+
+  "benefits": [
+    "Complete retwist plus creative styling",
+    "Perfect for Orange Farm events and occasions",
+    "Saves money vs. separate services",
+    "Elegant updos and braided designs",
+    "Custom looks for your face shape",
+    "Professional photos-ready styling",
+    "Long-lasting, beautiful results",
+    "Expert creative styling from 10+ years specialists",
+    "Community pricing at R200"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Vision",
+      "description": "We discuss your desired look, the occasion, and what styles would best complement your loc length, face shape, and personal aesthetic. Bring reference photos if you have specific ideas."
+    },
+    {
+      "step": 2,
+      "title": "Professional Retwist",
+      "description": "We begin with a thorough retwist, tightening new growth and refreshing your entire loc structure using healthy tension techniques. This creates the perfect foundation for styling."
+    },
+    {
+      "step": 3,
+      "title": "Loc Preparation for Styling",
+      "description": "Your locs are prepared specifically for the chosen style—sectioned, smoothed, and organized for optimal styling results."
+    },
+    {
+      "step": 4,
+      "title": "Creative Styling",
+      "description": "We execute your chosen style with expert precision—whether updo, braided design, half-up look, or custom creation. Each loc is placed deliberately for a polished, professional finish."
+    },
+    {
+      "step": 5,
+      "title": "Finishing & Securing",
+      "description": "The style is secured using appropriate methods that hold without damage. We add any finishing touches like loc jewelry, wraps, or accessories if desired."
+    },
+    {
+      "step": 6,
+      "title": "Maintenance Guidance",
+      "description": "We provide specific instructions on how to maintain the style, how long it will last, and how to take it down safely when you're ready for a new look."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring photos of styles you love. We'll discuss what's achievable with your loc length and the best options for your occasion.",
+    "preparation": "Come with clean, dry locs. Wear a button-up shirt if getting updo (easier to remove without disturbing style).",
+    "duringService": "1.5 hours of pampering. Retwist comes first (1 hour), then styling (30 minutes). You'll leave looking absolutely stunning.",
+    "aftercare": "Depending on the style, it can last 1-2 weeks. Sleep with satin scarf to preserve it. We'll show you how to refresh it if needed."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in loc styling and design",
+    "Trained in traditional and modern styling techniques",
+    "Serving Orange Farm's creative loc community"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and styling",
+  "guarantees": [
+    "Secure, long-lasting styling",
+    "No damage to locs or hairline",
+    "Photo-ready results",
+    "Satisfaction guaranteed",
+    "Community-focused care in Orange Farm"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful dreadlock styling in Orange Farm",
+      "caption": "Twist & Style Excellence - King Tea Dreadlocks Orange Farm"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Creative loc styling Orange Farm",
+        "caption": "Stunning styles for every occasion"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional dreadlock updo styling",
+        "caption": "Elegant updos and braided designs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fresh twist and style Orange Farm",
+        "caption": "Fresh retwist with creative styling"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock styling for Orange Farm residents",
+        "caption": "Custom looks for your unique style"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Popular Loc Styles for Orange Farm Events",
+    "Twist & Style: Two Services in One",
+    "How to Choose the Right Style for Your Occasion",
+    "Maintaining Your Styled Locs",
+    "Twist & Style FAQs for Orange Farm Residents",
+    "Book Your Twist & Style in Orange Farm Today"
+  ],
+
+  "faq": [
+    {
+      "question": "What styling options are available with Twist & Style?",
+      "answer": "We offer numerous styling options! Popular choices include elegant high buns, low buns with cascading locs, half-up/half-down styles, braided crown designs, side-swept looks, mohawk-inspired styles, twisted updos, loc ponytails at various heights, and intricate pinned designs. For Orange Farm events like weddings, graduations, or community celebrations, we can create custom looks. We can also incorporate loc jewelry, wraps, beads, or cuffs if you bring them or we can provide them for a small additional fee."
+    },
+    {
+      "question": "How long will my styled locs last?",
+      "answer": "Styling longevity depends on the complexity and your activities. Simple updos or ponytails can last 1-2 weeks with proper care (sleeping in satin scarf, minimal manipulation). More intricate pinned or braided styles typically last 3-7 days. For Orange Farm residents attending weekend events, getting styled on Friday means you'll look perfect through Sunday. We'll advise you on the expected duration of your specific style and how to maintain or refresh it."
+    },
+    {
+      "question": "Do my locs need to be a certain length for styling?",
+      "answer": "Locs as short as shoulder-length can be styled, though options increase with length. Shorter locs (shoulder-length to mid-back) work beautifully for buns, ponytails, and simple updos. Longer locs (mid-back and beyond) allow for more elaborate braided designs and cascading styles. During consultation, we'll show you what's possible with your current length and suggest styles that will look stunning on you."
+    },
+    {
+      "question": "Can you style locs at any maturation stage?",
+      "answer": "We can style locs at most stages, but mature locs (6+ months old) hold styles best. Younger locs (under 6 months) are more fragile and limited in styling options—we typically recommend simple ponytails or buns for these. Brand new starter locs should generally be left down to lock properly. We'll assess your locs during consultation and recommend appropriate styling based on their maturation. Orange Farm clients with newer locs can still get the retwist portion and simple styling."
+    },
+    {
+      "question": "Is Twist & Style better value than booking retwist and styling separately?",
+      "answer": "Absolutely! Booking retwist (R150) and styling separately would cost R200-250 total. Our Twist & Style package is R200, saving you money and time. You get both services in one 1.5-hour appointment instead of two separate visits. For busy Orange Farm residents, this efficiency is invaluable. You save on travel time and costs too. The combined service is our most popular option for clients with upcoming events."
+    },
+    {
+      "question": "Should I bring hair accessories or jewelry for styling?",
+      "answer": "You can! If you have specific loc jewelry, wraps, beads, or accessories you'd like incorporated, bring them to your appointment. We have some basic options available, but personalized pieces make your look unique. Many Orange Farm clients bring cultural or meaningful accessories for special events. Just ensure metal jewelry is smooth (no sharp edges that could snag locs)."
+    },
+    {
+      "question": "How do I take down the style when I'm ready?",
+      "answer": "We'll show you exactly how to safely remove the style without damaging your locs. Most styles can be gently unpinned or unbraided. Take your time and be gentle—never force or pull. If you're nervous about taking it down yourself, you can return for a quick (free) takedown. Your retwist will still look fresh for weeks after the style comes down, so you get extended value from the service."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock styling",
+    "loc updo",
+    "twist and style",
+    "loc hairstyles",
+    "dreadlock designs",
+    "loc braiding",
+    "event styling",
+    "loc fashion"
+  ],
+
+  "localKeywords": [
+    "twist and style Orange Farm",
+    "loc styling Orange Farm",
+    "dreadlock updo Orange Farm",
+    "Orange Farm loc hairstyles",
+    "event styling Orange Farm",
+    "King Tea styling Orange Farm",
+    "loc braiding Orange Farm township",
+    "Orange Farm dreadlock fashion"
+  ],
+
+  "serviceArea": "Orange Farm, Drieziek, Stretford, Golden Gardens, and surrounding southern Johannesburg areas",
+  "nearbyLandmarks": [
+    "Orange Farm Mall",
+    "Stretford Extension",
+    "Drieziek Township",
+    "Golden Gardens",
+    "Orange Farm Clinic"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style - R200",
+  "ctaSecondary": "WhatsApp for Styling Appointment",
+
+  "testimonials": [
+    {
+      "name": "Nomvula P.",
+      "location": "Orange Farm",
+      "text": "Got my twist & style for my sister's wedding. I looked AMAZING! Everyone was asking who did my locs. King Tea is the best in Orange Farm!",
+      "rating": 5,
+      "service": "Twist & Style"
+    },
+    {
+      "name": "Bongani M.",
+      "location": "Stretford, Orange Farm",
+      "text": "The updo lasted me a full week and still looked fresh. Great value for R200. Professional service and my locs looked incredible for family photos.",
+      "rating": 5,
+      "service": "Twist & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "crotchet-and-style"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin or silk scarf every night to preserve style",
+    "Avoid excessive manipulation or touching",
+    "Light oil spray if scalp feels dry (not heavy products)",
+    "Avoid washing while styled (wait until style is removed)",
+    "Gently smooth any loose locs back into place",
+    "Take photos—your style is photo-ready!"
+  ],
+
+  "contraindications": [
+    "Severely damaged or breaking locs (repair needed first)",
+    "Brand new locs under 2 weeks old",
+    "Active scalp infections or severe irritation"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations, especially for weekend appointments",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Orange Farm's summer humidity (November-February) may affect style longevity slightly. Winter (May-August) is ideal for long-lasting styles. Plan accordingly for outdoor events.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Dreadlock Twist & Style Service",
+    "description": "Professional retwist plus creative styling for Orange Farm residents. Perfect for events, photos, and special occasions.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orange Farm",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orange Farm and Southern Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "200",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "id": "dreadlock-twist-orlando",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Orlando",
+  "locationSlug": "orlando",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Orlando Soweto - Expert Retwist R150 | King Tea",
+  "metaDescription": "Professional dreadlock twisting in Orlando, Soweto from R150. Expert loc maintenance and tightening. 1-hour service. Call King Tea 074 790 3768 today!",
+  "heroHeadline": "Expert Dreadlock Twist & Retwist Service in Orlando, Soweto",
+  "heroSubheadline": "Maintain Tight, Neat Locs - Professional Twisting from R150 for 1 Hour",
+
+  "description": "Regular retwisting is essential for maintaining neat, tight dreadlocks and ensuring healthy growth. At King Tea Dreadlocks, serving Orlando and the greater Soweto community, we provide expert dreadlock twisting services that keep your locs looking fresh and well-maintained.\n\nOur experienced locticians understand the unique characteristics of African hair and use proven techniques to tighten new growth at the roots without causing tension damage. Whether you have traditional locs, sisterlocks, or freeform dreads, we customize our twisting method to suit your specific loc type and desired aesthetic. The goal is always to maintain the integrity of your locs while promoting healthy growth and a polished appearance.\n\nDuring your 1-hour twisting session, we carefully work through each individual loc, addressing new growth, smoothing frizz, and ensuring even tension throughout. This prevents weak spots, breakage, and the dreaded thinning that can occur with improper maintenance. We use quality, residue-free products that won't build up inside your locs or create sticky, waxy accumulation.\n\nServing Orlando residents and surrounding Soweto townships for over 10 years, King Tea has become the trusted name in professional loc care. We understand that your dreadlocks are more than just a hairstyle - they're a commitment, a statement, and part of your identity. That's why we treat every client's locs with the respect and expertise they deserve. Whether you're maintaining starter locs that need frequent attention or mature dreads requiring quarterly touch-ups, we provide consistent, reliable service at affordable rates. Join hundreds of satisfied Orlando clients who trust King Tea for their regular loc maintenance needs.",
+
+  "shortDescription": "Expert dreadlock twisting service in Orlando, Soweto for R150. Professional retwist in 1 hour to maintain tight, neat locs. Gentle technique prevents damage while promoting healthy growth. 10+ years serving Soweto. Book King Tea Dreadlocks - 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R200",
+    "currency": "ZAR",
+    "pricingNote": "Base price R150 for standard length. Very long or thick locs may incur additional charges."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Walk-ins welcome, appointments recommended for guaranteed time slot.",
+
+  "benefits": [
+    "Professional retwisting maintains neat, tight locs",
+    "Prevents frizz and promotes healthy loc growth",
+    "Gentle technique avoids tension damage to hairline",
+    "Customized approach for your specific loc type",
+    "Uses residue-free, loc-safe products",
+    "Addresses new growth at the roots effectively",
+    "Affordable R150 pricing - best value in Soweto",
+    "Quick 1-hour service perfect for busy schedules",
+    "10+ years expertise serving Orlando community"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Loc Assessment",
+      "description": "We examine your locs to assess new growth, identify any problem areas, and determine the best twisting technique for your hair texture and loc maturity level."
+    },
+    {
+      "step": 2,
+      "title": "Product Application",
+      "description": "We apply appropriate loc-safe products to facilitate smooth twisting without buildup. Products are chosen based on your hair type and climate considerations for Orlando's environment."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting",
+      "description": "Each individual loc is twisted at the root using proper technique and tension. We work methodically through all sections, ensuring consistent tightness and neat appearance."
+    },
+    {
+      "step": 4,
+      "title": "Frizz Smoothing",
+      "description": "Any loose hairs or frizz are carefully incorporated into the locs using palm rolling or interlocking methods, depending on your preference and loc type."
+    },
+    {
+      "step": 5,
+      "title": "Quality Check",
+      "description": "We inspect all locs to ensure even tension, proper tightness, and consistent appearance throughout. Any adjustments needed are made at this stage."
+    },
+    {
+      "step": 6,
+      "title": "Finishing & Advice",
+      "description": "Final touches are applied, and we provide guidance on when your next retwist should be scheduled and how to maintain your locs between appointments."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Quick assessment of your loc condition and discussion of any concerns about growth, thinning, or maintenance schedule.",
+    "preparation": "Come with clean, dry locs if possible. Wear comfortable clothing for your 1-hour appointment.",
+    "duringService": "You'll feel gentle pulling as we work through each loc. Some scalp tightness is normal but should never be painful. Speak up if you feel discomfort.",
+    "aftercare": "Your locs will look neat and feel tighter. Avoid heavy manipulation for 24-48 hours. Next retwist typically needed in 4-8 weeks depending on hair growth."
+  },
+
+  "qualifications": [
+    "10+ years professional loctician experience",
+    "Expert in all loc installation and maintenance methods",
+    "Specialized training in African hair textures",
+    "Master of tension control to prevent damage"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle, damage-free twisting technique",
+    "Consistent tension throughout all locs",
+    "Satisfaction guaranteed with results",
+    "Professional service every visit"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock twisting service in Orlando Soweto",
+      "caption": "Expert Loc Retwisting in Orlando, Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Well-maintained twisted dreadlocks",
+        "caption": "Neat, tight locs after professional retwist"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Loctician performing professional twist service",
+        "caption": "Expert twisting technique by King Tea specialists"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Healthy maintained dreadlocks showing proper growth",
+        "caption": "Healthy locs with regular maintenance"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional dreadlock styling and maintenance",
+        "caption": "Quality loc care results"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Retwisting is Essential for Orlando Residents",
+    "Our Professional Loc Twisting Process",
+    "Benefits of Expert Dreadlock Maintenance in Soweto",
+    "How Often Should You Retwist Your Locs?",
+    "Serving Orlando and Greater Soweto for 10+ Years",
+    "Dreadlock Twisting FAQs for Orlando Community",
+    "Book Your R150 Retwist Service in Orlando Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks retwisted in Orlando?",
+      "answer": "Most Orlando and Soweto clients need retwisting every 4-8 weeks depending on hair growth rate and desired neatness level. Those with faster-growing hair may prefer monthly retwists to maintain a polished look, while others with slower growth can extend to 6-8 weeks. Starter locs (less than 6 months old) typically benefit from more frequent retwisting every 3-4 weeks. We'll assess your specific needs and recommend an ideal schedule during your appointment at King Tea."
+    },
+    {
+      "question": "Will frequent retwisting damage my locs or hairline?",
+      "answer": "When done properly with the right technique and tension, regular retwisting won't damage your locs or hairline. At King Tea, we use gentle methods that maintain your locs without excessive pulling or stress on the roots. The key is avoiding too-tight twisting, which we're careful to prevent. We've been safely maintaining Orlando residents' dreadlocks for over 10 years without causing damage. It's actually neglecting retwists that can lead to problems like severe matting and breakage."
+    },
+    {
+      "question": "What's the difference between palm rolling and interlocking?",
+      "answer": "Palm rolling involves rolling the loc between your palms to tighten and smooth it - this is gentle and creates a cylindrical shape. Interlocking uses the end of the loc pulled through the root to tighten it - this creates a more secure, longer-lasting result but can look slightly square at the base. At King Tea in Orlando, we use both techniques depending on your loc type, hair texture, and preferences. Many Soweto clients prefer palm rolling for a traditional look, while others choose interlocking for low maintenance."
+    },
+    {
+      "question": "Can you retwist locs that were started somewhere else?",
+      "answer": "Absolutely! We regularly maintain locs that were started at other salons or even self-started. Our Orlando studio welcomes all clients regardless of where your loc journey began. During your first visit, we'll assess your locs, understand your current maintenance routine, and ensure we continue caring for them properly. Many clients have switched to King Tea from other Soweto salons and never looked back due to our gentle technique and consistent results."
+    },
+    {
+      "question": "Should I wash my locs before coming for a retwist?",
+      "answer": "Yes, we recommend washing your locs 1-2 days before your retwist appointment. Clean locs are easier to work with and allow better product penetration. However, don't wash immediately before (same day) as locs should be completely dry for twisting. If you can't wash beforehand, that's okay - we can work with your locs as they are, though clean locs do give better results. Orlando clients can also add our R50 wash service to your retwist appointment."
+    },
+    {
+      "question": "What products do you use for retwisting?",
+      "answer": "We use high-quality, residue-free loc products specifically designed for African hair textures. These include natural gels, creams, and oils that provide hold without waxy buildup. We avoid heavy butters and petroleum-based products that can accumulate inside locs over time. All products are safe for the Johannesburg climate and suitable for Orlando's environmental conditions. We can also accommodate preferences for specific product types if you have favorites."
+    },
+    {
+      "question": "Is R150 the total cost for retwisting in Orlando?",
+      "answer": "R150 is our standard price for retwisting service in Orlando for most loc lengths and densities. This covers a full 1-hour session addressing all your locs. Extra-long locs (mid-back or longer) or exceptionally thick/dense hair may incur a small additional charge of R50-100, which we'll discuss upfront. We believe in transparent pricing and no hidden fees. This R150 rate makes King Tea one of the most affordable professional locticians in Soweto."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc retwist",
+    "dreadlock maintenance",
+    "palm rolling",
+    "loc tightening",
+    "professional loctician",
+    "African hair care",
+    "loc grooming"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Orlando",
+    "loc retwist Orlando Soweto",
+    "Orlando dreadlock maintenance",
+    "Soweto loctician",
+    "dreadlocks Orlando township",
+    "Orlando loc care",
+    "King Tea Orlando",
+    "Soweto hair salon",
+    "Orlando twist service"
+  ],
+
+  "serviceArea": "Orlando, Dobsonville, Meadowlands, Diepkloof, Tladi, Moletsane, and greater Soweto townships",
+  "nearbyLandmarks": [
+    "Orlando Stadium",
+    "Orlando Towers",
+    "Vilakazi Street",
+    "Orlando West Community Center",
+    "Orlando East",
+    "Dobsonville Mall",
+    "Bara Taxi Rank"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R150 Retwist in Orlando",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {
+      "name": "Mandla K.",
+      "location": "Orlando West",
+      "text": "King Tea has been doing my retwists for 3 years. Always neat, never too tight, and my locs are healthier than ever. Best loctician in Soweto!",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Zanele P.",
+      "location": "Orlando East",
+      "text": "I drive from Diepkloof to Orlando just for King Tea! The retwist service is professional, affordable, and my locs always look amazing. R150 is such good value!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing locs for 1-2 weeks after retwist to allow them to set",
+    "Sleep with a satin or silk scarf/bonnet to maintain neatness",
+    "Avoid excessive manipulation or pulling at roots for 48 hours",
+    "Apply light oil to scalp if experiencing any dryness",
+    "Keep locs separated - don't allow them to marry or combine",
+    "Schedule next retwist in 4-8 weeks based on growth"
+  ],
+
+  "contraindications": [
+    "Severe scalp inflammation or infection",
+    "Recent chemical relaxer or color (wait 2-4 weeks)",
+    "Active traction alopecia (consult first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24-hour cancellation notice appreciated to avoid R50 fee",
+    "reschedulingPolicy": "Reschedule up to 4 hours before without penalty"
+  },
+
+  "seasonalNotes": "Winter months in Johannesburg may require more scalp moisturizing between retwists due to dryness. Summer humidity may cause faster loc frizzing, requiring more frequent maintenance.",
+  "specialOffers": "Combine retwist + wash for R190 (save R10)!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twist & Retwist Service in Orlando, Soweto",
+    "description": "Expert dreadlock twisting and maintenance service in Orlando township. Professional retwist for tight, neat locs. 1 hour service from R150.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orlando, Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orlando and Greater Soweto Townships",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

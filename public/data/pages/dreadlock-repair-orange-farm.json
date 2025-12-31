@@ -1,0 +1,273 @@
+{
+  "id": "dreadlock-repair-orange-farm",
+  "service": "Dread Repair",
+  "serviceSlug": "dreadlock-repair",
+  "location": "Orange Farm",
+  "locationSlug": "orange-farm",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Repair Orange Farm - Fix Damaged Locs R300",
+  "metaDescription": "Professional dreadlock repair in Orange Farm R300. Fix thinning, breaking, unraveling locs in 2 hours. Expert restoration. Call 074 790 3768!",
+  "heroHeadline": "Expert Dreadlock Repair Service in Orange Farm",
+  "heroSubheadline": "Restore Damaged, Thinning & Breaking Locs - R300 for 2 Hours",
+
+  "description": "Dreadlock damage can be heartbreaking—thinning sections, breaking locs, unraveling tips, or weak spots that threaten years of loc growth. At King Tea Dreadlocks, we bring expert dreadlock repair services to Orange Farm's community of 180,000 residents, specializing in restoring damaged locs to health and strength.\n\nOrange Farm residents come to us with various loc issues: damage from previous stylists who twisted too tightly, thinning from traction alopecia, breaking from chemical treatments, unraveling from improper maintenance, or weak spots from neglect. Our 10+ years of experience means we've seen and successfully repaired every type of loc damage imaginable. We use combination techniques including crotchet reinforcement, strategic combining of weak locs, tip repair, and root strengthening.\n\nLoc repair is intricate work requiring patience, skill, and deep understanding of loc structure. We assess each damaged area individually and apply appropriate repair techniques. Some locs can be reinforced and saved. Others may need to be strategically combined with neighboring locs to create stronger, thicker ones. Broken tips can be crocheted closed. Thinning sections can be thickened. Our goal is always to preserve as much of your loc journey as possible while ensuring future health and strength.\n\nAt R300 for 2 hours of specialized repair work, we serve Orange Farm with the same expert care that has made us trusted loc repair specialists across Johannesburg. Don't give up on your damaged locs—book a repair consultation today.",
+
+  "shortDescription": "Professional dreadlock repair in Orange Farm for R300. Fix thinning, breaking, damaged locs in 2 hours. Expert restoration techniques. Save your loc journey. Call King Tea Dreadlocks at 074 790 3768 for repair consultation.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R500",
+    "currency": "ZAR",
+    "pricingNote": "Price depends on extent of damage. Consultation determines exact cost. Severe damage to many locs may require multiple sessions."
+  },
+
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Repair consultations available in Orange Farm.",
+
+  "benefits": [
+    "Save years of loc growth from damage",
+    "Fix thinning and weak spots",
+    "Repair breaking or unraveling locs",
+    "Strengthen compromised sections",
+    "Restore loc uniformity and appearance",
+    "Prevent further damage",
+    "Expert assessment and customized repair",
+    "Affordable R300 starting price",
+    "10+ years repair expertise"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Damage Assessment",
+      "description": "We thoroughly examine all your locs to identify damaged areas, assess severity, and determine which repair techniques will be most effective for your specific situation."
+    },
+    {
+      "step": 2,
+      "title": "Repair Plan Discussion",
+      "description": "We explain what we found, which locs can be saved, which may need combining, and provide honest assessment of expected results and costs."
+    },
+    {
+      "step": 3,
+      "title": "Strategic Repair Execution",
+      "description": "Using crotchet, combining, reinforcement, and other techniques, we systematically repair each damaged area with meticulous care and precision."
+    },
+    {
+      "step": 4,
+      "title": "Strengthening & Reinforcement",
+      "description": "Repaired areas are reinforced to prevent immediate re-damage. We ensure repaired locs match surrounding locs in appearance as much as possible."
+    },
+    {
+      "step": 5,
+      "title": "Prevention Education",
+      "description": "We identify what caused the damage and provide guidance on preventing future issues—whether tension, products, maintenance frequency, or technique."
+    },
+    {
+      "step": 6,
+      "title": "Aftercare & Follow-up",
+      "description": "Specific aftercare instructions for healed locs. We may recommend follow-up appointments to monitor healing and provide additional reinforcement if needed."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Honest assessment of damage. We'll tell you what's realistically achievable. Some damage is repairable, some requires strategic adaptation.",
+    "preparation": "Come with dry locs. Bring photos of your locs before damage if available—helps us understand your goal aesthetic.",
+    "duringService": "Detailed, precise work. More time-intensive than regular maintenance. You'll see visible improvement by session end.",
+    "aftercare": "Repaired locs need gentle care for 2-4 weeks. Avoid excessive manipulation. We'll schedule check-in to ensure repairs are holding."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all repair techniques",
+    "Experienced with damage from all causes",
+    "Serving Orange Farm and Johannesburg townships"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlock repair",
+  "guarantees": [
+    "Honest assessment of repairability",
+    "Maximum preservation of loc length",
+    "Skilled, gentle repair techniques",
+    "Prevention education included",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock repair service Orange Farm",
+      "caption": "Expert Loc Repair - King Tea Dreadlocks Orange Farm"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Repaired dreadlocks Orange Farm",
+        "caption": "Restored locs with expert repair"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock damage repair Orange Farm",
+        "caption": "Fixing thinning and breaking locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loc repair techniques",
+        "caption": "Expert techniques for loc restoration"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Healthy restored dreadlocks",
+        "caption": "Strong, healthy locs after repair"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Common Types of Dreadlock Damage in Orange Farm",
+    "Can Damaged Locs Be Repaired?",
+    "Our Professional Repair Process",
+    "Preventing Future Loc Damage",
+    "Dreadlock Repair FAQs for Orange Farm Residents",
+    "Book Your Loc Repair Consultation in Orange Farm"
+  ],
+
+  "faq": [
+    {
+      "question": "What types of loc damage can you repair?",
+      "answer": "We repair most types of loc damage: thinning from excessive tension, breaking from chemical damage, unraveling tips, weak spots from poor maintenance, loops and bumps, damage from improper crotchet or interlocking, traction alopecia at hairline, and locs that are separating or coming apart. The only damage we typically cannot repair is locs that have completely broken off at the root—though we can help you grow new locs in those areas. Orange Farm clients come to us with all types of damage, often from previous stylists, and we have successfully restored thousands of locs over our 10+ years in business."
+    },
+    {
+      "question": "How long do dreadlock repairs last?",
+      "answer": "Properly done repairs can be permanent if you maintain your locs correctly going forward. The key is addressing whatever caused the damage initially. If traction caused thinning, we repair the damage AND educate you on healthy tension. If chemical damage caused breaking, we reinforce the locs AND advise avoiding those products. Orange Farm clients whose repairs fail usually did not follow aftercare advice or returned to the damaging practices. Follow our prevention guidance and your repaired locs should remain strong indefinitely."
+    },
+    {
+      "question": "Will repaired locs look the same as undamaged ones?",
+      "answer": "We strive for natural appearance, but some repairs are visible, especially initially. For example, if we combine two thin locs into one thicker loc, there may be a visible joining point that will blend over 3-6 months as the combined loc matures together. Crocheted repairs of tips or weak spots are typically quite invisible once settled. We are always honest during consultation about expected aesthetic results—we want your locs to look as natural as possible while being structurally sound."
+    },
+    {
+      "question": "How much does loc repair cost in Orange Farm?",
+      "answer": "Starting price is R300 for 2 hours addressing moderate damage to several locs. Extensive damage affecting many locs may cost R400-500 or require multiple sessions. During free consultation, we assess your damage and provide exact pricing before starting any work. We will never surprise you with costs. Orange Farm residents appreciate our transparent, fair pricing. Some clients need one repair session, others benefit from 2-3 sessions spaced apart for severe damage."
+    },
+    {
+      "question": "Should I just cut off damaged locs and start over?",
+      "answer": "Only in extreme cases! Most damage is repairable. Cutting means losing years of growth and starting your loc journey over. Unless locs are severely damaged throughout (very rare), repair is usually the better choice. During consultation, we will honestly tell you if cutting is necessary or if repair is viable. Many Orange Farm clients thought they would have to cut their locs until we showed them repair was possible. We have saved locs that other stylists said were hopeless."
+    },
+    {
+      "question": "Can you prevent loc damage during regular maintenance?",
+      "answer": "Absolutely! Most loc damage is preventable with proper technique. At King Tea Dreadlocks, we use healthy tension (never too tight), appropriate products (no heavy buildups), correct technique (no root damage), and proper maintenance frequency. Many Orange Farm clients come to us after experiencing damage elsewhere. Once they switch to our gentle, expert care, their locs thrive. Prevention is always better than repair—that is why we educate all our clients on proper care practices."
+    },
+    {
+      "question": "What causes dreadlock damage in Orange Farm?",
+      "answer": "Common causes include: excessive tightness from stylists prioritizing neatness over health, using heavy products that cause buildup and weakness, insufficient maintenance allowing severe matting and tangling, chemical treatments (relaxers, colors) weakening loc structure, pulling from styling causing traction alopecia, neglect leading to interlocking and combining, and DIY maintenance without proper knowledge. We see all these issues in Orange Farm and have developed expertise in repairing each type of damage. Our goal is not just to fix damage, but to educate you on preventing it from happening again."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock repair",
+    "loc damage",
+    "thinning locs",
+    "breaking dreadlocks",
+    "loc restoration",
+    "damaged locs",
+    "loc repair service",
+    "fix dreadlocks"
+  ],
+
+  "localKeywords": [
+    "dreadlock repair Orange Farm",
+    "loc damage Orange Farm",
+    "fix thinning locs Orange Farm",
+    "broken locs repair Orange Farm",
+    "Orange Farm loc restoration",
+    "damaged dreadlocks Orange Farm township",
+    "King Tea repair Orange Farm",
+    "loc specialist Orange Farm"
+  ],
+
+  "serviceArea": "Orange Farm, Drieziek, Stretford, Golden Gardens, and surrounding southern Johannesburg areas",
+  "nearbyLandmarks": [
+    "Orange Farm Mall",
+    "Stretford Extension",
+    "Drieziek Township",
+    "Golden Gardens",
+    "Orange Farm Clinic"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Repair Consultation - Free",
+  "ctaSecondary": "WhatsApp for Loc Repair",
+
+  "testimonials": [
+    {
+      "name": "Thabiso L.",
+      "location": "Orange Farm",
+      "text": "My locs were so thin from bad maintenance. King Tea repaired them beautifully! They're strong again and look so much better. I thought I'd have to cut them—so grateful!",
+      "rating": 5,
+      "service": "Dread Repair"
+    },
+    {
+      "name": "Mpho K.",
+      "location": "Drieziek, Orange Farm",
+      "text": "Had severe breakage from relaxer damage. King Tea fixed what I thought was unfixable. My locs are healthy again. Best repair specialist in Orange Farm!",
+      "rating": 5,
+      "service": "Dread Repair"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "dreadlock-twist",
+    "dreadlock-wash"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing for 2 weeks to allow repairs to settle",
+    "Be extremely gentle with repaired locs for first month",
+    "Avoid tight styling or manipulation of repaired areas",
+    "Follow prevention advice to avoid re-damage",
+    "Schedule follow-up check-in after 4-6 weeks",
+    "Report any concerns immediately—early intervention prevents worse damage"
+  ],
+
+  "contraindications": [
+    "Locs completely broken off at root (new growth needed)",
+    "Active infections in damaged areas (treat medically first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Repair consultations are free. Please provide 24 hours notice if canceling.",
+    "reschedulingPolicy": "Reschedule anytime without penalty"
+  },
+
+  "seasonalNotes": "Loc damage can worsen quickly. Do not wait—Orange Farm's climate will not significantly affect repair, so book as soon as you notice damage.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Repair Service",
+    "description": "Expert dreadlock repair in Orange Farm. Fix thinning, breaking, damaged locs. Restore strength and appearance.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orange Farm",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orange Farm and Southern Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

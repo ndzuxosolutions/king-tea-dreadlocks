@@ -1,0 +1,75 @@
+{
+  "id": "dreadlock-wash-alexandra",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Alexandra",
+  "locationSlug": "alexandra",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Wash Alexandra - Professional Loc Care R50 | King Tea",
+  "metaDescription": "Expert dreadlock washing in Alexandra from R50. Fresh, clean locs in 30 mins. Residue-free products, scalp massage. Serving Alex township. Book 074 790 3768!",
+  "heroHeadline": "Professional Dreadlock Wash Service in Alexandra",
+  "heroSubheadline": "Keep Your Locs Fresh & Healthy - Only R50 for 30 Minutes",
+  "description": "Maintaining clean and healthy dreadlocks is essential in Alexandra's densely populated, active environment. At King Tea Dreadlocks, we bring professional dreadlock washing services to Alexandra residents who understand the importance of proper loc care in the township setting.\n\nOur expert stylists specialize in dreadlocks, using techniques that thoroughly cleanse without causing damage. Alexandra's urban environment means your locs accumulate dust and pollutants - our washing service removes buildup while preserving your locs' integrity. We use gentle, residue-free shampoos formulated specifically for dreadlocks.\n\nWith over 10 years of experience serving Johannesburg's diverse communities including Alexandra, we understand township life and how it affects loc care. Our R50 washing service includes scalp massage to promote healthy growth and circulation. Whether you're maintaining established locs or caring for newer dreadlocks, regular professional washing prevents odor and keeps your locs looking their best.\n\nServing Alexandra, East Bank, Far East Bank, and surrounding areas, we're committed to accessible professional loc care. Our affordable pricing ensures every Alexandra resident can maintain healthy, beautiful dreadlocks.",
+  "shortDescription": "Professional dreadlock washing in Alexandra for R50. Expert cleansing in 30 minutes. Residue-free products, scalp massage included. Convenient for Alex township residents. Book King Tea Dreadlocks - 074 790 3768.",
+  "pricing": {"basePrice": "R50", "priceRange": "R50", "currency": "ZAR", "pricingNote": "Fixed price for standard wash service."},
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended.",
+  "benefits": ["Affordable R50 price for Alexandra community", "Removes township dust and pollutants", "Prevents odor in dense urban environment", "Promotes healthy scalp", "Residue-free shampooing", "Includes scalp massage", "Maintains loc structure", "Quick 30-minute service", "Professional care"],
+  "process": [
+    {"step": 1, "title": "Consultation & Assessment", "description": "We examine your locs for buildup, scalp concerns, and tailor the wash to your needs and Alex lifestyle."},
+    {"step": 2, "title": "Pre-Wash Preparation", "description": "Locs are sectioned and prepared for thorough cleansing."},
+    {"step": 3, "title": "Gentle Shampooing", "description": "Using loc-safe shampoo, we remove dust, dirt, oil and urban buildup while maintaining structure."},
+    {"step": 4, "title": "Scalp Massage", "description": "Relaxing massage promotes circulation and ensures scalp is clean and healthy."},
+    {"step": 5, "title": "Thorough Rinsing", "description": "Complete rinse removes all shampoo and debris for healthy locs."},
+    {"step": 6, "title": "Drying & Aftercare Advice", "description": "Locs prepared for air drying with specific aftercare for Alexandra environment."}
+  ],
+  "whatToExpect": {"consultation": "Brief loc assessment and discussion of concerns.", "preparation": "Wear comfortable clothing for 30-minute session.", "duringService": "Relaxing experience with gentle handling.", "aftercare": "Locs feel lighter and fresher. Air dry 4-8 hours."},
+  "qualifications": ["10+ years dreadlock specialization", "Expert in African hair textures", "Trained in loc-safe products", "Experience serving Alexandra community"],
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": ["Gentle handling", "Residue-free shampooing", "Satisfaction guaranteed", "Professional service"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Professional dreadlock washing in Alexandra", "caption": "Expert Loc Washing - King Tea Serving Alexandra"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Healthy dreadlocks", "caption": "Clean, healthy locs"},
+      {"url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Fresh locs after wash", "caption": "Fresh after professional wash"},
+      {"url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Professional loc care", "caption": "Expert care for your locs"},
+      {"url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Healthy dreadlocks close-up", "caption": "Residue-free healthy locs"}
+    ]
+  },
+  "h2Headings": ["Why Professional Washing Matters in Alexandra", "Our Loc-Safe Process", "Benefits of Regular Maintenance", "What Makes King Tea Different", "Caring for Locs in Urban Alexandra", "FAQs", "Book Your Wash in Alexandra"],
+  "faq": [
+    {"question": "How often should I wash my locs living in Alexandra?", "answer": "We recommend every 4-6 weeks for Alexandra residents. Given the township's dense population and urban environment, regular washing is especially important to remove dust and pollutants. Monthly washes help maintain fresh, healthy locs."},
+    {"question": "Will washing cause locs to unravel?", "answer": "No, not with professional technique. Our loc-safe products and gentle methods cleanse without loosening. Mature locs are stable during washing; we take extra care with newer locs."},
+    {"question": "What products do you use?", "answer": "Premium residue-free shampoos specifically for dreadlocks. No wax, heavy oils, or buildup-causing agents. pH-balanced for scalp health."},
+    {"question": "Is R50 the complete price?", "answer": "Yes! R50 is the fixed price for standard wash - shampooing, scalp massage, rinsing, and aftercare advice. We believe in accessible professional care for Alexandra residents."},
+    {"question": "How long to air dry after washing?", "answer": "4-6 hours for thin/medium locs, 6-12 hours for thick locs. Alexandra's climate is good for air drying. Avoid sleeping with wet locs."}
+  ],
+  "keywords": ["dreadlock wash", "loc washing", "professional loc care", "loc cleansing", "dreadlock maintenance"],
+  "localKeywords": ["dreadlock wash Alexandra", "loc care Alexandra", "Alexandra dreadlock specialist", "Alex township locs", "King Tea Alexandra"],
+  "serviceArea": "Alexandra, East Bank, Far East Bank, Wynberg, Marlboro, surrounding areas",
+  "nearbyLandmarks": ["Alexandra Mall", "Eastgate Shopping Centre", "Alex FM", "Alexandra Stadium", "Pan Africa Mall"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Dreadlock Wash - R50",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+  "testimonials": [
+    {"name": "Mpho K.", "location": "Alexandra, East Bank", "text": "Best loc wash in Alex! King Tea knows how to handle locs properly. My dreads feel fresh and the price is perfect for township residents!", "rating": 5, "service": "Wash"},
+    {"name": "Lerato D.", "location": "Alexandra, Far East Bank", "text": "Living in Alexandra means dust and pollution. King Tea's washing service keeps my locs clean and healthy. I go every month!", "rating": 5, "service": "Wash"}
+  ],
+  "relatedServices": ["dreadlock-twist", "twist-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["Air dry completely (4-12 hours)", "Sit in sunlight to speed drying", "Avoid heavy products after washing", "Don't re-twist for 24 hours", "Keep locs separated while drying", "Schedule next wash in 4-6 weeks"],
+  "contraindications": ["Active scalp infections", "Severe scalp sensitivity", "Brand new locs (less than 1 week old)"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice for cancellations", "reschedulingPolicy": "Reschedule up to 4 hours before"},
+  "seasonalNotes": "Johannesburg's dry winter (May-August) may require more frequent washing for dry scalp. Summer dust may require monthly maintenance.",
+  "specialOffers": "",
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash in Alexandra",
+    "description": "Expert dreadlock washing for Alexandra residents using residue-free products with scalp massage.",
+    "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Alexandra", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "074 790 3768"},
+    "areaServed": "Alexandra and Greater Johannesburg",
+    "offers": {"@type": "Offer", "price": "50", "priceCurrency": "ZAR"}
+  }
+}

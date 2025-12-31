@@ -1,0 +1,71 @@
+{
+  "id": "dreadlock-twist-midrand",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Midrand",
+  "locationSlug": "midrand",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Twist Midrand - Expert Retwist R150 | King Tea",
+  "metaDescription": "Professional loc twisting in Midrand from R150. Expert retwist in 1 hour. Serving Midrand, Waterfall & Kyalami. Book King Tea Dreadlocks today!",
+  "heroHeadline": "Professional Dreadlock Twist Service in Midrand",
+  "heroSubheadline": "Expert Retwist Between Joburg & Pretoria - Only R150",
+  "description": "Maintaining neat, tight dreadlocks requires regular professional twisting. At King Tea Dreadlocks serving Midrand, we offer expert dreadlock twisting services that tighten your locs, encourage healthy growth, and keep your hairstyle looking fresh. Our skilled stylists use proven techniques that promote maturation without damage.\n\nMidrand residents between Johannesburg and Pretoria appreciate our convenient location and efficient service. Regular twisting maintains the cylindrical shape of your locs and prevents them from becoming loose. We work with locs at all stages using appropriate tension that achieves neatness without causing thinning or traction alopecia.\n\nServing Midrand, Waterfall Estate, Kyalami, and surrounding areas, we've become the trusted choice for professional loc maintenance. Our R150 twisting service delivers exceptional results in just 1 hour, perfect for busy Midrand professionals and commuters.",
+  "shortDescription": "Expert dreadlock twisting in Midrand for R150. Professional retwist in 1 hour. Safe techniques for healthy locs. Serving Midrand, Waterfall & Kyalami. Book King Tea today.",
+  "pricing": {"basePrice": "R150", "priceRange": "R150", "currency": "ZAR", "pricingNote": "Fixed price for standard twist service."},
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Convenient for Midrand commuters.",
+  "benefits": ["Maintains neat appearance", "Encourages healthy growth", "Prevents looseness", "Safe tension levels", "Works with all loc stages", "Affordable at R150", "Quick 1-hour service", "10+ years experience"],
+  "process": [
+    {"step": 1, "title": "Assessment & Consultation", "description": "We examine your locs' condition and determine the best maintenance approach."},
+    {"step": 2, "title": "Sectioning & Preparation", "description": "Systematic sectioning ensures we address every loc properly."},
+    {"step": 3, "title": "Root Twisting", "description": "Careful twisting of new growth at appropriate tension."},
+    {"step": 4, "title": "Palm Rolling", "description": "Smoothing and shaping for uniform maturation."},
+    {"step": 5, "title": "Quality Check", "description": "Inspection for consistent results."},
+    {"step": 6, "title": "Styling & Aftercare", "description": "Final styling with professional aftercare advice."}
+  ],
+  "whatToExpect": {
+    "consultation": "Brief discussion about your loc journey.",
+    "preparation": "Come with clean, dry locs if possible.",
+    "duringService": "Some pulling is normal. Communicate if tension feels excessive.",
+    "aftercare": "Neat, tight locs. Avoid washing for 3-5 days."
+  },
+  "qualifications": ["10+ years specialization", "Expert in all hair types", "Multiple twisting techniques", "Healthy maintenance practices"],
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": ["Safe tension levels", "Uniform appearance", "Professional technique", "Satisfaction guaranteed"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Professional dreadlock twisting in Midrand", "caption": "Expert Loc Twisting - King Tea Midrand"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Dreadlock twisting service", "caption": "Professional loc maintenance"},
+      {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Freshly twisted locs", "caption": "Fresh, neat locs"},
+      {"url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Healthy maintained locs", "caption": "Well-maintained locs"}
+    ]
+  },
+  "h2Headings": ["Why Regular Twisting is Essential", "Our Expert Process", "Serving Midrand & Waterfall", "How Often to Retwist", "Dreadlock Twisting FAQs", "Book Your Midrand Retwist"],
+  "faq": [
+    {"question": "How often should I retwist my locs in Midrand?", "answer": "Most clients need retwisting every 4-6 weeks. New locs (under 6 months) benefit from monthly maintenance. Mature locs can go 6-8 weeks. We'll recommend a personalized schedule."},
+    {"question": "Will frequent twisting damage my locs?", "answer": "Not with proper technique! We use appropriate tension that maintains neatness without causing thinning. Professional technique is key to healthy locs."},
+    {"question": "Can I wash before or after twisting?", "answer": "Wash 1-2 days before appointment. After twisting, wait 3-5 days before washing to allow new growth to settle."},
+    {"question": "Do you serve Waterfall Estate and Kyalami?", "answer": "Yes! We serve all of Midrand including Waterfall, Kyalami, Carlswald, and Glen Austin. Conveniently located for the entire area."},
+    {"question": "What's included in R150 service?", "answer": "Complete root twisting, palm rolling, quality inspection, and aftercare advice. Standard price covers most loc types."}
+  ],
+  "keywords": ["dreadlock twist", "loc retwist", "dreadlock maintenance", "palm rolling"],
+  "localKeywords": ["dreadlock twist Midrand", "loc retwist Midrand", "Waterfall dreadlock maintenance", "Kyalami loc care"],
+  "serviceArea": "Midrand, Waterfall Estate, Kyalami, Carlswald, Glen Austin",
+  "nearbyLandmarks": ["Mall of Africa", "Waterfall City", "Kyalami Corner", "Midrand Gautrain"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Retwist - R150",
+  "ctaSecondary": "WhatsApp to Book",
+  "testimonials": [
+    {"name": "Thandi K.", "location": "Midrand", "text": "Perfect service for busy commuters! Quick, professional, and my locs look amazing. R150 is great value!", "rating": 5, "service": "Twist"},
+    {"name": "Peter M.", "location": "Waterfall", "text": "King Tea is my regular spot. Professional technique, fair prices, convenient location. Highly recommend!", "rating": 5, "service": "Twist"}
+  ],
+  "relatedServices": ["dreadlock-wash", "twist-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["Avoid washing for 3-5 days", "Sleep with satin bonnet", "Minimize manipulation", "Apply light oil if needed", "Schedule next retwist in 4-6 weeks"],
+  "contraindications": ["Severe scalp conditions", "Extreme breakage", "Product allergies"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice required", "reschedulingPolicy": "Reschedule up to 4 hours before"},
+  "seasonalNotes": "Year-round service suitable for Gauteng climate.",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Professional Dreadlock Twist", "description": "Expert loc twisting in Midrand. 1-hour professional maintenance.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Midrand", "addressRegion": "Gauteng", "addressCountry": "ZA"}}, "areaServed": "Midrand, Waterfall, Kyalami", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "ZAR"}}
+}

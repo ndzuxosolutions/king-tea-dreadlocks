@@ -1,0 +1,280 @@
+{
+  "id": "dreadlock-wash-fourways",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Fourways",
+  "locationSlug": "fourways",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Fourways - Fresh, Clean Locs R50 | King Tea",
+  "metaDescription": "Professional dreadlock washing in Fourways from R50. Expert cleansing for healthy locs in 30 minutes. Serving Fourways, Dainfern & Lonehill. Book King Tea today!",
+  "heroHeadline": "Professional Dreadlock Wash Service in Fourways",
+  "heroSubheadline": "Keep Your Locs Fresh & Healthy - Only R50 for 30 Minutes",
+
+  "description": "Maintaining clean, healthy dreadlocks is essential for their longevity and appearance. At King Tea Dreadlocks in Fourways, we offer professional dreadlock washing services that thoroughly cleanse your locs without causing damage or loosening. Our expert stylists understand the unique needs of dreadlocks and use specialized techniques to remove buildup, dirt, and product residue while preserving the integrity of your locs.\n\nFourways residents know the importance of maintaining their locs in Johannesburg's urban environment. Unlike regular hair washing, dreadlock cleansing requires specific methods to prevent unraveling and maintain the tight, mature structure you've worked hard to achieve. We use gentle, residue-free shampoos specifically formulated for dreadlocks that won't leave behind wax or buildup.\n\nOur washing process includes scalp massage to promote healthy hair growth and circulation, ensuring your scalp remains clean and free from dandruff or itchiness. Located conveniently for Fourways, Dainfern, Lonehill, and surrounding areas, we've built a reputation for exceptional loc care. Whether you're maintaining established locs or caring for newer dreadlocks, our washing service is an essential part of your loc care routine. Regular professional washing (recommended monthly to bi-monthly) helps prevent odor, removes environmental pollutants from Fourways traffic and urban living, and keeps your locs looking and feeling their absolute best.",
+
+  "shortDescription": "Expert dreadlock washing service in Fourways for just R50. Professional cleansing in 30 minutes using residue-free products. Keep your locs fresh, clean, and healthy without damage. Scalp massage included. Conveniently located for Fourways, Dainfern & Lonehill residents.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Additional services may incur extra charges."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended for Fourways clients.",
+
+  "benefits": [
+    "Removes buildup and residue without damaging locs",
+    "Prevents odor and keeps locs fresh in Johannesburg's climate",
+    "Promotes healthy scalp and hair growth",
+    "Uses residue-free, loc-safe shampoo",
+    "Includes relaxing scalp massage",
+    "Maintains loc structure and tightness",
+    "Affordable at only R50",
+    "Quick 30-minute service perfect for busy Fourways professionals",
+    "Conveniently located for Fourways area residents"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We begin by examining your locs to identify any specific needs, buildup areas, or scalp concerns. This helps us tailor the washing process to your individual requirements."
+    },
+    {
+      "step": 2,
+      "title": "Pre-Wash Preparation",
+      "description": "Your locs are carefully sectioned and prepared for washing. We check for any areas requiring special attention and ensure all locs are accessible for thorough cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Gentle Shampooing",
+      "description": "Using residue-free, loc-safe shampoo, we carefully wash each section of your dreadlocks. The shampoo penetrates deep into the locs to remove dirt, oil, and buildup while maintaining their structure."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage",
+      "description": "We perform a relaxing scalp massage to promote circulation, stimulate hair growth, and ensure your scalp is thoroughly cleansed and free from flakes or irritation."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Your locs are rinsed completely to remove all shampoo and loosened debris. We ensure no residue remains, as this is crucial for maintaining healthy, clean dreadlocks."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Finishing",
+      "description": "Locs are gently squeezed to remove excess water and dried using appropriate methods. We provide aftercare advice to help you maintain cleanliness between professional washes."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of your loc condition and any specific concerns you may have about your scalp or dreadlocks.",
+    "preparation": "Your hair will be sectioned for easy access. Wear comfortable clothing as you'll be seated for about 30 minutes.",
+    "duringService": "Relaxing experience with gentle handling of your locs. You may feel slight pulling during sectioning but the process should be comfortable.",
+    "aftercare": "Your locs will feel lighter and fresher. Allow adequate air drying time (4-8 hours depending on thickness). Avoid heavy products immediately after washing."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Trained in multiple loc maintenance techniques",
+    "Expert in all hair types and textures",
+    "Knowledge of loc-safe products"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling to prevent loc damage",
+    "Residue-free shampooing",
+    "Satisfaction guaranteed",
+    "Professional service every time"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Fourways",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Fourways"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Dreadlock specialist working on client locs",
+        "caption": "Professional loc care in Fourways"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Clean fresh dreadlocks after professional wash",
+        "caption": "Fresh, clean locs after service"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Healthy maintained dreadlocks",
+        "caption": "Healthy, well-maintained locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional dreadlock care specialist",
+        "caption": "Expert dreadlock specialists serving Fourways"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Professional Dreadlock Washing Matters in Fourways",
+    "Our Loc-Safe Washing Process at King Tea",
+    "Benefits of Regular Dreadlock Maintenance",
+    "What Makes King Tea Different in Fourways",
+    "Serving Fourways, Dainfern & Lonehill Communities",
+    "Dreadlock Washing FAQs for Fourways Residents",
+    "Book Your Dreadlock Wash in Fourways Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks professionally washed in Fourways?",
+      "answer": "We recommend professional washing every 4-6 weeks, depending on your lifestyle and activity level. If you exercise frequently at Fourways gyms, work in dusty environments, or experience Johannesburg's urban pollution, you may benefit from monthly washes. Regular professional washing prevents buildup and odor while maintaining loc health. Between professional washes, you can rinse with water, but avoid over-washing which can weaken new locs."
+    },
+    {
+      "question": "Will washing my dreadlocks cause them to unravel?",
+      "answer": "No, not when done professionally at King Tea. Our expert technique and loc-safe products are specifically designed to cleanse without loosening your dreadlocks. We use gentle squeezing motions rather than rubbing, and our residue-free shampoo won't create slippage. Mature locs (6+ months old) are quite stable during washing. For newer locs, we take extra care to maintain their structure while still providing thorough cleansing."
+    },
+    {
+      "question": "What products do you use for dreadlock washing?",
+      "answer": "We use premium, residue-free shampoos specifically formulated for dreadlocks. These products contain no wax, heavy oils, or conditioning agents that could create buildup inside your locs. Our shampoos are pH-balanced to cleanse effectively while maintaining scalp health. We avoid products with silicones, sulfates, or heavy fragrances that can accumulate over time and cause loc problems."
+    },
+    {
+      "question": "How long does it take for dreadlocks to dry after washing in Fourways?",
+      "answer": "Drying time varies based on loc thickness and length. Thin or medium locs typically dry in 4-6 hours with air drying. Thick or very mature locs can take 6-12 hours or longer. We recommend air drying in Johannesburg's climate, as it's gentle and thorough. Fourways residents can sit in sunlight or use a fan to speed drying, but avoid excessive heat. Never go to bed with wet locs as this can cause mildew odor."
+    },
+    {
+      "question": "Do you serve clients from Dainfern, Lonehill, and surrounding Fourways areas?",
+      "answer": "Absolutely! King Tea Dreadlocks is conveniently located to serve all Fourways area residents including Dainfern, Dainfern Valley, Lonehill, Broadacres, Cedar Lakes, and Steyn City. We're familiar with the needs of our Fourways community and provide professional loc care that fits your busy lifestyle. Many of our regular clients come from these neighborhoods for our affordable R50 wash service."
+    },
+    {
+      "question": "Can I combine the wash with other services?",
+      "answer": "Yes! Many Fourways clients combine our R50 wash service with twisting (R150), styling, or repair services for comprehensive loc maintenance in one appointment. This is convenient for busy professionals who want to maximize their time. We can provide a quote for combined services when you book your appointment. The wash service remains R50 regardless of what else you add."
+    },
+    {
+      "question": "Do you offer appointment times that work for Fourways professionals?",
+      "answer": "Yes, we understand that Fourways residents have busy schedules. We offer appointments Monday to Saturday from 9 AM to 6 PM, including early morning and evening slots for working professionals. Weekend appointments are popular with our Fourways clients. We recommend booking in advance, especially for Saturday appointments, to secure your preferred time slot."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional dreadlock care",
+    "loc cleansing",
+    "dreadlock maintenance",
+    "residue-free shampoo",
+    "loc scalp care"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Fourways",
+    "loc care Fourways",
+    "Fourways dreadlock specialist",
+    "dreadlocks Fourways",
+    "Dainfern dreadlock wash",
+    "Lonehill loc care",
+    "Fourways loc maintenance",
+    "King Tea Dreadlocks Fourways"
+  ],
+
+  "serviceArea": "Fourways, Dainfern, Dainfern Valley, Lonehill, Broadacres, Cedar Lakes, Steyn City, Bryanston",
+  "nearbyLandmarks": [
+    "Fourways Mall",
+    "Fourways Crossing",
+    "Montecasino",
+    "Cedar Square",
+    "Dainfern Square",
+    "Lonehill Shopping Centre"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Dreadlock Wash - R50",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {
+      "name": "Thabo M.",
+      "location": "Fourways",
+      "text": "Best loc wash I've had in Fourways! My dreads feel so fresh and clean, and the scalp massage was amazing. Great value for R50.",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "Sarah K.",
+      "location": "Dainfern",
+      "text": "King Tea knows exactly how to handle locs. No damage, no loosening, just clean healthy dreadlocks. I drive from Dainfern every month now!",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "Michael P.",
+      "location": "Lonehill",
+      "text": "Super convenient location for Fourways area. Quick service, professional team, and my locs have never looked better. Highly recommend!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely before sleeping (4-12 hours depending on thickness)",
+    "Sit in sunlight or use a fan to speed drying if needed",
+    "Avoid applying heavy products immediately after washing",
+    "Don't re-twist or palm roll for at least 24 hours",
+    "Keep locs loose and separated while drying to prevent mildew",
+    "Schedule your next professional wash in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections (seek medical treatment first)",
+    "Severe scalp sensitivity or open wounds",
+    "Brand new locs (less than 1 week old) - consult first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations to avoid a cancellation fee",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "In Johannesburg's dry winter months (May-August), you may need more frequent washing to address dry scalp. In summer (November-February), increased sweating from Fourways heat may require more regular maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Expert dreadlock washing service in Fourways using residue-free products. Includes scalp massage and thorough cleansing for healthy locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Fourways",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Fourways, Dainfern, Lonehill and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

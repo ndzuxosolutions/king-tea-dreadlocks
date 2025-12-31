@@ -1,0 +1,275 @@
+{
+  "id": "crotchet-dreadlocks-orange-farm",
+  "service": "Crotchet",
+  "serviceSlug": "crotchet-dreadlocks",
+  "location": "Orange Farm",
+  "locationSlug": "orange-farm",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Crotchet Dreadlocks Orange Farm - Instant Locs R250 | King Tea",
+  "metaDescription": "Crotchet dreadlocks in Orange Farm R250. Instant locs & maintenance in 2 hours. Professional crochet method. Call King Tea 074 790 3768!",
+  "heroHeadline": "Crotchet Dreadlock Service in Orange Farm",
+  "heroSubheadline": "Instant Locs & Expert Maintenance - R250 for 2 Hours",
+
+  "description": "The crochet method is a powerful technique for creating instant dreadlocks or maintaining existing locs with precision and speed. At King Tea Dreadlocks, we bring expert crotchet services to Orange Farm's vibrant community of 180,000 residents. Our professional crochet hook technique creates tight, mature-looking locs immediately or tightens and refines your existing dreadlocks with unmatched effectiveness.\n\nFor Orange Farm residents considering starting dreadlocks, crotchet offers distinct advantages: instant results with no awkward starter phase, immediate professional appearance suitable for work environments, and locs that are already tight and compact from day one. Unlike traditional twisting methods that require months to mature and lock, crocheted locs look polished immediately. This makes crotchet perfect for professionals, students, or anyone who wants beautiful dreadlocks without the lengthy maturation wait.\n\nFor existing loc maintenance, crotchet is exceptional for tightening loose sections, incorporating loose hairs back into locs, addressing frizz and flyaways, and creating a uniform, neat appearance throughout. Many Orange Farm clients use crotchet maintenance every 8-12 weeks to keep their locs exceptionally tight and tidy. The results are dramatic—locs that look years older than they actually are.\n\nOur stylists have over 10 years of experience with the crochet method across all hair types. We use proper technique and appropriate hook sizes to avoid creating holes or weakening your locs. At R250 for 2 hours of expert work, our crotchet service offers exceptional value for Orange Farm residents seeking premium loc installation or maintenance. Book your appointment today and experience the transformative power of professional crotchet work.",
+
+  "shortDescription": "Professional crotchet dreadlocks in Orange Farm for R250. Instant loc creation or expert maintenance in 2 hours. Tight, polished results immediately. Perfect for work-ready locs. Call King Tea Dreadlocks at 074 790 3768 to book your crotchet service.",
+
+  "pricing": {
+    "basePrice": "R250",
+    "priceRange": "R250 - R350",
+    "currency": "ZAR",
+    "pricingNote": "Price for maintenance or short/medium length new locs. Very long hair or full-head crochet installation may cost R300-350. Consultation provided."
+  },
+
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book in advance for Orange Farm crotchet appointments.",
+
+  "benefits": [
+    "Instant mature-looking locs (for new installations)",
+    "Exceptionally tight, neat appearance",
+    "Work-ready professional look immediately",
+    "Incorporates all loose hairs into locs",
+    "Addresses frizz comprehensively",
+    "Long-lasting tightness (8-12 weeks)",
+    "Suitable for all hair types and textures",
+    "Expert 10+ years crochet technique",
+    "Community pricing at R250"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We discuss your goals—whether new loc creation or maintenance—and assess your hair type, length, and desired loc size. For new locs, we plan sectioning pattern. For maintenance, we identify areas needing attention."
+    },
+    {
+      "step": 2,
+      "title": "Preparation & Sectioning",
+      "description": "For new locs: Hair is washed, completely dried, and precisely sectioned into grid pattern. For maintenance: Existing locs are assessed and prepared for crochet work."
+    },
+    {
+      "step": 3,
+      "title": "Crochet Hook Application",
+      "description": "Using professional crochet hooks of appropriate sizes, we work through each loc (or section for new locs). The hook pulls loose hairs into the loc body, tightening and compacting it. This is meticulous work requiring skill and patience."
+    },
+    {
+      "step": 4,
+      "title": "Root and Tip Refinement",
+      "description": "Special attention to roots (where new growth emerges) and tips (which can become loose). We ensure every part of each loc is tight, secure, and polished."
+    },
+    {
+      "step": 5,
+      "title": "Quality Control",
+      "description": "We inspect each loc for uniform tightness, proper shape, and that all loose hairs have been incorporated. Any areas needing additional work are addressed."
+    },
+    {
+      "step": 6,
+      "title": "Aftercare Education",
+      "description": "We provide specific guidance on caring for crocheted locs, including when you can wash, how to maintain the tightness, and when to return for next crotchet session."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Clear discussion about realistic expectations, especially for new locs. We'll explain the crotchet process and show you reference photos of results.",
+    "preparation": "For new locs, come with clean, completely dry hair. For maintenance, locs should be dry (washing optional). Wear comfortable clothing for 2-hour session.",
+    "duringService": "You'll hear a distinctive 'pulling' sound as the hook works—this is normal. The process should be comfortable, not painful. Communicate if you feel discomfort.",
+    "aftercare": "New locs: They're ready to go! No awkward phase. Maintenance: Locs will be noticeably tighter and neater. Avoid washing for 1 week to let the work settle."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in crochet hook techniques",
+    "Trained in safe, non-damaging crotchet methods",
+    "Serving Orange Farm's loc community"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and crotchet method",
+  "guarantees": [
+    "Professional, tight results",
+    "No holes or damage from improper technique",
+    "Long-lasting tightness",
+    "Satisfaction guaranteed",
+    "Community-focused care in Orange Farm"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional crotchet dreadlocks in Orange Farm",
+      "caption": "Expert Crotchet Locs - King Tea Dreadlocks Orange Farm"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Tight crotchet locs Orange Farm",
+        "caption": "Instant mature-looking locs with crotchet"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional crotchet maintenance",
+        "caption": "Expert maintenance for existing locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Work-ready dreadlocks Orange Farm",
+        "caption": "Professional appearance for work environments"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Crotchet dreadlock service Orange Farm",
+        "caption": "Expert crotchet technique for all hair types"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "What is the Crotchet Method for Dreadlocks?",
+    "Crotchet vs. Twisting: Which Method is Right for You?",
+    "Instant Locs: Starting Dreadlocks with Crotchet in Orange Farm",
+    "Crotchet Maintenance for Existing Locs",
+    "Crotchet Dreadlock FAQs for Orange Farm Residents",
+    "Book Your Crotchet Service in Orange Farm Today"
+  ],
+
+  "faq": [
+    {
+      "question": "What's the difference between crotchet and regular twisting?",
+      "answer": "Twisting (retwisting) wraps and tightens hair at the roots through circular motion, maintaining locs from the outside. Crotchet uses a small hook to pull loose hairs into the loc interior, compacting it from within. Crotchet creates much tighter results and is especially effective for incorporating flyaways and creating instant mature appearance. Many Orange Farm clients use twisting for regular 4-6 week maintenance, then add crotchet every 8-12 weeks for deep tightening and refinement. The combination of both methods gives optimal results."
+    },
+    {
+      "question": "Can I start brand new dreadlocks with the crotchet method?",
+      "answer": "Absolutely! Crotchet is an excellent installation method, especially popular in Orange Farm's professional community. We section your hair into desired loc pattern, then use the crochet hook to form each individual loc, compacting the hair into tight cylinders. The results are instant—you walk out with locs that already look 6-12 months mature. There's no awkward fuzzy phase. This is perfect if you need work-ready locs immediately or don't want to deal with the messy starter phase that twist or freeform methods require."
+    },
+    {
+      "question": "Will crotchet damage my dreadlocks or create holes?",
+      "answer": "Not when done properly by experienced professionals! Improper crotchet technique—using hooks that are too large, working too aggressively, or crotcheting too frequently—can create holes or weaken locs. At King Tea Dreadlocks, we use appropriate hook sizes for your hair texture and loc maturity level. We work patiently and skillfully, never forcing the hook. Orange Farm clients trust us because we've been perfecting this technique for over 10 years. We prioritize your locs' long-term health over quick, aggressive work."
+    },
+    {
+      "question": "How often should I get crotchet maintenance in Orange Farm?",
+      "answer": "Most clients benefit from crotchet maintenance every 8-12 weeks, though this varies by hair growth rate and personal preference. Crotchet gives such tight results that you can go longer between sessions compared to twist-only maintenance. Some Orange Farm residents combine methods: monthly twisting (R150) for roots, plus crotchet every 3 months (R250) for comprehensive tightening. This combination keeps locs exceptionally neat while managing costs effectively."
+    },
+    {
+      "question": "Can crotchet fix loose tips and weak spots in my locs?",
+      "answer": "Yes! This is one of crotchet's greatest strengths. The hook can tighten loose tips, incorporate unraveling sections, and strengthen weak spots along the loc shaft. If your locs have areas that are looser or thinner than others, crotchet can often repair and reinforce them. For Orange Farm clients whose locs have loosened from previous poor maintenance, crotchet is transformative. However, severely damaged locs may need our dedicated Dread Repair service (also R300, 2 hours) which combines crotchet with other repair techniques."
+    },
+    {
+      "question": "Why does crotchet cost R250 vs. R150 for twisting?",
+      "answer": "Crotchet requires significantly more time, skill, and precision than twisting. While twisting is primarily surface work at the roots, crothet involves meticulously working through the entire length of each loc, pulling individual hairs into the loc body fiber by fiber. It's intensive, detailed work requiring years of practice to master. The 2-hour duration reflects this complexity. However, R250 for such dramatic tightening results is still exceptional value. Many salons charge R400-600 for professional crotchet work. Our Orange Farm community pricing makes this premium service accessible."
+    },
+    {
+      "question": "Can all hair types get crotchet locs in Orange Farm?",
+      "answer": "Yes! Crotchet works beautifully on all African hair textures—from tightly coiled 4C hair to looser curl patterns. In fact, crotchet is particularly effective on hair types that struggle to loc naturally. Orange Farm's diverse community means we work with every texture regularly. During consultation, we'll assess your specific hair type and determine the ideal approach. The only limitation is hair length—you need at least 10-12cm (4-5 inches) for crotchet loc creation, though shorter hair can receive crotchet maintenance if locs already exist."
+    }
+  ],
+
+  "keywords": [
+    "crotchet dreadlocks",
+    "crochet locs",
+    "instant dreadlocks",
+    "crotchet maintenance",
+    "tight locs",
+    "crochet method",
+    "professional locs",
+    "loc installation"
+  ],
+
+  "localKeywords": [
+    "crotchet dreadlocks Orange Farm",
+    "crochet locs Orange Farm",
+    "instant locs Orange Farm township",
+    "Orange Farm crotchet maintenance",
+    "tight dreadlocks Orange Farm",
+    "professional locs Orange Farm Johannesburg",
+    "King Tea crotchet Orange Farm",
+    "crochet method Orange Farm"
+  ],
+
+  "serviceArea": "Orange Farm, Drieziek, Stretford, Golden Gardens, and surrounding southern Johannesburg areas",
+  "nearbyLandmarks": [
+    "Orange Farm Mall",
+    "Stretford Extension",
+    "Drieziek Township",
+    "Golden Gardens",
+    "Orange Farm Clinic"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crotchet Service - R250",
+  "ctaSecondary": "WhatsApp for Crotchet Appointment",
+
+  "testimonials": [
+    {
+      "name": "Zanele D.",
+      "location": "Orange Farm",
+      "text": "Started my locs with crotchet at King Tea and they looked amazing from day one! No awkward phase at all. Perfect for my office job. Best decision ever!",
+      "rating": 5,
+      "service": "Crotchet"
+    },
+    {
+      "name": "Jabu T.",
+      "location": "Drieziek, Orange Farm",
+      "text": "Get crotchet maintenance every 2 months. My locs stay so tight and neat. Everyone thinks my locs are years old but they're only 10 months! King Tea is the best!",
+      "rating": 5,
+      "service": "Crotchet"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "crotchet-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 1 week before washing crocheted locs",
+    "Sleep with satin scarf to maintain tightness",
+    "Avoid excessive manipulation for first few days",
+    "Light oil to scalp if needed (not the locs themselves)",
+    "Expect minimal frizz or flyaways for 8-12 weeks",
+    "Schedule next crotchet session in 2-3 months"
+  ],
+
+  "contraindications": [
+    "Hair shorter than 10cm for new installations",
+    "Severely damaged or chemically over-processed hair",
+    "Recent crotchet work (wait at least 6-8 weeks between sessions)",
+    "Active scalp conditions or infections"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Crotchet results hold exceptionally well in Orange Farm's climate year-round. Winter dryness (May-August) may require light scalp moisturizing between sessions.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Crotchet Dreadlock Service",
+    "description": "Professional crotchet dreadlocks in Orange Farm. Instant loc creation or expert maintenance for tight, polished results.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orange Farm",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orange Farm and Southern Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "250",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

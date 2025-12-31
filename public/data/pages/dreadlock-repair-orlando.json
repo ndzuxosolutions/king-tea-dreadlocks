@@ -1,0 +1,278 @@
+{
+  "id": "dreadlock-repair-orlando",
+  "service": "Dread Repair",
+  "serviceSlug": "dreadlock-repair",
+  "location": "Orlando",
+  "locationSlug": "orlando",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Repair Orlando - Fix Damaged Locs R300 | King Tea Soweto",
+  "metaDescription": "Professional dreadlock repair in Orlando, Soweto from R300. Fix thin, breaking, or damaged locs. 2-hour expert service. Call King Tea 074 790 3768!",
+  "heroHeadline": "Expert Dreadlock Repair Service in Orlando, Soweto",
+  "heroSubheadline": "Fix Thin, Breaking, or Damaged Locs - Professional Repair from R300 in 2 Hours",
+
+  "description": "Dreadlocks can sometimes experience damage - thinning at certain spots, breakage, weak areas, or locs that are splitting or coming apart. At King Tea Dreadlocks in Orlando, Soweto, we specialize in professional loc repair that restores your dreadlocks to health and strength. With over 10 years of experience, we've saved countless locs from needing to be cut off.\n\nCommon issues we repair include: thin spots caused by excessive tension, breakage from chemical damage or heat, locs that are separating or unraveling, weak roots, combined/married locs that need separation, and damage from improper maintenance techniques. Each repair situation is unique, and we customize our approach based on the specific problem and your loc goals.\n\nOur repair techniques include strategic combining of severely thinned locs with adjacent locs to create stronger, thicker ones; careful separation of married locs without causing further damage; reinforcing weak spots using crochet hook methods; trimming damaged ends while preserving maximum length; and complete re-starting of individual problem locs when necessary. We work patiently and skillfully to achieve the best possible outcome.\n\nServing Orlando and greater Soweto for over a decade, we understand that your locs represent time, commitment, and often deep personal or cultural significance. That's why we approach every repair with care, expertise, and honest communication about what's possible. During your 2-hour appointment, we'll assess the damage, explain repair options, and execute the best solution for your situation. Our goal is always to save your locs whenever possible while ensuring their long-term health.",
+
+  "shortDescription": "Expert dreadlock repair service in Orlando, Soweto for R300. Fix thin, breaking, or damaged locs professionally. Restore loc health in 2 hours. 10+ years repair expertise. King Tea Dreadlocks - 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R500",
+    "currency": "ZAR",
+    "pricingNote": "Base R300 for standard repairs. Extensive damage or full head repairs may cost R400-500. Consultation determines exact pricing."
+  },
+
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments required - book ahead for proper time allocation.",
+
+  "benefits": [
+    "Save damaged locs from needing to be cut",
+    "Restore strength to thin or weak spots",
+    "Professional assessment and honest recommendations",
+    "Multiple repair techniques available",
+    "Prevent further damage and deterioration",
+    "Maintain your loc length and journey",
+    "Expert care from experienced locticians",
+    "Affordable repair service in Soweto",
+    "10+ years repair expertise in Orlando"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Damage Assessment",
+      "description": "Thorough examination of all damaged areas. We identify causes of damage, assess severity, and determine which locs can be repaired vs which may need removal or combining."
+    },
+    {
+      "step": 2,
+      "title": "Repair Plan Discussion",
+      "description": "We explain all available options, pros and cons of each approach, realistic outcomes, and pricing. You make informed decisions about your repair."
+    },
+    {
+      "step": 3,
+      "title": "Repair Execution",
+      "description": "Using appropriate techniques (combining, separating, crochet reinforcement, trimming, re-starting), we carefully repair each problem area. Work is meticulous and patient."
+    },
+    {
+      "step": 4,
+      "title": "Reinforcement",
+      "description": "Weak spots are reinforced using crochet hooks or strategic palm rolling to strengthen the loc structure and prevent future breakage."
+    },
+    {
+      "step": 5,
+      "title": "Overall Maintenance",
+      "description": "We typically address the entire head with basic maintenance to ensure consistent appearance and to prevent other locs from developing similar problems."
+    },
+    {
+      "step": 6,
+      "title": "Prevention Guidance",
+      "description": "Education on what caused the damage and how to prevent future issues. We may recommend changes to your maintenance routine, products, or frequency."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Honest assessment of damage and what can realistically be achieved. We won't promise miracles but will work hard to save your locs when possible.",
+    "preparation": "Come with clean locs if possible. Be mentally prepared that some damage may require drastic solutions like combining or removing certain locs.",
+    "duringService": "Patient, careful work. Some pulling and manipulation as we repair. Process takes time - allow full 2 hours minimum for proper repair.",
+    "aftercare": "Repaired locs may feel different initially. Follow our aftercare guidance carefully to ensure repairs hold. Some repairs need time to fully set and strengthen."
+  },
+
+  "qualifications": [
+    "10+ years loc repair specialization",
+    "Expert in all repair techniques",
+    "Trained in damage assessment and prevention",
+    "Master of crochet reinforcement methods"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlock repair",
+  "guarantees": [
+    "Honest assessment of repair possibilities",
+    "Expert techniques for best outcomes",
+    "Careful, gentle handling of damaged locs",
+    "Prevention guidance to avoid future damage"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock repair service in Orlando Soweto",
+      "caption": "Expert Loc Repair in Orlando, Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Healthy repaired dreadlocks",
+        "caption": "Restored locs after professional repair"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock maintenance and repair techniques",
+        "caption": "Expert repair techniques for damaged locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Strong healthy dreadlocks after repair",
+        "caption": "Healthy, strong locs restored"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loctician care",
+        "caption": "Professional care for damaged dreadlocks"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Common Dreadlock Damage Issues We Fix",
+    "Our Expert Repair Process in Orlando",
+    "When to Seek Professional Loc Repair",
+    "Preventing Future Dreadlock Damage",
+    "Repair Techniques We Use at King Tea",
+    "Success Stories from Orlando Clients",
+    "Book Your Loc Repair Assessment Today"
+  ],
+
+  "faq": [
+    {
+      "question": "What causes dreadlocks to thin or break?",
+      "answer": "Common causes include: excessive tension during retwisting (too tight, especially at hairline), chemical damage from dyes or relaxers before locking, heat damage from blow dryers, sleeping without protection causing friction, neglect leading to severe matting and stress, improper DIY maintenance, harsh products causing brittleness, and sometimes genetics or health issues affecting hair strength. Orlando clients often experience damage from over-manipulation or using stylists who twist too tightly. At King Tea, we prevent this with gentle techniques."
+    },
+    {
+      "question": "Can all damaged locs be repaired or saved?",
+      "answer": "Honestly, not all damage is repairable. Severely thinned locs (less than 25% of original thickness) often cannot be saved and may need removal or combining with adjacent locs. Completely broken locs that have separated usually need to be restarted. However, many situations that seem hopeless can actually be repaired! During assessment at our Orlando studio, we'll be completely honest about what's possible and provide realistic expectations. We've saved many locs that clients thought were beyond help."
+    },
+    {
+      "question": "What's the difference between combining and separating locs?",
+      "answer": "Combining (also called marrying) intentionally joins two or more locs together to create one thicker loc - used when locs are severely thin and weak. Separating is the opposite - pulling apart locs that have accidentally grown together (married), which happens if locs aren't kept separated. Both require careful technique. Combining is permanent and reduces your total loc count but strengthens weak areas. Separating preserves your loc count but can be painful if they've been married long. We perform both at King Tea in Orlando."
+    },
+    {
+      "question": "How much does dreadlock repair cost in Orlando?",
+      "answer": "Our base repair service is R300 for addressing specific problem locs (typically 5-15 locs needing repair). If your entire head has thinning or damage requiring comprehensive work, pricing may increase to R400-500 depending on severity and time required. We provide honest quotes after assessment. Compare this to restarting your entire loc journey from scratch - repair is almost always more affordable and preserves your years of growth. Most Orlando clients find our pricing very fair for the expertise provided."
+    },
+    {
+      "question": "How long do repairs last - will the problem come back?",
+      "answer": "If we address the root cause and you follow prevention advice, repairs should be permanent. For example, if thinning was caused by too-tight retwisting, as long as you maintain proper tension going forward, that area should remain healthy. However, if damage was caused by issues you continue (like sleeping without protection or using harsh products), new damage may develop. We provide detailed prevention guidance and offer to adjust your regular maintenance routine to prevent recurrence. Orlando clients who follow our advice typically don't experience repeat damage."
+    },
+    {
+      "question": "Should I wait until damage is severe or get help early?",
+      "answer": "Definitely seek help early! Small thin spots or slight weakness can usually be reinforced easily when caught early. Once locs are severely damaged or broken completely, options become limited and more drastic. If you notice any thinning, weak spots, or breakage, book a repair assessment immediately at our Orlando studio. Early intervention often saves locs that would otherwise need removal. Don't wait until it's too late - King Tea can help when damage is still minor."
+    },
+    {
+      "question": "Can you repair locs that were damaged by another stylist?",
+      "answer": "Yes, absolutely. We regularly repair damage caused by other salons or DIY attempts - it's actually one of our most common services in Orlando and Soweto. Damage from over-tightening, improper crochet technique, harsh chemicals, or neglect can often be fixed. We won't judge how the damage occurred; our focus is on solutions. Many Soweto residents come to King Tea after poor experiences elsewhere, and we work hard to restore their locs and their confidence in professional loc care."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock repair",
+    "loc damage",
+    "thin dreadlocks",
+    "breaking locs",
+    "loc restoration",
+    "damaged dreads",
+    "professional repair",
+    "African hair repair"
+  ],
+
+  "localKeywords": [
+    "dreadlock repair Orlando",
+    "loc repair Orlando Soweto",
+    "damaged locs Soweto",
+    "thin dreadlocks Orlando",
+    "loc restoration Soweto",
+    "King Tea repair Orlando",
+    "Orlando loctician repair",
+    "Soweto damaged dreads"
+  ],
+
+  "serviceArea": "Orlando, Dobsonville, Meadowlands, Diepkloof, Tladi, Moletsane, and greater Soweto townships",
+  "nearbyLandmarks": [
+    "Orlando Stadium",
+    "Orlando Towers",
+    "Vilakazi Street",
+    "Orlando West",
+    "Orlando East",
+    "Dobsonville Mall",
+    "Bara Taxi Rank"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Repair Assessment - R300",
+  "ctaSecondary": "WhatsApp Photos for Quick Assessment",
+
+  "testimonials": [
+    {
+      "name": "Mpho K.",
+      "location": "Orlando West",
+      "text": "My locs were so thin at the roots I thought I'd have to cut them all off. King Tea combined some and reinforced others - saved my 5-year loc journey! So grateful!",
+      "rating": 5,
+      "service": "Dread Repair"
+    },
+    {
+      "name": "Sello M.",
+      "location": "Orlando East",
+      "text": "Had severe breakage from another salon that twisted too tight. King Tea repaired the damage and taught me how to prevent it. Best loc repair in Soweto!",
+      "rating": 5,
+      "service": "Dread Repair"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "crotchet-dreadlocks",
+    "dreadlock-wash"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing for 1-2 weeks after repair to allow work to set",
+    "Be extra gentle with repaired areas for first month",
+    "Sleep with satin/silk protection always - critical for preventing future damage",
+    "Follow recommended maintenance schedule (not too frequent, not too tight)",
+    "Use only loc-safe products - no waxes or heavy oils",
+    "Return if you notice any new thinning or weakness developing",
+    "Keep locs separated to prevent accidental marriage"
+  ],
+
+  "contraindications": [
+    "Active scalp infection in damaged areas",
+    "Locs thinner than pencil width may not be repairable",
+    "Completely separated locs may need re-starting",
+    "Severe chemical burns may require medical treatment first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24-hour notice appreciated",
+    "reschedulingPolicy": "Reschedule anytime with notice"
+  },
+
+  "seasonalNotes": "Repair services available year-round. Winter's dryness can exacerbate thinning, so address damage before dry season worsens it.",
+  "specialOffers": "Free mini-consultation via WhatsApp - send photos of damage for quick assessment before booking!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Repair Service in Orlando, Soweto",
+    "description": "Expert dreadlock repair for thin, breaking, or damaged locs. Restoration and reinforcement services. 2-hour service from R300.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orlando, Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orlando and Greater Soweto Townships",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "crotchet-and-style-soweto",
+  "service": "Crotchet & Style",
+  "serviceSlug": "crotchet-and-style",
+  "location": "Soweto",
+  "locationSlug": "soweto",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Crochet & Style Soweto - Loc Install + Styling R300 | King Tea",
+  "metaDescription": "Crochet dreadlocks plus styling in Soweto from R300. Instant mature locs with beautiful styling in 2.5 hours. Perfect for special occasions. Book 074 790 3768!",
+
+  "heroHeadline": "Crochet & Style Dreadlock Service in Soweto",
+  "heroSubheadline": "Instant Mature Locs + Creative Styling - R300 for 2.5 Hours",
+
+  "description": "Why settle for just crochet locs when you can have them beautifully styled too? At King Tea Dreadlocks, our Crochet & Style service combines the instant-maturity benefits of the crochet method with creative styling, giving you complete, gorgeous locs ready for any occasion.\n\nThis premium service is perfect for Soweto residents who want to start their loc journey with impact, or who need crochet maintenance plus a special style for an event. We use professional crochet hook technique to create or maintain tight, mature-looking locs, then style them into elegant updos, braided designs, or accessorized looks. It's the ultimate transformation service - from loose hair (or loose locs) to styled, sophisticated dreadlocks in just 2.5 hours.\n\nWith over 10 years of experience in dreadlock installation and styling, we understand how to work with newly crocheted locs to create styles that are secure yet gentle. Our styling techniques complement the crochet method perfectly, showcasing your new locs in the most flattering way. Whether you're attending a wedding, graduation, professional event, or just want to make a statement, this service delivers complete transformation.\n\nServing Soweto and greater Johannesburg, we're proud to offer this comprehensive service at an accessible R300 price point. The Crochet & Style service is excellent value - you're getting professional crochet installation or maintenance PLUS creative styling that would normally be separate services. Walk out of our studio with instant, styled, gorgeous locs that turn heads.",
+
+  "shortDescription": "Crochet & style service in Soweto for R300. Professional crochet locs plus creative styling in 2.5 hours. Instant mature locs beautifully styled for any occasion. Perfect for events and transformations. Expert care from King Tea Dreadlocks. Book 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R400",
+    "currency": "ZAR",
+    "pricingNote": "Includes crochet work and styling. Very long or thick hair may require additional time and cost."
+  },
+
+  "duration": "2.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book in advance for special occasions.",
+
+  "benefits": [
+    "Complete transformation in one session",
+    "Instant mature locs plus beautiful styling",
+    "Perfect for special events and occasions",
+    "Excellent value - two services in one",
+    "Professional crochet technique",
+    "Creative, long-lasting styles",
+    "Gentle styling on new crochet locs",
+    "Walk out ready for your event",
+    "Comprehensive aftercare guidance"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Planning",
+      "description": "We discuss your loc and styling goals, examine your hair, and plan both the crochet work and the desired style. Bring inspiration photos if you have a specific look in mind!"
+    },
+    {
+      "step": 2,
+      "title": "Crochet Installation or Maintenance",
+      "description": "We perform professional crochet work - either creating new locs with proper sectioning and technique, or maintaining existing locs by tightening and refining them with the crochet hook."
+    },
+    {
+      "step": 3,
+      "title": "Loc Refinement",
+      "description": "Each loc is shaped and refined to ensure uniform appearance and proper structure. This creates the perfect foundation for styling."
+    },
+    {
+      "step": 4,
+      "title": "Creative Styling",
+      "description": "Using professional techniques, we create your chosen style on your newly crocheted locs - updos, braids, buns, or accessorized designs. The styling is gentle yet secure."
+    },
+    {
+      "step": 5,
+      "title": "Finishing & Perfecting",
+      "description": "We add finishing touches, accessories if desired, and ensure every detail is perfect. Your locs are set with appropriate products."
+    },
+    {
+      "step": 6,
+      "title": "Comprehensive Aftercare Education",
+      "description": "We provide detailed instructions for caring for both your new crochet locs and maintaining your style. You'll leave fully educated on your loc journey ahead."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring style inspiration photos! We'll discuss what's achievable and plan your complete transformation.",
+    "preparation": "Come with clean, dry, detangled hair. Wear comfortable clothing and bring entertainment for the 2.5-hour session.",
+    "duringService": "You'll feel the crochet hook working and some tension during styling. It's a long session but the results are worth it! We take short breaks.",
+    "aftercare": "You'll have instant, styled locs! Some scalp tenderness for 1-2 days is normal. Your style can last 3-7 days with proper care."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in crochet hook technique",
+    "Professional loc styling training",
+    "Experience with special occasion styling",
+    "Knowledge of all hair textures"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional crochet and styling",
+    "Instant, beautiful results",
+    "Gentle techniques that protect hair",
+    "Styles that last for days",
+    "Complete satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Beautifully styled crochet dreadlocks in Soweto",
+      "caption": "Crochet & Style - King Tea Dreadlocks Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Elegant styled crochet locs",
+        "caption": "Instant locs, beautifully styled"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Creative crochet loc styling",
+        "caption": "Creative styles on fresh crochet locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional crochet styling service",
+        "caption": "Expert crochet and styling technique"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Styled crochet dreadlocks for men",
+        "caption": "Professional crochet & style for all"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "The Ultimate Loc Transformation: Crochet & Style",
+    "Perfect for Special Occasions and Events",
+    "The Complete Crochet & Style Process",
+    "New Installation vs Maintenance with Styling",
+    "Popular Styles for Crochet Dreadlocks",
+    "Crochet & Style FAQs for Soweto Residents",
+    "Book Your Complete Transformation Today"
+  ],
+
+  "faq": [
+    {
+      "question": "What's included in the R300 Crochet & Style service?",
+      "answer": "The Crochet & Style service includes professional crochet work (either new installation or maintenance on existing locs) PLUS creative styling of your choice. You're getting the R250 crochet service and styling work all in one appointment. The styling can be an updo, braided design, bun, accessorized look, or any style you desire. It's excellent value for a complete transformation in one session."
+    },
+    {
+      "question": "Can you do this service on completely loose natural hair?",
+      "answer": "Yes! If you currently have loose natural hair and want dreadlocks, we can do the complete transformation in one session. We'll create new crochet locs from your natural hair (sectioning, initial formation, crochet tightening) and then style them beautifully. You'll walk in with loose hair and walk out with styled, mature-looking dreadlocks. It's an amazing transformation and perfect for people who want locs for a specific event."
+    },
+    {
+      "question": "Is this service good for someone getting locs for their wedding?",
+      "answer": "Absolutely! The Crochet & Style service is perfect for wedding locs. You get instant, mature-looking dreadlocks (no awkward budding stage) immediately styled for your big day. Many Soweto brides choose this service because it delivers complete, beautiful locs in one appointment. We recommend booking 1-2 weeks before your wedding for a trial run, then the final installation and styling 1-2 days before the event."
+    },
+    {
+      "question": "How long will the styled look last?",
+      "answer": "The crochet work (the actual locs) lasts for months and requires maintenance every 8-12 weeks. The styling typically lasts 3-7 days depending on the complexity and how well you protect it. Simple updos can last a week, while intricate designs last 3-5 days. After the style comes down, you'll still have beautiful crochet locs that you can wear down or style differently."
+    },
+    {
+      "question": "What's the difference between this and Twist & Style?",
+      "answer": "Twist & Style (R200) is retwisting existing locs plus styling. Crochet & Style (R300) uses the crochet hook method for either new installation or maintenance, plus styling. The crochet method creates tighter, more immediately mature locs compared to twisting. If you have existing locs and just need maintenance and styling, Twist & Style is more economical. If you want new locs, need serious tightening, or prefer the crochet technique, choose Crochet & Style."
+    },
+    {
+      "question": "How short can my hair be for this service?",
+      "answer": "For new crochet loc installation, your hair should ideally be at least 7-10cm long. Shorter hair can be crocheted but will result in very short locs with limited styling options. For maintenance on existing locs of any length, we can do the service regardless of loc length, though styling options increase with longer locs. During consultation, we'll assess your hair and discuss realistic expectations."
+    },
+    {
+      "question": "Can men get the Crochet & Style service?",
+      "answer": "Definitely! Many of our male clients in Soweto love this service for special occasions or when starting their loc journey. We create masculine styles - high buns, half-up looks, braided designs, accessorized styles - that suit men's aesthetics perfectly. The crochet method works excellently on all genders and creates strong, well-formed locs ideal for male clients."
+    }
+  ],
+
+  "keywords": [
+    "crochet and style",
+    "crochet loc styling",
+    "instant styled locs",
+    "dreadlock transformation",
+    "crochet updo",
+    "special occasion locs"
+  ],
+
+  "localKeywords": [
+    "crochet style Soweto",
+    "instant locs Soweto",
+    "Soweto dreadlock styling",
+    "wedding locs Soweto",
+    "King Tea Dreadlocks Soweto",
+    "crochet dreadlocks Johannesburg"
+  ],
+
+  "serviceArea": "Soweto, Diepkloof, Orlando, Meadowlands, Dobsonville, Kliptown, Pimville, surrounding townships",
+  "nearbyLandmarks": [
+    "Baragwanath Hospital",
+    "Soweto Towers",
+    "Vilakazi Street",
+    "FNB Stadium",
+    "Maponya Mall",
+    "Hector Pieterson Museum"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet & Style - R300",
+  "ctaSecondary": "WhatsApp for Consultation",
+
+  "testimonials": [
+    {
+      "name": "Lerato M.",
+      "location": "Soweto, Orlando East",
+      "text": "I got the Crochet & Style service for my matric dance and it was PERFECT! King Tea gave me beautiful instant locs styled in an elegant updo. Everyone asked about my hair!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    },
+    {
+      "name": "Mandla P.",
+      "location": "Soweto, Diepkloof",
+      "text": "Best decision ever! I wanted locs but couldn't wait months. King Tea crocheted my locs and styled them in one session. Walked out looking amazing. Worth every rand!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "twist-and-style",
+    "invisible-locks"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with silk or satin scarf to protect style and new locs",
+    "Avoid washing for 2-3 weeks to allow crochet locs to settle",
+    "Don't manipulate or touch locs excessively",
+    "Your style can last 3-7 days; locs are permanent",
+    "Some scalp tenderness for 1-2 days is normal",
+    "Remove style accessories gently when taking down",
+    "Schedule crochet maintenance in 8-12 weeks"
+  ],
+
+  "contraindications": [
+    "Hair shorter than 7cm limits styling options",
+    "Severely damaged hair may not hold crochet well",
+    "Active scalp infections",
+    "Recent chemical treatments (wait 4 weeks)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment. Book early for events."
+  },
+
+  "seasonalNotes": "Book well in advance for December holidays and summer wedding season (November-March) as these are busy periods for special occasion styling.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Crochet & Style Dreadlock Service in Soweto",
+    "description": "Complete crochet dreadlock installation or maintenance plus creative styling. Instant mature locs beautifully styled in one session.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Soweto and Greater Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

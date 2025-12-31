@@ -1,0 +1,65 @@
+{
+  "id": "twist-and-style-midrand",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Midrand",
+  "locationSlug": "midrand",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Twist & Style Midrand - Complete Loc Styling R200 | King Tea",
+  "metaDescription": "Professional dreadlock twist & styling in Midrand from R200. Expert retwist plus creative styling in 1.5 hours. Serving Midrand & Waterfall. Book today!",
+  "heroHeadline": "Twist & Style Service in Midrand",
+  "heroSubheadline": "Complete Retwist + Creative Styling - Only R200",
+  "description": "Elevate your loc game with King Tea's Twist & Style service serving Midrand! This comprehensive service combines expert twisting with creative styling options for a complete, polished look. Perfect for special events, professional settings, or when you want your locs to make a statement.\n\nOur service includes complete root twisting to maintain neat locs, followed by professional styling tailored to your preferences. Whether you want an elegant updo, sophisticated style for Midrand offices, or trendy look for social events, we deliver stunning results. We work with all loc lengths and stages, creating styles that complement your personal aesthetic.\n\nMidrand residents between Johannesburg and Pretoria appreciate this service's versatility and value. In just 1.5 hours, you get freshly twisted locs AND beautiful styling, all for R200. From buns to intricate updos, we transform your locs while maintaining their health.",
+  "shortDescription": "Expert Twist & Style in Midrand for R200. Complete retwist plus creative styling in 1.5 hours. Perfect for events or everyday elegance. Serving Midrand & Waterfall.",
+  "pricing": {"basePrice": "R200", "priceRange": "R200-R250", "currency": "ZAR", "pricingNote": "R200 for standard styles. Complex styles may incur small additional charge."},
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM.",
+  "benefits": ["Complete twist maintenance", "Professional styling", "Versatile options", "Event-ready look", "R200 value", "1.5 hour service", "Expert stylists", "All loc types"],
+  "process": [
+    {"step": 1, "title": "Style Consultation", "description": "Discuss desired look and occasion."},
+    {"step": 2, "title": "Complete Twisting", "description": "Full root twisting for fresh locs."},
+    {"step": 3, "title": "Creative Styling", "description": "Professional styling techniques."},
+    {"step": 4, "title": "Finishing", "description": "Edge control and final touches."},
+    {"step": 5, "title": "Style Tips", "description": "Maintenance and recreation advice."}
+  ],
+  "whatToExpect": {"consultation": "Bring inspiration photos.", "preparation": "Clean locs preferred.", "duringService": "Relaxing transformation.", "aftercare": "Style lasts days with care."},
+  "qualifications": ["10+ years styling", "Creative expertise", "All hair types", "Event experience"],
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": ["Professional twisting", "Beautiful styling", "Long-lasting results", "Satisfaction guaranteed"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Dreadlock twist and styling in Midrand", "caption": "Expert Twist & Style - King Tea Midrand"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Styled locs", "caption": "Beautiful styling"},
+      {"url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Creative updo", "caption": "Creative options"},
+      {"url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Elegant style", "caption": "Elegant for any occasion"}
+    ]
+  },
+  "h2Headings": ["What's Included", "Popular Styles", "Perfect for Events", "Serving Midrand & Waterfall", "FAQs", "Book Your Appointment"],
+  "faq": [
+    {"question": "Difference between Twist and Twist & Style?", "answer": "Twist (R150) includes root twisting. Twist & Style (R200) adds creative styling - perfect for events or polished looks."},
+    {"question": "What styling options available?", "answer": "High/low buns, ponytails, half-up styles, braided arrangements, updos, and more. Bring photos or ask for suggestions."},
+    {"question": "How long does style last?", "answer": "Fresh twist lasts 4-6 weeks. Styling holds 3-7 days depending on complexity and care."},
+    {"question": "Style short locs?", "answer": "Yes! We create beautiful styles for all loc lengths."},
+    {"question": "Book in advance?", "answer": "Yes, especially for weekends and events. Book 1-2 weeks ahead for special occasions."}
+  ],
+  "keywords": ["twist and style", "loc styling", "dreadlock updo"],
+  "localKeywords": ["twist style Midrand", "loc styling Midrand", "Waterfall loc hairstyles"],
+  "serviceArea": "Midrand, Waterfall Estate, Kyalami, Carlswald",
+  "nearbyLandmarks": ["Mall of Africa", "Waterfall City", "Kyalami Corner"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style - R200",
+  "ctaSecondary": "WhatsApp to Book",
+  "testimonials": [
+    {"name": "Thuli N.", "location": "Midrand", "text": "Perfect for my work conference! Professional styling at great price. Highly recommend!", "rating": 5, "service": "Twist & Style"},
+    {"name": "Kevin M.", "location": "Waterfall", "text": "Amazing service! My locs looked incredible for my graduation. R200 well spent!", "rating": 5, "service": "Twist & Style"}
+  ],
+  "relatedServices": ["dreadlock-twist", "dreadlock-wash", "dreadlock-repair"],
+  "aftercareInstructions": ["No washing 3-5 days", "Satin bonnet", "Minimal manipulation", "Light oil for shine", "Can restyle with tips"],
+  "contraindications": ["Severe scalp conditions", "Extreme breakage"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice", "reschedulingPolicy": "4 hours before"},
+  "seasonalNotes": "Popular during wedding season.",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Dreadlock Twist & Style", "description": "Complete twisting plus styling in Midrand.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Midrand", "addressRegion": "Gauteng", "addressCountry": "ZA"}}, "areaServed": "Midrand, Waterfall, Kyalami", "offers": {"@type": "Offer", "price": "200", "priceCurrency": "ZAR"}}
+}

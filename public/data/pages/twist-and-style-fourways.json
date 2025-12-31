@@ -1,0 +1,65 @@
+{
+  "id": "twist-and-style-fourways",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Fourways",
+  "locationSlug": "fourways",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Twist & Style Fourways - Complete Loc Styling R200 | King Tea",
+  "metaDescription": "Professional dreadlock twist & styling in Fourways from R200. Expert retwist plus creative styling in 1.5 hours. Book King Tea Dreadlocks today!",
+  "heroHeadline": "Twist & Style Service in Fourways",
+  "heroSubheadline": "Complete Retwist + Creative Styling - Only R200",
+  "description": "Elevate your loc game with King Tea's Twist & Style service in Fourways! This comprehensive service combines our expert twisting technique with creative styling options to give you a complete, polished look. Perfect for special events, professional settings, or when you want your locs to make a statement.\n\nOur Twist & Style service includes complete root twisting to maintain neat, tight locs, followed by professional styling tailored to your preferences. Whether you want an elegant updo for a wedding, a sophisticated style for work presentations, or a trendy look for a night out in Fourways, our experienced stylists deliver stunning results. We work with locs of all lengths and stages, creating styles that complement your face shape, personal style, and the occasion.\n\nFourways residents love this service for its versatility and value. In just 1.5 hours, you get freshly twisted locs AND a beautiful style, all for R200. From buns and ponytails to intricate updos and creative arrangements, we transform your locs into works of art while maintaining their health.",
+  "shortDescription": "Expert Twist & Style in Fourways for R200. Complete retwist plus creative styling in 1.5 hours. Perfect for special events or everyday elegance. Serving Fourways, Dainfern & Lonehill.",
+  "pricing": {"basePrice": "R200", "priceRange": "R200-R250", "currency": "ZAR", "pricingNote": "R200 for standard styles. Complex/intricate styles may incur small additional charge."},
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book ahead for weekend events.",
+  "benefits": ["Complete twist maintenance", "Professional styling included", "Versatile style options", "Perfect for special events", "Great value at R200", "1.5 hour service", "Expert stylists", "All loc types welcome"],
+  "process": [
+    {"step": 1, "title": "Consultation & Style Planning", "description": "Discuss your desired look, occasion, and styling preferences."},
+    {"step": 2, "title": "Complete Twisting", "description": "Full root twisting to refresh and maintain your locs."},
+    {"step": 3, "title": "Creative Styling", "description": "Professional styling using techniques suited to your chosen look."},
+    {"step": 4, "title": "Finishing Touches", "description": "Edge control, flyaway smoothing, and final refinements."},
+    {"step": 5, "title": "Style Education", "description": "Tips for maintaining the style and recreating elements at home."}
+  ],
+  "whatToExpect": {"consultation": "Bring inspiration photos if you have a specific style in mind.", "preparation": "Clean locs preferred. Allow 1.5 hours.", "duringService": "Relaxing experience with visible transformation.", "aftercare": "Style can last several days with proper care. Sleep with satin bonnet."},
+  "qualifications": ["10+ years dreadlock styling", "Creative styling expertise", "All hair types", "Event styling experience"],
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": ["Professional twisting", "Beautiful styling", "Long-lasting results", "Satisfaction guaranteed"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Professional dreadlock twist and styling in Fourways", "caption": "Expert Twist & Style - King Tea Fourways"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Styled dreadlocks", "caption": "Beautiful loc styling"},
+      {"url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Creative loc updo", "caption": "Creative styling options"},
+      {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Elegant loc style", "caption": "Elegant styling for any occasion"}
+    ]
+  },
+  "h2Headings": ["What's Included in Twist & Style", "Popular Styling Options", "Perfect for Events & Special Occasions", "Serving Fourways & Dainfern", "Twist & Style FAQs", "Book Your Styling Appointment"],
+  "faq": [
+    {"question": "What's the difference between Twist and Twist & Style?", "answer": "Our Twist service (R150) includes complete root twisting and basic finishing. Twist & Style (R200) includes twisting PLUS creative styling - updos, buns, intricate arrangements, or trendy styles. It's perfect when you want a polished, styled look for events or special occasions."},
+    {"question": "What styling options are available?", "answer": "We offer many styles: high buns, low buns, ponytails, half-up styles, braided loc arrangements, twisted updos, side-swept styles, and more. Bring inspiration photos or let our stylists suggest options based on your loc length, face shape, and occasion."},
+    {"question": "How long will the style last?", "answer": "The fresh twist lasts 4-6 weeks as usual. The styling typically holds for 3-7 days depending on the style complexity and your activities. Simpler styles like ponytails last longer. Sleep with a satin bonnet to preserve the style."},
+    {"question": "Can you style short locs?", "answer": "Yes! Even shorter locs can be styled beautifully. Options include half-up styles, side parts, accessorizing, or creative arrangements. We'll work with your current loc length to create a flattering style."},
+    {"question": "Should I book in advance for events?", "answer": "Yes, especially for weekends or special dates. Book 1-2 weeks ahead for weddings, graduations, or major events. This ensures your preferred time slot and allows for style consultation."}
+  ],
+  "keywords": ["twist and style", "loc styling", "dreadlock updo", "loc hairstyles"],
+  "localKeywords": ["twist style Fourways", "loc styling Fourways", "dreadlock updo Fourways", "King Tea styling"],
+  "serviceArea": "Fourways, Dainfern, Lonehill, Broadacres, Cedar Lakes, Bryanston",
+  "nearbyLandmarks": ["Fourways Mall", "Montecasino", "Dainfern Square"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style - R200",
+  "ctaSecondary": "WhatsApp to Book",
+  "testimonials": [
+    {"name": "Precious M.", "location": "Fourways", "text": "Absolutely stunning! My locs were styled beautifully for my sister's wedding. So many compliments! Worth every cent of R200!", "rating": 5, "service": "Twist & Style"},
+    {"name": "Andile K.", "location": "Dainfern", "text": "Love this service! Professional styling at an affordable price. My locs have never looked better!", "rating": 5, "service": "Twist & Style"}
+  ],
+  "relatedServices": ["dreadlock-twist", "dreadlock-wash", "dreadlock-repair"],
+  "aftercareInstructions": ["Avoid washing for 3-5 days", "Sleep with satin bonnet to preserve style", "Minimize manipulation", "Light oil for shine if needed", "Can restyle at home with demonstrated techniques"],
+  "contraindications": ["Severe scalp conditions", "Extreme breakage"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice", "reschedulingPolicy": "4 hours before"},
+  "seasonalNotes": "Popular during wedding season (September-April).",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Dreadlock Twist & Style", "description": "Complete twisting plus creative styling in Fourways.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Fourways", "addressRegion": "Gauteng", "addressCountry": "ZA"}}, "areaServed": "Fourways, Dainfern, Lonehill", "offers": {"@type": "Offer", "price": "200", "priceCurrency": "ZAR"}}
+}

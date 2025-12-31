@@ -1,0 +1,270 @@
+{
+  "id": "dreadlock-wash-braamfontein",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Braamfontein",
+  "locationSlug": "braamfontein",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Braamfontein - Student-Friendly R50 | King Tea",
+  "metaDescription": "Professional dreadlock washing in Braamfontein from R50. Perfect for students and young professionals. 30-min fresh loc care. Book King Tea Dreadlocks today!",
+  "heroHeadline": "Dreadlock Wash Service in Braamfontein",
+  "heroSubheadline": "Student-Friendly Loc Care - R50 for Fresh, Clean Dreadlocks",
+
+  "description": "Living in vibrant Braamfontein means you're at the heart of Johannesburg's student and creative scene. Your dreadlocks deserve professional care that fits your budget and busy schedule. At King Tea Dreadlocks, we offer affordable, expert dreadlock washing services perfect for Braamfontein's students, young professionals, and artists. For just R50, get a complete professional wash that keeps your locs fresh, clean, and healthy without breaking the bank.\n\nOur specialized washing technique removes buildup from Johannesburg's urban pollution, dust, and daily activities while preserving the integrity of your locs. We use residue-free shampoos specifically formulated for dreadlocks, ensuring no waxy buildup that can cause problems down the line. Each 30-minute session includes a relaxing scalp massage that promotes healthy hair growth and circulation.\n\nBraamfontein's diverse community embraces natural hair and loc culture, and we're proud to serve this vibrant neighborhood. Whether you're rushing between lectures at Wits University, working in the creative spaces around Juta Street, or exploring the cultural venues in Newtown nearby, our convenient service fits your lifestyle. We understand student budgets and time constraints - that's why we've made professional loc care accessible and efficient.\n\nRegular professional washing (every 4-6 weeks) prevents odor, removes environmental pollutants from Braamfontein's busy streets, and keeps your dreadlocks looking their absolute best. Your locs are an expression of your identity and culture - treat them with the professional care they deserve.",
+
+  "shortDescription": "Affordable dreadlock washing in Braamfontein for just R50. Perfect for students and young professionals. Professional 30-minute service using residue-free products. Scalp massage included. Keep your locs fresh, clean, and healthy. Book King Tea Dreadlocks - convenient for Wits University area.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Student-friendly rates maintained."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Walk-ins welcome, appointments preferred.",
+
+  "benefits": [
+    "Student-friendly price at only R50",
+    "Quick 30-minute service fits busy schedules",
+    "Removes urban pollution and dust from locs",
+    "Residue-free shampoo prevents buildup",
+    "Relaxing scalp massage included",
+    "Maintains loc structure and tightness",
+    "Perfect for Braamfontein's diverse community",
+    "Convenient location near Wits University"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Quick Consultation",
+      "description": "We assess your locs' condition and identify any specific needs. Perfect for first-time clients from Braamfontein who want to understand their loc health."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning & Preparation",
+      "description": "Your locs are carefully sectioned for thorough cleaning. We ensure all locs are accessible for complete cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Residue-Free Shampooing",
+      "description": "Using specialized loc-safe shampoo, we cleanse each section thoroughly. The formula penetrates deep to remove Braamfontein's urban dust and buildup without damaging your locs."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage & Treatment",
+      "description": "Enjoy a relaxing scalp massage that promotes circulation and ensures your scalp is clean, healthy, and free from irritation."
+    },
+    {
+      "step": 5,
+      "title": "Complete Rinsing",
+      "description": "We rinse thoroughly to remove all shampoo and debris. No residue left behind means healthier, fresher locs."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Aftercare",
+      "description": "Excess water is gently removed and we provide tips for proper drying in Johannesburg's climate."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief chat about your loc care routine and any concerns. Great for students new to professional loc maintenance.",
+    "preparation": "Wear comfortable clothing. Service takes just 30 minutes - perfect between classes or meetings.",
+    "duringService": "Relaxing experience with professional handling. Most students find it's a perfect stress-relief break.",
+    "aftercare": "Locs will feel lighter and fresher. Air dry for 4-8 hours. We provide student-friendly aftercare tips."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all hair types and textures",
+    "Serving Braamfontein's diverse community",
+    "Trained in loc-safe product selection"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling to prevent damage",
+    "Residue-free shampooing guaranteed",
+    "Student-friendly pricing maintained",
+    "Professional service every visit"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Braamfontein",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Braamfontein"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Clean fresh dreadlocks after professional wash",
+        "caption": "Fresh, clean locs after service"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1608869776252-33ff061fabf2?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock scalp massage during wash",
+        "caption": "Relaxing scalp massage included"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1596513057998-040d410e4623?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional hair salon products for locs",
+        "caption": "Premium loc-safe products"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Student with healthy dreadlocks",
+        "caption": "Affordable loc care for students"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Students in Braamfontein Choose King Tea for Loc Care",
+    "Professional Dreadlock Washing Process",
+    "Benefits of Regular Loc Maintenance",
+    "Affordable Loc Care Near Wits University",
+    "Dreadlock Washing FAQs for Braamfontein Students",
+    "Book Your R50 Dreadlock Wash in Braamfontein Today"
+  ],
+
+  "faq": [
+    {
+      "question": "Why is professional washing better than washing at home?",
+      "answer": "Professional washing ensures thorough cleansing with specialized residue-free products designed for locs. We have the technique to clean deep inside your dreadlocks without causing unraveling or damage. For students in Braamfontein living in residences or shared housing, professional washing is often more convenient and effective than DIY attempts. We remove buildup that home washing misses, prevent odor, and maintain your loc structure. Plus, at R50, it's affordable enough to make professional care your regular routine."
+    },
+    {
+      "question": "How often should I get my locs washed professionally?",
+      "answer": "We recommend professional washing every 4-6 weeks for most students in Braamfontein. If you're active in sports, walk through dusty areas around campus, or spend time in Johannesburg's urban environment, monthly washing is ideal. Between professional washes, you can rinse with water at home. Regular professional maintenance prevents buildup from pollution and keeps your locs fresh and healthy throughout the semester."
+    },
+    {
+      "question": "Will washing damage new dreadlocks?",
+      "answer": "No! Our professional technique actually helps new locs lock and mature properly. We use gentle methods that cleanse without causing unraveling. For locs less than one month old, we take extra care with minimal manipulation while still providing thorough cleansing. New locs need washing to remove oils and loose hairs that can prevent proper locking. Students starting their loc journey in Braamfontein can trust us to care for locs at any stage."
+    },
+    {
+      "question": "Is R50 really the total price or a starting price?",
+      "answer": "R50 is the complete fixed price for our standard dreadlock wash service - no hidden fees, no surprises. We know students in Braamfontein need affordable, transparent pricing. This includes the full 30-minute service, residue-free shampooing, scalp massage, and rinsing. If you want to add other services like twisting or styling, those are priced separately, but the wash itself is a flat R50 for all hair lengths and loc thicknesses."
+    },
+    {
+      "question": "Do you offer student discounts or packages?",
+      "answer": "Our R50 price is already student-friendly! Many Wits students and young professionals from Braamfontein visit us regularly because our pricing is designed to be accessible. We occasionally offer package deals (like 3 washes for R140) - follow us on social media or ask during your visit. We believe professional loc care should be affordable for everyone in Braamfontein's vibrant student community."
+    },
+    {
+      "question": "Can I walk in or do I need an appointment?",
+      "answer": "We accept both walk-ins and appointments! For students with unpredictable schedules, walk-ins are welcome, though you might have a short wait during busy times (especially Friday afternoons and Saturdays). If you want to guarantee your time slot - perfect for fitting between lectures - call or WhatsApp to book. Many Braamfontein students book regular monthly appointments to maintain a consistent loc care routine."
+    },
+    {
+      "question": "How long does it take for locs to dry after washing?",
+      "answer": "Drying time varies by loc thickness and length. Thin to medium locs typically dry in 4-6 hours with Johannesburg's climate. Thicker or longer locs can take 6-12 hours. Air drying is best - sit outside in the sun on campus, or use a fan in your room. Avoid sleeping with wet locs as this can cause mildew odor. Plan your wash for morning or early afternoon so locs dry during the day. Perfect timing for students who wash before evening social activities in Braamfontein!"
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional loc care",
+    "dreadlock maintenance",
+    "residue-free shampoo",
+    "loc scalp care",
+    "affordable loc wash"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Braamfontein",
+    "loc care Braamfontein",
+    "Braamfontein dreadlock specialist",
+    "Wits University loc care",
+    "student loc washing Johannesburg",
+    "affordable dreads Braamfontein",
+    "King Tea Braamfontein"
+  ],
+
+  "serviceArea": "Braamfontein, Wits University, Parktown, Hillbrow, Newtown, Johannesburg CBD",
+  "nearbyLandmarks": [
+    "Wits University",
+    "Origins Centre",
+    "Braamfontein Cemetery",
+    "Constitution Hill",
+    "Market Theatre (Newtown)"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R50 Dreadlock Wash - Call Now",
+  "ctaSecondary": "WhatsApp to Book Appointment",
+
+  "testimonials": [
+    {
+      "name": "Thabo M.",
+      "location": "Braamfontein (Wits Student)",
+      "text": "Perfect for students! R50 is so affordable and my locs always feel amazing after. The team understands student schedules and budgets.",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "Naledi K.",
+      "location": "Braamfontein",
+      "text": "I walk from campus and it takes 10 minutes. Quick service, professional care, and my locs have never been healthier. Best decision for my loc journey!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely (4-12 hours depending on thickness)",
+    "Sit in sunlight or near a fan to speed drying",
+    "Avoid heavy products immediately after washing",
+    "Don't re-twist for at least 24 hours",
+    "Keep locs separated while drying to prevent mildew",
+    "Schedule next wash in 4-6 weeks for optimal maintenance"
+  ],
+
+  "contraindications": [
+    "Active scalp infections (seek medical treatment first)",
+    "Severe scalp sensitivity or open wounds",
+    "Extremely new locs (less than 1 week) - consult first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please call if you can't make it - we understand student schedules change",
+    "reschedulingPolicy": "Flexible rescheduling for students - just let us know"
+  },
+
+  "seasonalNotes": "During Johannesburg's dry winter (May-August), you may need more frequent washing for dry scalp. Summer rain (November-February) means longer drying times.",
+  "specialOffers": "Follow us on social media for student specials and package deals!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Affordable dreadlock washing service in Braamfontein for students and young professionals. R50 for expert loc care.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braamfontein",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Braamfontein and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

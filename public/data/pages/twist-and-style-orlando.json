@@ -1,0 +1,276 @@
+{
+  "id": "twist-and-style-orlando",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Orlando",
+  "locationSlug": "orlando",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist & Style Orlando - Creative Styling R200 | King Tea",
+  "metaDescription": "Professional dreadlock twist + styling in Orlando, Soweto from R200. Expert retwist with creative loc styling. 1.5-hour service. Call 074 790 3768!",
+  "heroHeadline": "Dreadlock Twist & Style Service in Orlando, Soweto",
+  "heroSubheadline": "Fresh Retwist + Creative Styling - Look Your Best for R200 in 1.5 Hours",
+
+  "description": "Elevate your loc game with King Tea's Twist & Style service - the perfect combination of essential maintenance and creative expression. Serving Orlando and the greater Soweto community, we don't just retwist your dreadlocks; we transform them into a stunning style that showcases your personality and makes you stand out.\n\nThis comprehensive 1.5-hour service begins with our expert retwisting technique to address new growth and tighten your locs at the roots. Once your locs are freshly maintained and looking neat, we move into the styling phase where creativity meets expertise. Whether you want an elegant updo for a special event, a trendy half-up style for everyday wear, or intricate patterns and designs that show off your individuality, our skilled locticians bring your vision to life.\n\nWe understand that dreadlocks are incredibly versatile, and our Orlando clients love exploring different looks without the daily commitment of loose hair styling. From professional corporate styles perfect for the workplace to bold, artistic creations for social events, we've mastered the art of loc styling across all aesthetics. We work with all loc lengths, from shoulder-length to waist-length dreads, creating styles that complement your face shape, personal style, and the occasion.\n\nUsing only loc-safe products and gentle techniques, we ensure your style not only looks amazing but also maintains the health and integrity of your locs. No excessive pulling, no damaging tension, just beautiful results that last. Serving the Orlando, Soweto community for over 10 years, King Tea has become known for creative loc styling that respects both tradition and contemporary trends. Whether you're heading to a wedding, job interview, party, or just want to feel fresh and confident in your everyday life, our Twist & Style service delivers exceptional results at an affordable R200.",
+
+  "shortDescription": "Expert dreadlock twist + creative styling in Orlando, Soweto for R200. Professional retwist combined with custom loc styling - updos, braids, designs, and more. 1.5-hour service. Express your style with King Tea Dreadlocks - 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R200",
+    "priceRange": "R200 - R250",
+    "currency": "ZAR",
+    "pricingNote": "Base price R200 for twist + standard styling. Complex styles or extra-long locs may add R50."
+  },
+
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments strongly recommended for styling services.",
+
+  "benefits": [
+    "Complete maintenance + styling in one appointment",
+    "Creative loc designs by experienced stylists",
+    "Perfect for special occasions or everyday elegance",
+    "Gentle techniques protect loc health",
+    "Versatile styles for all loc lengths",
+    "Express your personality and style",
+    "Affordable R200 - includes retwist + styling",
+    "Convenient 1.5-hour service in Orlando",
+    "10+ years styling expertise in Soweto"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Vision",
+      "description": "We discuss your desired style, assess your loc length and texture, and plan the perfect look for your needs. Bring reference photos if you have a specific vision!"
+    },
+    {
+      "step": 2,
+      "title": "Professional Retwist",
+      "description": "We begin with a complete retwist service, addressing all new growth and tightening your locs at the roots for a fresh, neat foundation."
+    },
+    {
+      "step": 3,
+      "title": "Frizz Control & Smoothing",
+      "description": "Any loose hairs or frizz are carefully managed to create a polished base for styling. This ensures your final style looks clean and professional."
+    },
+    {
+      "step": 4,
+      "title": "Creative Styling",
+      "description": "Using various techniques like pinning, wrapping, braiding, or twisting your locs together, we create your desired style. This could be updos, ponytails, half-up styles, or artistic designs."
+    },
+    {
+      "step": 5,
+      "title": "Finishing Touches",
+      "description": "We add final details, secure the style properly, and apply light products for hold and shine. Accessories can be added if desired."
+    },
+    {
+      "step": 6,
+      "title": "Style Maintenance Tips",
+      "description": "We provide guidance on how to maintain your style, how long it should last, and how to safely take it down without damaging your locs."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "We'll discuss your style goals, occasion, and any reference photos you bring. Be open about your preferences and lifestyle needs.",
+    "preparation": "Come with clean, dry locs. Bring hair accessories if you have specific ones you'd like incorporated. Wear a button-down shirt for easy removal.",
+    "duringService": "You'll experience the full retwist process followed by creative styling. Some styles require more manipulation than others - communicate if you feel any discomfort.",
+    "aftercare": "Your style can typically last 1-3 weeks depending on complexity. We'll show you how to maintain it at night and when to take it down."
+  },
+
+  "qualifications": [
+    "10+ years loc styling expertise",
+    "Trained in creative updos and artistic designs",
+    "Master of loc manipulation techniques",
+    "Expert in both traditional and modern styles"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlock styling",
+  "guarantees": [
+    "Secure styling that lasts",
+    "Gentle techniques prevent damage",
+    "Satisfaction with final look guaranteed",
+    "Professional results every time"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful styled dreadlocks in Orlando Soweto",
+      "caption": "Creative Dreadlock Styling in Orlando, Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant dreadlock updo styling",
+        "caption": "Elegant loc styling for special occasions"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional dreadlock maintenance and styling",
+        "caption": "Fresh retwist with creative styling"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Versatile dreadlock styling options",
+        "caption": "Versatile styles for every occasion"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Well-maintained styled locs",
+        "caption": "Healthy, beautifully styled dreadlocks"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Twist & Style in Orlando?",
+    "Popular Dreadlock Styles We Create",
+    "The Complete Twist & Style Process",
+    "Styling Ideas for Every Occasion",
+    "Caring for Your Styled Locs",
+    "King Tea's Creative Styling Expertise in Soweto",
+    "Book Your Twist & Style Service in Orlando"
+  ],
+
+  "faq": [
+    {
+      "question": "What types of styles can you create with dreadlocs?",
+      "answer": "The possibilities are endless! Popular styles we create for Orlando clients include high buns, low buns, ponytails (high, low, or side), half-up/half-down styles, braided patterns using your locs, crown styles, goddess locs arrangements, pinned updos, and artistic designs. We can also create styles with added accessories like beads, wraps, or cuffs. During consultation, we'll show you options that work with your loc length and density. Bring Pinterest or Instagram photos for inspiration!"
+    },
+    {
+      "question": "How long will my styled locs last?",
+      "answer": "Style longevity depends on several factors: the complexity of the style, your activity level, and nighttime care. Simple styles like ponytails or buns can last 1-2 weeks with proper nighttime protection. More complex updos typically last 3-7 days. Pinned or wrapped styles may last up to 2-3 weeks. We'll give you specific guidance based on your chosen style and show you how to sleep on it properly using a satin scarf or bonnet to extend its life."
+    },
+    {
+      "question": "Can you style short locs or do they need to be long?",
+      "answer": "We can create beautiful styles with locs as short as shoulder-length! While longer locs offer more styling versatility, shorter locs can still be styled into cute buns, half-up styles, pinned designs, and more. Very short locs (above shoulders) have more limited options but can still be freshly retwisted and accessorized. During your Orlando appointment, we'll assess what works best for your current loc length and suggest styles you'll love."
+    },
+    {
+      "question": "Is the R200 price just for styling or does it include the retwist?",
+      "answer": "The R200 Twist & Style service includes BOTH a complete professional retwist AND creative styling - it's a package deal! You're getting our R150 retwist service plus custom styling for just R200, which is excellent value. This is one of our most popular services in Soweto because Orlando clients love getting both maintenance and a fresh look in one appointment. Extra-long locs or highly complex styles may add R50."
+    },
+    {
+      "question": "Can I request a specific style I saw online?",
+      "answer": "Absolutely! We encourage clients to bring reference photos from Instagram, Pinterest, or anywhere else. While we may need to adapt the style based on your loc length, thickness, and texture, we'll get as close as possible to your inspiration. Our Orlando stylists have recreated countless looks from social media and celebrity photos. Just remember that some styles require very long locs, so we'll be honest about what's achievable with your current length."
+    },
+    {
+      "question": "Will styling my locs damage them?",
+      "answer": "When done properly by experienced locticians like our King Tea team, styling should not damage your locs. We use gentle techniques, avoid excessive tension, and never use harsh elastics or damaging accessories. The key is not keeping styles in too long and taking them down carefully. We'll show you the safe way to remove your style at home. Our 10+ years serving Orlando without causing damage speaks to our gentle approach and expertise."
+    },
+    {
+      "question": "Do I need to bring anything for my styling appointment?",
+      "answer": "We provide all necessary products and tools. However, if you have specific accessories you'd like incorporated (decorative pins, beads, wraps, etc.), bring them along! Also bring reference photos of styles you like. Wear a button-down or zip-up top so you don't have to pull clothes over your styled locs when leaving. If you're getting styled for a special event, consider bringing your outfit for color coordination."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock styling",
+    "loc updo",
+    "twist and style",
+    "creative loc styles",
+    "dreadlock designs",
+    "loc braiding",
+    "professional styling",
+    "African hair styling"
+  ],
+
+  "localKeywords": [
+    "dreadlock styling Orlando",
+    "loc styling Orlando Soweto",
+    "twist and style Orlando",
+    "Soweto loc designs",
+    "Orlando hair styling",
+    "creative locs Soweto",
+    "King Tea styling Orlando",
+    "dreadlock updo Soweto"
+  ],
+
+  "serviceArea": "Orlando, Dobsonville, Meadowlands, Diepkloof, Tladi, Moletsane, and greater Soweto townships",
+  "nearbyLandmarks": [
+    "Orlando Stadium",
+    "Orlando Towers",
+    "Vilakazi Street",
+    "Orlando West",
+    "Orlando East",
+    "Dobsonville Mall",
+    "Bara Taxi Rank"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style Service - R200",
+  "ctaSecondary": "WhatsApp for Style Consultation",
+
+  "testimonials": [
+    {
+      "name": "Noluthando S.",
+      "location": "Orlando West",
+      "text": "King Tea did my twist & style for my sister's wedding and I looked AMAZING! Everyone was asking where I got my locs done. The style lasted 2 weeks! Worth every cent of R200!",
+      "rating": 5,
+      "service": "Twist & Style"
+    },
+    {
+      "name": "Bongani M.",
+      "location": "Orlando East",
+      "text": "Best loc stylist in Soweto! I showed them a picture from Instagram and they recreated it perfectly. My locs looked fresh and the style held up perfectly. Highly recommend!",
+      "rating": 5,
+      "service": "Twist & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "crotchet-and-style"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin/silk scarf or bonnet to maintain style",
+    "Avoid excessive touching or manipulation",
+    "Keep style dry - use shower cap when bathing",
+    "Refresh edges with light oil if needed",
+    "Take down style carefully after recommended duration",
+    "Don't leave styles in longer than 3 weeks to prevent loc merging"
+  ],
+
+  "contraindications": [
+    "Severe scalp tenderness or inflammation",
+    "Brand new locs (less than 2 months) - may be too soft for complex styles",
+    "Recent loc repair - wait 1 week before styling"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24-hour notice required to avoid R50 cancellation fee",
+    "reschedulingPolicy": "Reschedule up to 4 hours before without penalty"
+  },
+
+  "seasonalNotes": "Summer in Johannesburg is perfect for updo styles to keep cool. Winter allows for more elaborate styles that last longer in drier weather.",
+  "specialOffers": "Book for a special event? Mention it for possible complimentary accessory!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Dreadlock Twist & Style Service in Orlando, Soweto",
+    "description": "Professional dreadlock retwist combined with creative styling. Expert loc designs and updos for all occasions. 1.5-hour service from R200.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orlando, Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orlando and Greater Soweto Townships",
+    "offers": {
+      "@type": "Offer",
+      "price": "200",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

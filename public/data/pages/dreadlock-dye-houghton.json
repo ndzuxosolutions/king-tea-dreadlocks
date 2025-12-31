@@ -1,0 +1,269 @@
+{
+  "id": "dreadlock-dye-houghton",
+  "service": "Dye",
+  "serviceSlug": "dreadlock-dye",
+  "location": "Houghton",
+  "locationSlug": "houghton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Dye Houghton - Professional Loc Coloring R150 | King Tea",
+  "metaDescription": "Professional dreadlock dyeing in Houghton from R150. Expert loc coloring in 1 hour. Vibrant colors, highlights, ombre. Safe techniques. Book King Tea now!",
+  "heroHeadline": "Professional Dreadlock Dye Service in Houghton",
+  "heroSubheadline": "Transform Your Locs with Vibrant Color - Expert Dyeing from R150",
+
+  "description": "Add personality, vibrancy, and style to your dreadlocks with professional coloring services from King Tea Dreadlocks in Houghton. Our expert dye service allows you to express yourself through color while maintaining the health and integrity of your locs. Whether you want subtle highlights, bold vibrant colors, natural-looking tones, or creative ombre effects, we have the expertise to bring your vision to life.\n\nFor Houghton's style-conscious residents, colored locs make a statement. From professional subtle browns and blondes suitable for corporate settings to bold reds, purples, blues, and greens for creative expression, we offer full-spectrum coloring options. Our stylists have over 10 years of experience with loc-specific dyeing techniques that ensure even color penetration, vibrant lasting results, and minimal damage to your locs' structure.\n\nDyeing dreadlocks requires specialized knowledge. Unlike loose hair, locs are dense and matted, requiring different application techniques and longer processing times for thorough color penetration. We use quality hair dyes and specialized application methods to ensure color reaches throughout your locs, not just the surface. We also understand how different hair textures accept color, allowing us to predict results accurately and adjust our approach accordingly.\n\nServing Houghton and surrounding areas, we provide premium coloring services at accessible prices starting from R150 for simple single-color applications. Whether you're covering gray, refreshing faded color, trying something bold for the first time, or creating complex multi-tonal effects, King Tea Dreadlocks delivers professional results. Transform your locs and express your unique style with expert coloring in Houghton.",
+
+  "shortDescription": "Professional dreadlock dyeing in Houghton for R150. Expert loc coloring in 1 hour. Vibrant colors, natural tones, highlights, ombre effects. Safe techniques that maintain loc health. 10+ years expertise serving Houghton's creative community.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R400",
+    "currency": "ZAR",
+    "pricingNote": "R150 for simple single-color. Highlights, ombre, or multiple colors cost extra. Consultation determines final pricing."
+  },
+
+  "duration": "1 hour - 2.5 hours depending on complexity",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book in advance for complex color work.",
+
+  "benefits": [
+    "Express yourself through color",
+    "Vibrant, long-lasting results",
+    "Professional loc-specific techniques",
+    "Even color penetration throughout locs",
+    "Minimal damage with proper technique",
+    "Full spectrum of color options",
+    "Cover gray hair effectively",
+    "Refresh faded color",
+    "Expert color matching and consultation",
+    "10+ years dyeing expertise"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Color Consultation",
+      "description": "We discuss your desired color, assess your current loc color and condition, and determine the best approach. We show color samples and manage expectations about achievable results."
+    },
+    {
+      "step": 2,
+      "title": "Preparation & Protection",
+      "description": "We prepare your locs for dyeing and apply protective measures to your skin and clothing. Clean locs take color better, so we may wash if needed."
+    },
+    {
+      "step": 3,
+      "title": "Color Application",
+      "description": "Using loc-specific techniques, we apply dye thoroughly throughout each loc. This requires more product and care than loose hair to ensure even penetration into the dense matted structure."
+    },
+    {
+      "step": 4,
+      "title": "Processing Time",
+      "description": "Color is left to process for the optimal time based on your hair texture, desired color intensity, and loc density. Dreadlocks often require longer processing than loose hair."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "We rinse your locs completely to remove all excess dye. Thorough rinsing is crucial for dreadlocks to prevent color bleeding and residue buildup inside locs."
+    },
+    {
+      "step": 6,
+      "title": "Conditioning & Aftercare",
+      "description": "We apply loc-safe conditioning treatment and provide detailed aftercare instructions for maintaining your new color and keeping locs healthy."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "10-15 minute color consultation. Bring reference photos. We'll discuss realistic results based on your current hair color and condition.",
+    "preparation": "Come with clean locs if possible. Wear dark clothing that you don't mind potentially staining. Plan for 1-2.5 hours depending on color complexity.",
+    "duringService": "Comfortable seated process. Some scalp tingling is normal during color processing. Alert us immediately if you feel burning or severe discomfort.",
+    "aftercare": "Color may appear vibrant initially and settle over 1-2 washes. Follow color-care instructions carefully. Avoid washing for 48-72 hours post-dyeing."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in loc-specific coloring techniques",
+    "Trained in color theory and application",
+    "Experience with all hair textures and colors"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional color application",
+    "Realistic color expectations set",
+    "Quality products used",
+    "Thorough aftercare guidance"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1730922017956-b5cd14dba480?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock dyeing service in Houghton",
+      "caption": "Expert Loc Coloring - King Tea Dreadlocks Houghton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1723541104653-5e478f84e687?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Vibrant colored dreadlocks",
+        "caption": "Bold beautiful colors for creative expression"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658679-42d76fd167c0?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Natural toned dyed locs",
+        "caption": "Subtle natural tones for professional settings"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional loc coloring process",
+        "caption": "Expert application for even color results"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Color Your Dreadlocks?",
+    "Popular Loc Color Options in Houghton",
+    "The King Tea Professional Dyeing Process",
+    "Maintaining Colored Dreadlocks",
+    "Color Safety and Loc Health",
+    "Dreadlock Dyeing FAQs for Houghton Clients"
+  ],
+
+  "faq": [
+    {
+      "question": "Will dyeing damage my dreadlocks?",
+      "answer": "All chemical coloring involves some stress to hair, but when done professionally with proper technique, damage is minimal. We use quality products, proper processing times, and follow-up conditioning to protect your locs. The risk is higher with extreme lightening (bleach) than with depositing colors (darker shades). We're honest during consultation about any risks specific to your desired color and hair condition. Many Houghton clients maintain colored locs for years without significant damage when they follow proper aftercare."
+    },
+    {
+      "question": "Can you lighten/bleach dreadlocks?",
+      "answer": "Yes, but lightening (bleaching) is more complex and potentially damaging than depositing color. We can lighten locs for blonde tones, ombre effects, or as a base for bright fashion colors. However, bleaching requires careful assessment of your loc health first. Damaged, thin, or fragile locs may not withstand bleaching. The process also takes longer and costs more (typically R250-400) due to multiple applications and extra care required. We provide honest assessment during consultation."
+    },
+    {
+      "question": "How long does dreadlock color last?",
+      "answer": "Color longevity depends on the type of dye, your hair texture, washing frequency, and sun exposure. Permanent dyes on dark hair typically last until growth requires touch-ups (6-8 weeks). Vibrant fashion colors on light hair fade faster (4-6 weeks). Johannesburg's strong sun can fade color quicker. We recommend color-safe shampoos, less frequent washing, and UV protection for maximum color longevity. Touch-ups keep your color fresh and vibrant."
+    },
+    {
+      "question": "Can you do highlights or ombre on dreadlocks?",
+      "answer": "Absolutely! Highlights and ombre effects are popular among Houghton clients. For highlights, we select and color specific locs throughout your head for dimensional effect. Ombre involves gradual color transition from roots to tips. Both techniques require more time and skill than single-color application, so cost is higher (typically R250-350). The results are stunning - dimensional color that adds depth and interest to your locs. Perfect for those wanting subtle color changes."
+    },
+    {
+      "question": "Can you match my exact color preference?",
+      "answer": "We'll get as close as possible! Final results depend on your starting hair color, hair texture, and color porosity. Dark hair can't achieve light colors without bleaching. Previously colored or chemically treated hair may take color differently. During consultation, we show color samples and discuss realistic expectations. We never promise results we can't deliver. Our expertise helps us predict outcomes accurately and suggest alternatives if your exact preference isn't achievable."
+    },
+    {
+      "question": "Do I need to wash my locs before dyeing?",
+      "answer": "Ideally, yes. Clean locs take color more evenly and effectively than locs with buildup or excess oils. However, don't wash immediately before (scalp oils provide some protection). Wash 1-2 days before your appointment. If your locs haven't been washed recently, we can add our wash service (R50) before dyeing, though this extends appointment time. We'll discuss this during booking."
+    },
+    {
+      "question": "Why does simple color cost R150 but complex colors cost more?",
+      "answer": "R150 covers single-color application using permanent or semi-permanent dye on pre-existing loc color (not requiring lightening). This is straightforward and takes about 1 hour. Complex colors cost more because they require: bleaching/lightening (extra products and damage risk), multiple color applications for highlights or ombre, significantly longer processing time, more product usage, and advanced technical skill. We're transparent about pricing during consultation so there are no surprises."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock dye",
+    "loc coloring",
+    "colored dreadlocks",
+    "dye dreadlocks",
+    "loc highlights",
+    "ombre dreadlocks",
+    "vibrant loc colors"
+  ],
+
+  "localKeywords": [
+    "dreadlock dye Houghton",
+    "loc coloring Houghton",
+    "colored locs Houghton Johannesburg",
+    "dye dreadlocks Houghton",
+    "loc highlights Houghton",
+    "King Tea loc coloring",
+    "professional dreadlock dyeing Houghton"
+  ],
+
+  "serviceArea": "Houghton, Killarney, Norwood, Orange Grove, Oaklands, Highlands North, Waverley, Parktown",
+  "nearbyLandmarks": [
+    "Nelson Mandela's Houghton Residence",
+    "Houghton Golf Club",
+    "Houghton Estate",
+    "Killarney Mall",
+    "Norwood Shopping Centre"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Dyeing - From R150",
+  "ctaSecondary": "WhatsApp for Color Consultation",
+
+  "testimonials": [
+    {
+      "name": "Ayanda M.",
+      "location": "Houghton",
+      "text": "Wanted bold red locs and King Tea delivered perfectly! The color is so vibrant and even throughout all my locs. Get compliments everywhere I go. Amazing work!",
+      "rating": 5,
+      "service": "Dye"
+    },
+    {
+      "name": "Claire W.",
+      "location": "Killarney",
+      "text": "Got beautiful blonde highlights - so natural looking! King Tea really understands how to make color work on locs. Professional service from start to finish. Love my new look!",
+      "rating": 5,
+      "service": "Dye"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing for 48-72 hours after dyeing to allow color to set",
+    "Use color-safe, sulfate-free shampoos designed for locs",
+    "Wash less frequently to preserve color (every 1-2 weeks)",
+    "Protect from direct sun exposure - wear hats or use UV protection spray",
+    "Avoid chlorine (pools) and salt water which fade color quickly",
+    "Schedule color touch-ups every 6-8 weeks for roots or fading",
+    "Deep condition monthly to maintain color-treated loc health"
+  ],
+
+  "contraindications": [
+    "Severely damaged or fragile locs (repair recommended first)",
+    "Active scalp conditions or allergies to hair dye",
+    "Very recent chemical treatments (wait 2-4 weeks)",
+    "Pregnancy (consult doctor first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "Johannesburg's winter sun is gentler on colored locs. Summer requires extra UV protection to prevent fading.",
+  "specialOffers": "Combine Dye + Twist & Style for a complete transformation at discounted rate!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Dyeing Service",
+    "description": "Expert dreadlock coloring in Houghton. Vibrant colors, highlights, ombre, and natural tones for beautiful locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houghton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Houghton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

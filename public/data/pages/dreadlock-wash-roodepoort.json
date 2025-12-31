@@ -1,0 +1,278 @@
+{
+  "id": "dreadlock-wash-roodepoort",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Roodepoort",
+  "locationSlug": "roodepoort",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Roodepoort - King Tea | Fresh Locs R50 in Cosmo City",
+  "metaDescription": "Professional dreadlock wash in Roodepoort from R50. King Tea Dreadlocks at Cosmo City - expert loc cleansing in 30 minutes. Keep your locs fresh, clean & healthy. Book now!",
+  "heroHeadline": "Professional Dreadlock Wash Service in Roodepoort",
+  "heroSubheadline": "King Tea Dreadlocks at Cosmo City - Only R50 for Fresh, Clean Locs",
+
+  "description": "Keep your dreadlocks fresh, clean, and healthy with King Tea Dreadlocks' professional washing service right here in Roodepoort. Located at 2 Chisnau Crescent, Cosmo City, we're your local dreadlock care specialists with over 10 years of experience serving the Roodepoort community.\n\nMaintaining clean dreadlocks is crucial for their health, appearance, and longevity. Our expert stylists understand the unique needs of locs and use specialized residue-free products that cleanse thoroughly without causing damage or loosening. Unlike regular hair washing, dreadlock cleansing requires specific techniques to prevent unraveling while removing buildup, dirt, and product residue.\n\nWe use gentle, loc-safe shampoos that won't leave behind wax or heavy residues that can cause problems inside your locs. Our 30-minute washing process includes a relaxing scalp massage to promote healthy circulation and hair growth, ensuring your scalp stays clean, fresh, and free from dandruff or itchiness - essential in Roodepoort's climate.\n\nServing Roodepoort, Cosmo City, Honeydew, Florida, and surrounding areas, we're conveniently located to provide affordable, professional dreadlock care to our local community. Whether you're maintaining established locs or caring for newer dreadlocks, regular professional washing (recommended monthly to bi-monthly) helps prevent odor, removes Johannesburg's urban pollutants, and keeps your locs looking and feeling their absolute best.",
+
+  "shortDescription": "Expert dreadlock washing service in Roodepoort for just R50. Located at Cosmo City, King Tea Dreadlocks offers professional cleansing in 30 minutes using residue-free products. Keep your locs fresh, clean, and healthy with scalp massage included. Your local Roodepoort dreadlock specialists.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Combination packages available with other services."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended. Walk-ins welcome when available.",
+
+  "benefits": [
+    "Removes buildup and residue without damaging locs",
+    "Prevents odor and keeps locs smelling fresh",
+    "Promotes healthy scalp and hair growth",
+    "Uses residue-free, loc-safe shampoo - no wax or heavy oils",
+    "Includes relaxing scalp massage",
+    "Maintains loc structure and tightness",
+    "Extremely affordable at only R50",
+    "Quick 30-minute service fits your schedule",
+    "Local Roodepoort service at Cosmo City",
+    "Over 10 years of dreadlock expertise"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Loc Assessment",
+      "description": "We begin by examining your locs to identify any specific needs, buildup areas, or scalp concerns. This helps us tailor the washing process to your individual requirements and address any issues you've been experiencing."
+    },
+    {
+      "step": 2,
+      "title": "Pre-Wash Preparation",
+      "description": "Your locs are carefully sectioned and prepared for washing. We check for any areas requiring special attention, ensure all locs are accessible for thorough cleansing, and prepare your comfort for the service."
+    },
+    {
+      "step": 3,
+      "title": "Gentle Loc-Safe Shampooing",
+      "description": "Using premium residue-free, loc-safe shampoo, we carefully wash each section of your dreadlocks. The specialized formula penetrates deep into the locs to remove dirt, oil, product buildup, and Johannesburg pollution while maintaining their structure."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage & Stimulation",
+      "description": "We perform a relaxing scalp massage to promote circulation, stimulate healthy hair growth, and ensure your scalp is thoroughly cleansed and free from flakes, irritation, or buildup."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Your locs are rinsed completely to remove all shampoo and loosened debris. We ensure absolutely no residue remains, as this is crucial for maintaining healthy, clean dreadlocks long-term."
+    },
+    {
+      "step": 6,
+      "title": "Gentle Drying & Aftercare Advice",
+      "description": "Locs are gently squeezed to remove excess water. We provide personalized aftercare advice to help you maintain cleanliness and freshness between professional washes at King Tea."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of your loc condition, age, and any specific concerns you have about your scalp or dreadlocks. We'll discuss your loc care routine.",
+    "preparation": "Your hair will be sectioned for easy access. Wear comfortable clothing as you'll be seated comfortably for about 30 minutes at our Cosmo City location.",
+    "duringService": "Relaxing experience with gentle handling of your locs. You may feel slight pulling during sectioning but the process should be comfortable and soothing.",
+    "aftercare": "Your locs will feel noticeably lighter, fresher, and cleaner. Allow adequate air drying time (4-8 hours depending on thickness). Avoid heavy products immediately after washing."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization and expertise",
+    "Trained in multiple loc maintenance techniques",
+    "Expert in all African hair types and textures",
+    "Knowledge of loc-safe products and ingredients",
+    "Trusted Roodepoort community specialist"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling to prevent any loc damage",
+    "100% residue-free shampooing guaranteed",
+    "Complete customer satisfaction",
+    "Professional service every single time",
+    "Local Roodepoort reliability you can trust"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock washing service at King Tea Dreadlocks in Roodepoort",
+      "caption": "Expert Loc Washing Service - King Tea Dreadlocks, Cosmo City, Roodepoort"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Clean, healthy dreadlocks after professional wash",
+        "caption": "Fresh, clean locs - the King Tea difference"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loctician providing scalp massage during wash",
+        "caption": "Relaxing scalp massage included in every wash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Well-maintained dreadlocks from regular professional washing",
+        "caption": "Healthy locs through regular professional care"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Satisfied client with fresh clean dreadlocks",
+        "caption": "Happy clients, fresh locs - Roodepoort's trusted loc specialist"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Professional Dreadlock Washing Matters for Roodepoort Residents",
+    "Our Loc-Safe Washing Process at Cosmo City",
+    "Benefits of Regular Dreadlock Maintenance",
+    "What Makes King Tea Different in Roodepoort",
+    "Serving Roodepoort, Cosmo City & Surrounding Areas",
+    "Dreadlock Washing FAQs",
+    "Book Your R50 Dreadlock Wash in Roodepoort Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks professionally washed in Roodepoort?",
+      "answer": "We recommend professional washing every 4-6 weeks depending on your lifestyle and activity level. If you exercise frequently, work in dusty environments, or are exposed to Johannesburg's urban pollution, you may benefit from monthly washes at our Cosmo City location. Regular professional washing prevents buildup and odor while maintaining loc health. Between professional washes, you can rinse with water, but avoid over-washing which can weaken newer locs."
+    },
+    {
+      "question": "Will washing my dreadlocks cause them to unravel?",
+      "answer": "No, not when done professionally by King Tea Dreadlocks. Our expert technique and loc-safe products are specifically designed to cleanse without loosening your dreadlocks. We use gentle squeezing motions rather than rubbing, and our residue-free shampoo won't create slippage. Mature locs (6+ months old) are quite stable during washing. For newer locs, we take extra care to maintain their structure while still providing thorough cleansing."
+    },
+    {
+      "question": "What products do you use for dreadlock washing at your Roodepoort location?",
+      "answer": "We use premium, residue-free shampoos specifically formulated for dreadlocks at our Cosmo City location. These products contain absolutely no wax, heavy oils, or conditioning agents that could create buildup inside your locs. Our shampoos are pH-balanced to cleanse effectively while maintaining scalp health. We avoid products with silicones, sulfates, or heavy fragrances that can accumulate over time and cause loc problems."
+    },
+    {
+      "question": "Can you wash dreadlocks of any age or type?",
+      "answer": "Absolutely! At King Tea Dreadlocks in Roodepoort, we wash dreadlocks at all stages - from brand new starter locs to decade-old mature locs. We work with all installation methods including twist, crochet, interlocking, freeform, and microlocs. Our technique adjusts based on your loc age, hair texture, and specific needs. Even if you have loc extensions or colored locs, we can safely wash them."
+    },
+    {
+      "question": "How long does it take for dreadlocks to dry after washing?",
+      "answer": "Drying time varies based on loc thickness and length. Thin or medium locs typically dry in 4-6 hours with air drying in Roodepoort's climate. Thick or very mature locs can take 6-12 hours or longer. We recommend air drying as it's gentle and thorough. Avoid going to bed with wet locs as this can cause mildew odor. You can speed drying by sitting in sunlight or using a fan, but avoid excessive heat which can damage hair."
+    },
+    {
+      "question": "Is R50 the total price or a starting price?",
+      "answer": "R50 is our fixed price for a standard dreadlock wash service (30 minutes) at our Roodepoort location. This includes residue-free shampooing, scalp massage, and thorough rinsing. The price doesn't vary based on hair length or thickness for this basic service. If you combine washing with other services like twisting or repair, those are priced separately. We believe in transparent, affordable pricing for essential loc maintenance in the Roodepoort community."
+    },
+    {
+      "question": "Where exactly is King Tea Dreadlocks located in Roodepoort?",
+      "answer": "We're conveniently located at 2 Chisnau Crescent, Cosmo City, Roodepoort. This makes us easily accessible for residents throughout Roodepoort, Cosmo City, Honeydew, Florida, and surrounding areas. We serve the entire western Johannesburg region with convenient parking and a welcoming atmosphere. Call us at 074 790 3768 for directions or to book your appointment."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional dreadlock care",
+    "loc cleansing",
+    "dreadlock maintenance",
+    "residue-free shampoo",
+    "loc scalp care",
+    "affordable loc care"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Roodepoort",
+    "loc care Roodepoort",
+    "Roodepoort dreadlock specialist",
+    "Cosmo City dreadlocks",
+    "dreadlocks Roodepoort",
+    "loc maintenance Roodepoort",
+    "King Tea Dreadlocks Roodepoort",
+    "dreadlock salon Cosmo City"
+  ],
+
+  "serviceArea": "Roodepoort, Cosmo City, Honeydew, Florida, Northgate, Randburg, Constantia Kloof",
+  "nearbyLandmarks": [
+    "Cosmo City Shopping Centre",
+    "Clearwater Mall",
+    "Northgate Shopping Centre",
+    "Johannesburg Botanical Garden",
+    "Florida Lake"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R50 Dreadlock Wash Now",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {
+      "name": "Thabo M.",
+      "location": "Cosmo City, Roodepoort",
+      "text": "King Tea is right in my neighborhood and they're incredible! My locs have never felt this clean. The R50 price is unbeatable and the service is professional. Best loc care in Roodepoort!",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "Naledi K.",
+      "location": "Honeydew",
+      "text": "I drive to Roodepoort specifically for King Tea's loc washing service. They understand locs better than anyone else I've tried. The scalp massage is amazing and my locs always feel so fresh afterwards.",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely before sleeping (4-12 hours depending on thickness)",
+    "Sit in sunlight or use a fan to speed drying in Roodepoort's climate",
+    "Avoid applying heavy products immediately after washing",
+    "Don't re-twist or palm roll for at least 24 hours",
+    "Keep locs loose and separated while drying to prevent mildew",
+    "Schedule your next professional wash at King Tea in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections (seek medical treatment first)",
+    "Severe scalp sensitivity or open wounds",
+    "Brand new locs (less than 1 week old) - consult first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "In Johannesburg's dry winter months (May-August), you may need more frequent washing to address dry scalp. In summer (November-February), increased sweating may require more regular maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Expert dreadlock washing service in Roodepoort, Cosmo City using residue-free products. Includes scalp massage and thorough cleansing for healthy locs at R50.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Chisnau Crescent, Cosmo City",
+        "addressLocality": "Roodepoort",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "+27747903768"
+    },
+    "areaServed": "Roodepoort, Cosmo City, Honeydew, Florida, and Western Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

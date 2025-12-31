@@ -1,0 +1,270 @@
+{
+  "id": "dreadlock-wash-hillbrow",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Hillbrow",
+  "locationSlug": "hillbrow",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Hillbrow - Affordable Loc Care R50 | King Tea",
+  "metaDescription": "Professional dreadlock washing in Hillbrow from R50. Community-friendly pricing. 30-min fresh loc care for Johannesburg's diverse community. Book now!",
+  "heroHeadline": "Dreadlock Wash Service in Hillbrow",
+  "heroSubheadline": "Community-Friendly Loc Care - R50 for Fresh, Clean Dreadlocks",
+
+  "description": "In Hillbrow's vibrant, diverse African community, professional dreadlock care that respects your budget matters. At King Tea Dreadlocks, we proudly serve Hillbrow with affordable, expert loc washing services for just R50. Our 30-minute professional wash keeps your dreadlocks fresh, clean, and healthy while honoring the cultural significance of locs in our Pan-African community.\n\nHillbrow's high-density urban environment means your locs are exposed to pollution, dust, and city life daily. Our specialized washing technique removes this buildup while preserving loc integrity. We use residue-free shampoos specifically formulated for locked hair, ensuring no waxy buildup that can cause problems. Each session includes a relaxing scalp massage promoting healthy hair growth and circulation.\n\nWe serve Hillbrow's incredibly diverse population - from longtime South African residents to our brothers and sisters from Zimbabwe, Nigeria, DRC, Somalia, Ethiopia, and across the African continent. Your locs tell your story, represent your heritage, and express your identity. We treat them with the respect and expertise they deserve. Whether you're maintaining cultural locks, freeform dreads, or styled locs, our R50 wash service is accessible to everyone.\n\nRegular professional washing (every 4-6 weeks) prevents odor, removes environmental pollutants from Hillbrow's busy streets, and keeps your locs looking their absolute best. For Hillbrow's working community, we understand budget consciousness - that's why our pricing stays affordable without compromising quality.",
+
+  "shortDescription": "Affordable professional dreadlock washing in Hillbrow for just R50. Serving Johannesburg's diverse Pan-African community. Quick 30-minute service using residue-free products. Scalp massage included. Keep your locs fresh, clean, and healthy. Community-friendly pricing. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed R50 price for all - community-friendly pricing maintained."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Walk-ins welcome from Hillbrow community.",
+
+  "benefits": [
+    "Affordable R50 pricing for all",
+    "Quick 30-minute service",
+    "Removes urban pollution and dust",
+    "Residue-free shampoo prevents buildup",
+    "Relaxing scalp massage included",
+    "Maintains loc structure",
+    "Serves diverse African community",
+    "Professional quality for everyone"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Welcome & Assessment",
+      "description": "We welcome you and assess your locs' condition. Great for first-time clients from Hillbrow's diverse community to understand their loc health."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning & Preparation",
+      "description": "Your locs are carefully sectioned for thorough cleaning. We ensure all locs are accessible for complete cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Residue-Free Shampooing",
+      "description": "Using specialized loc-safe shampoo, we cleanse each section thoroughly. Formula penetrates deep to remove Hillbrow's urban dust and buildup."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage & Treatment",
+      "description": "Enjoy a relaxing scalp massage promoting circulation and ensuring your scalp is clean, healthy, and irritation-free."
+    },
+    {
+      "step": 5,
+      "title": "Complete Rinsing",
+      "description": "Thorough rinsing to remove all shampoo and debris. No residue means healthier, fresher locs."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Aftercare",
+      "description": "Excess water gently removed. We provide tips for proper drying in Johannesburg's climate."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief chat about your loc care routine. We welcome all loc styles from across Africa.",
+    "preparation": "Wear comfortable clothing. Service takes just 30 minutes.",
+    "duringService": "Relaxing experience with professional handling. Most clients find it refreshing.",
+    "aftercare": "Locs will feel lighter and fresher. Air dry for 4-8 hours. Community-friendly aftercare tips provided."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all African hair types",
+    "Serving Hillbrow's Pan-African community",
+    "Cultural sensitivity and respect"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling for all loc types",
+    "Residue-free shampooing guaranteed",
+    "Community-friendly pricing maintained",
+    "Professional service for everyone"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Hillbrow",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Hillbrow"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Clean fresh dreadlocks after professional wash",
+        "caption": "Fresh, clean locs for Hillbrow community"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1608869776252-33ff061fabf2?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock scalp massage during wash",
+        "caption": "Relaxing scalp massage included"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1596513057998-040d410e4623?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional hair salon products for locs",
+        "caption": "Premium loc-safe products"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Healthy dreadlocks in diverse community",
+        "caption": "Serving Hillbrow's diverse African community"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Professional Loc Care for Hillbrow's Diverse Community",
+    "Why Professional Washing Matters",
+    "Our Loc-Safe Washing Process",
+    "Affordable Quality for Everyone in Hillbrow",
+    "Dreadlock Washing FAQs",
+    "Book Your R50 Wash in Hillbrow Today"
+  ],
+
+  "faq": [
+    {
+      "question": "Do you serve all African loc styles and types?",
+      "answer": "Absolutely! We proudly serve Hillbrow's incredibly diverse Pan-African community. Whether you have traditional Ethiopian locs, Nigerian dada, South African cultural locks, freeform dreads, styled locs, or any other African loc tradition, we have the expertise and cultural sensitivity to care for them properly. We celebrate the diversity of African hair culture and treat every loc style with respect and professional skill. All are welcome at King Tea Dreadlocks."
+    },
+    {
+      "question": "Is R50 really the total price with no hidden fees?",
+      "answer": "R50 is the complete, fixed price for professional dreadlock washing - period. No hidden fees, no surprises, no price discrimination. We know Hillbrow's working community needs transparent, affordable pricing. This includes the full 30-minute service, residue-free shampooing, scalp massage, and rinsing. Price doesn't change based on hair length, loc thickness, or any other factor. Community-friendly pricing is our commitment to Hillbrow."
+    },
+    {
+      "question": "How often should I get professional washing?",
+      "answer": "We recommend professional washing every 4-6 weeks for most people in Hillbrow's urban environment. If you work in dusty conditions, walk through busy Johannesburg streets daily, or are very active, monthly washing is ideal. Between professional washes, you can rinse with water at home. Regular professional maintenance prevents buildup from city pollution and keeps your locs fresh and healthy."
+    },
+    {
+      "question": "Can you wash very long or very thick locs for R50?",
+      "answer": "Yes! R50 is our fixed price regardless of loc length or thickness. Whether you have waist-length locs or shoulder-length, thin locs or thick ones, the price stays R50. We believe professional loc care should be accessible to everyone in Hillbrow's community. The only additional cost would be if you want to combine washing with other services like twisting (R150) or styling - those are priced separately."
+    },
+    {
+      "question": "Do you speak languages other than English?",
+      "answer": "Our team serves Hillbrow's multilingual community. We communicate in English, Zulu, Sotho, and basic French for our Francophone African brothers and sisters. We understand that clear communication matters for quality service, and we work to make everyone comfortable regardless of their primary language. If you have specific language needs, mention when booking."
+    },
+    {
+      "question": "Can I walk in or do I need to book?",
+      "answer": "Walk-ins are very welcome from Hillbrow community! We understand not everyone can plan appointments in advance. During busy times (Friday afternoons, Saturdays), you might have a short wait. If you want to guarantee your spot and avoid waiting, call or WhatsApp to book ahead. Many Hillbrow residents walk in after work or on weekends - we're here to serve the community flexibly."
+    },
+    {
+      "question": "Will washing damage or loosen my locs?",
+      "answer": "No! Professional washing with proper technique and loc-safe products does not damage or loosen dreadlocks. We use gentle methods specifically designed for locked hair - squeezing rather than rubbing, residue-free shampoo that won't create slippage. Whether your locs are new (a few weeks old) or decades-old mature locs, we know how to wash them safely. Many people in Hillbrow have been trusting us with their locs for years!"
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional loc care",
+    "dreadlock maintenance",
+    "African locs washing",
+    "loc scalp care",
+    "affordable loc wash"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Hillbrow",
+    "loc care Hillbrow",
+    "Hillbrow dreadlock specialist",
+    "affordable dreads Johannesburg",
+    "Pan-African loc care Hillbrow",
+    "King Tea Hillbrow",
+    "community loc washing"
+  ],
+
+  "serviceArea": "Hillbrow, Berea, Yeoville, Joubert Park, Johannesburg CBD",
+  "nearbyLandmarks": [
+    "Hillbrow Tower",
+    "Ponte City",
+    "Yeoville Market",
+    "Johannesburg CBD",
+    "Berea"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R50 Wash - Call or Walk In",
+  "ctaSecondary": "WhatsApp to Book",
+
+  "testimonials": [
+    {
+      "name": "Emmanuel O.",
+      "location": "Hillbrow (Nigerian)",
+      "text": "Best loc care in Johannesburg! R50 is so affordable and they understand how to care for all African hair types. My locs have never been healthier.",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "Amina M.",
+      "location": "Hillbrow (Somali)",
+      "text": "Professional service with community respect. They treat everyone equally and my locs always feel fresh after washing. Highly recommend to the Hillbrow community!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely (4-12 hours depending on thickness)",
+    "Sit in sunlight or use a fan to speed drying",
+    "Avoid heavy products immediately after washing",
+    "Don't re-twist for at least 24 hours",
+    "Keep locs separated while drying to prevent mildew",
+    "Schedule next professional wash in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections (seek medical treatment first)",
+    "Severe scalp sensitivity or open wounds",
+    "Extremely new locs (less than 1 week) - consult first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Flexible - we understand schedules change",
+    "reschedulingPolicy": "Walk-ins welcome anytime during business hours"
+  },
+
+  "seasonalNotes": "During Johannesburg's dry winter (May-August), more frequent washing may help with dry scalp. Summer rain (November-February) means longer drying times.",
+  "specialOffers": "Community-friendly pricing always maintained - R50 for everyone!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Affordable dreadlock washing service in Hillbrow. R50 for expert loc care serving Johannesburg's diverse African community.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hillbrow",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Hillbrow and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

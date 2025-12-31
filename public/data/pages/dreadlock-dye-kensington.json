@@ -1,0 +1,61 @@
+{
+  "id": "dreadlock-dye-kensington",
+  "service": "Dye",
+  "serviceSlug": "dreadlock-dye",
+  "location": "Kensington",
+  "locationSlug": "kensington",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Dye Kensington - King Tea | Color Your Locs R150",
+  "metaDescription": "Professional dreadlock coloring in Kensington from R150. King Tea - expert loc dyeing in 1 hour. Bold colors, natural tones. Transform your locs!",
+  "heroHeadline": "Professional Dreadlock Dyeing Service in Kensington",
+  "heroSubheadline": "King Tea Serving Kensington - Transform Your Locs with Color from R150",
+  "description": "Add vibrant personality to your dreadlocks with King Tea Dreadlocks' professional dyeing service, proudly serving Kensington! With over 10 years of coloring expertise, we safely and beautifully color locs using loc-safe techniques. Whether bold fashion colors, natural tones, highlights, ombre, or gray coverage - we deliver stunning results while maintaining loc health. Our 1-hour dyeing session ensures thorough coverage and vibrant, long-lasting color. Serving Kensington, Fairview, Bez Valley, and eastern Johannesburg at just R150 for professional dyeing.",
+  "shortDescription": "Professional dreadlock dyeing in Kensington from R150. Expert loc coloring in 1 hour. Bold colors, natural shades, highlights. Safe techniques!",
+  "pricing": {"basePrice": "R150", "priceRange": "R150 - R350", "currency": "ZAR", "pricingNote": "R150 single color. Multiple colors, highlights, ombre may cost more. Bleaching extra."},
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended for complex color.",
+  "benefits": ["Professional color application", "Loc-safe dyeing techniques", "Wide color range", "Covers gray effectively", "Bold or natural tones", "Highlights and ombre possible", "Maintains loc health", "Affordable from R150", "Serving Kensington", "10+ years color expertise"],
+  "process": [
+    {"step": 1, "title": "Color Consultation", "description": "Discuss desired color and show swatches."},
+    {"step": 2, "title": "Preparation", "description": "Protect skin and work area."},
+    {"step": 3, "title": "Color Application", "description": "Thorough application for even saturation."},
+    {"step": 4, "title": "Processing", "description": "Appropriate processing time monitored."},
+    {"step": 5, "title": "Thorough Rinsing", "description": "Complete dye residue removal."},
+    {"step": 6, "title": "Aftercare", "description": "Color-sealing and care instructions."}
+  ],
+  "whatToExpect": {"consultation": "Color discussion and recommendations.", "preparation": "Clean locs, dark clothing, 1-2 hours.", "duringService": "Relax during processing. Hair dye scent present.", "aftercare": "Your new color! May darken/shift over 1-2 weeks."},
+  "qualifications": ["10+ years coloring specialization", "Loc-safe dyeing techniques", "Color theory expert", "Dye types knowledge"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Professional application", "Loc-safe techniques", "Even, vibrant color", "Complete aftercare guidance", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Colored dreadlocks in Kensington", "caption": "Professional Dyeing - King Tea, Serving Kensington"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Vibrant colored locs", "caption": "Bold color transformations"},
+      {"url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Dyeing process", "caption": "Expert color application"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Natural toned locs", "caption": "Natural to bold - your choice"}
+    ]
+  },
+  "h2Headings": ["Why Color Your Dreadlocks?", "Popular Color Options", "Our Dyeing Process", "Caring for Colored Locs", "Color Ideas", "Dyeing FAQs", "Book Your Color"],
+  "faq": [
+    {"question": "Can all dreadlocks be dyed?", "answer": "Most can! Very new locs (under 3 months) should wait. Damaged hair may have limitations. Dark locs wanting light colors need bleaching first. We assess during consultation."},
+    {"question": "How is dyeing locs different from loose hair?", "answer": "Dreadlocks need thorough saturation through dense structure. Processing may be longer for thick locs. Rinsing differs to not disturb structure. We have specialized training."},
+    {"question": "Do you serve Kensington?", "answer": "Yes! We serve Kensington, Fairview, Bez Valley, and eastern Johannesburg. Call 074 790 3768 for color consultation!"}
+  ],
+  "keywords": ["dreadlock dye", "loc coloring", "color dreadlocks", "dyed locs"],
+  "localKeywords": ["dreadlock dye Kensington", "color locs Kensington", "loc coloring Kensington", "King Tea Kensington"],
+  "serviceArea": "Kensington, Fairview, Bez Valley, Jeppe, Observatory, Bedfordview, Eastern Johannesburg",
+  "nearbyLandmarks": ["Ellis Park Stadium", "Eastgate Shopping Centre"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Dreadlock Dyeing - R150",
+  "ctaSecondary": "WhatsApp for Color Consultation",
+  "testimonials": [{"name": "Ayanda G.", "location": "Kensington", "text": "Got my locs dyed burgundy at King Tea - obsessed! Color is so even and vibrant. R150 for this quality!", "rating": 5, "service": "Dye"}],
+  "relatedServices": ["dreadlock-wash", "dreadlock-twist", "twist-and-style"],
+  "aftercareInstructions": ["Wait 5-7 days before washing", "Color-safe shampoo only", "Avoid excessive sun", "Moisturize with light oils", "Satin protection", "No hot water", "Expect some bleeding first washes", "Refresh every 6-12 weeks"],
+  "contraindications": ["Very new locs (under 3 months)", "Severely damaged locs", "Active scalp infections", "Dye allergies (patch test available)"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice", "reschedulingPolicy": "Reschedule up to 4 hours before"},
+  "seasonalNotes": "Year-round service. Summer sun may fade color faster. Winter ideal for bold colors.",
+  "specialOffers": "Ask about Color + Twist package!",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Dreadlock Dyeing", "description": "Professional dreadlock coloring in Kensington from R150 in 1 hour.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Kensington", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Kensington and Eastern Johannesburg", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "ZAR"}}
+}

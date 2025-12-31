@@ -1,0 +1,264 @@
+{
+  "id": "twist-and-style-boksburg",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Boksburg",
+  "locationSlug": "boksburg",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Twist & Style Boksburg - Loc Styling R200 | King Tea Dreadlocks",
+  "metaDescription": "Professional dreadlock twist & style in Boksburg from R200. Expert maintenance plus creative styling in 1.5 hours. Transform your locs! Call 074 790 3768.",
+  "heroHeadline": "Twist & Style Service in Boksburg",
+  "heroSubheadline": "Complete Maintenance + Creative Styling - R200 for 1.5 Hours",
+
+  "description": "Why settle for just maintenance when you can have maintenance AND stunning style? King Tea Dreadlocks brings comprehensive twist and style services to Boksburg, combining professional loc maintenance with creative styling that makes your dreadlocks stand out. This premium service is perfect for special occasions, professional events, or when you simply want your locs to look exceptional.\n\nBoksburg residents know that first impressions matter. Whether you're attending a wedding, heading to an important business meeting, or celebrating a special occasion, our Twist & Style service ensures your locs are not just maintained but beautifully styled. We combine the essential maintenance of root twisting and loc tightening with creative styling techniques that showcase your personality and complement your lifestyle.\n\nOur 1.5-hour service begins with comprehensive loc maintenance - addressing new growth, tightening loose sections, and ensuring your locs are healthy and strong. Then comes the creative part: we work with you to create styles ranging from elegant updos to intricate braided designs, from simple but sophisticated looks to bold statement styles. All styling is done with loc-safe techniques that don't cause damage or stress to your dreadlocks.\n\nWith over 10 years serving the East Rand community, King Tea Dreadlocks understands what Boksburg clients want - professional maintenance combined with versatile styling options. We work with all loc lengths, thicknesses, and maturity levels. Whether your locs are short and new or long and mature, we'll create a style that works beautifully and lasts until your next appointment.",
+
+  "shortDescription": "Complete twist and style service in Boksburg for R200. Professional maintenance plus creative styling in 1.5 hours. Perfect for events, special occasions, or everyday elegance. All loc types and lengths welcome. Call 074 790 3768!",
+
+  "pricing": {
+    "basePrice": "R200",
+    "priceRange": "R200 - R250",
+    "currency": "ZAR",
+    "pricingNote": "Price may vary for very long locs or extremely intricate styles. Accessories or extensions extra."
+  },
+
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday. Book in advance for events. Call 074 790 3768.",
+
+  "benefits": [
+    "Complete maintenance plus styling in one appointment",
+    "Professional root twisting and tightening included",
+    "Creative styling options for any occasion",
+    "Loc-safe techniques prevent damage",
+    "Perfect for weddings, events, meetings",
+    "Styles that last and look great",
+    "Personalized to your preferences",
+    "All loc types and lengths",
+    "Convenient 1.5-hour service",
+    "10+ years styling expertise"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Style Consultation",
+      "description": "We discuss your occasion, preferences, and lifestyle to determine the perfect style for your Boksburg event or daily look. We consider your loc length, face shape, and personal style."
+    },
+    {
+      "step": 2,
+      "title": "Loc Maintenance",
+      "description": "First, we perform complete maintenance - twisting roots, tightening loose sections, addressing any problem areas. This ensures your locs are healthy and provide the best foundation for styling."
+    },
+    {
+      "step": 3,
+      "title": "Styling Preparation",
+      "description": "Your locs are sectioned according to the chosen style. We prepare the locs for manipulation, ensuring they're properly positioned for the styling technique."
+    },
+    {
+      "step": 4,
+      "title": "Creative Styling",
+      "description": "Using loc-safe techniques, we create your chosen style - whether updo, braided design, twisted pattern, or other creative arrangement. We work carefully to achieve a polished, long-lasting look."
+    },
+    {
+      "step": 5,
+      "title": "Refinement & Finishing",
+      "description": "We refine the style, ensuring every loc is perfectly positioned. Finishing touches make the difference between good and exceptional results."
+    },
+    {
+      "step": 6,
+      "title": "Style Care Instructions",
+      "description": "We provide specific instructions on maintaining your style, sleeping with it, and how long you can expect it to last before restyling is needed."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring photos of styles you like! We'll discuss what's achievable with your loc length and type.",
+    "preparation": "Come with clean, dry locs. Wear comfortable clothing. Plan for 1.5-2 hours for intricate styles.",
+    "duringService": "You'll see your style take shape gradually. Some tension during styling is normal - communicate if uncomfortable.",
+    "aftercare": "Your style can last 1-3 weeks depending on complexity and care. Sleep with silk/satin protection to maintain the style longer."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock styling expertise",
+    "Trained in creative loc styling techniques",
+    "Expert in all hair types and textures",
+    "Specialist in loc-safe styling methods"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional maintenance included",
+    "Loc-safe styling techniques only",
+    "Styles that last",
+    "Personalized to your preferences",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful styled dreadlocks in Boksburg",
+      "caption": "Professional Twist & Style - King Tea Dreadlocks"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant dreadlock updo styling",
+        "caption": "Elegant loc styling for any occasion"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Creative dreadlock style",
+        "caption": "Creative styling with maintenance included"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loc styling results",
+        "caption": "Professional results that last"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Twist & Style in Boksburg?",
+    "Popular Loc Styling Options at King Tea",
+    "Maintenance + Styling: The Perfect Combination",
+    "Styling for Special Occasions vs Everyday Wear",
+    "How Long Do Loc Styles Last?",
+    "Book Your Twist & Style in Boksburg"
+  ],
+
+  "faq": [
+    {
+      "question": "What's the difference between regular twist and twist & style?",
+      "answer": "Regular twist (R150) focuses solely on maintenance - root twisting, tightening, and keeping locs neat. Twist & Style (R200) includes all that maintenance PLUS creative styling - updos, braided patterns, or other arrangements. It's perfect when you want your locs to look exceptional for an event or simply want to change up your look beyond basic maintenance."
+    },
+    {
+      "question": "Can you style short or new locs, or only long mature locs?",
+      "answer": "We can create styles for all loc lengths! Short locs (chin-length or shorter) have styling options like texture manipulation, parts, and simple updos. Medium to long locs allow for more elaborate styles like braided updos, twisted patterns, and intricate designs. Even new locs can be styled beautifully - we'll recommend options appropriate for your specific loc length and maturity stage."
+    },
+    {
+      "question": "How long will my loc style last?",
+      "answer": "It depends on the style and your care. Simple styles might last 1-2 weeks. More intricate updos and braided designs can last 2-4 weeks with proper care. Sleeping with a satin/silk scarf and minimizing manipulation helps styles last longer. We'll give you specific guidance based on your chosen style and Boksburg lifestyle."
+    },
+    {
+      "question": "Will styling damage my locs or loosen them?",
+      "answer": "Not when done professionally by King Tea Dreadlocks! We only use loc-safe styling techniques that don't pull excessively or stress your locs. We avoid rubber bands, tight pins, or anything that could cause damage. After 10+ years of styling Boksburg locs, we know exactly how to create beautiful styles that protect your loc health."
+    },
+    {
+      "question": "Can I request a specific style I saw online?",
+      "answer": "Absolutely! Bring photos or show us images on your phone. We'll discuss whether that exact style is achievable with your loc length and type, or we'll suggest modifications to create something similar that works perfectly for your locs. Many online styles can be adapted to different loc lengths and textures."
+    },
+    {
+      "question": "Do you offer styling for special events like weddings?",
+      "answer": "Yes! We love creating special occasion styles for Boksburg weddings, graduations, and other important events. We recommend booking 1-2 weeks in advance for events, and we can do a trial style beforehand if desired. We'll create a style that photographs beautifully and lasts throughout your special day."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock styling",
+    "loc updo",
+    "dreadlock twist and style",
+    "loc braiding",
+    "creative loc styles",
+    "dreadlock event styling",
+    "loc maintenance and styling"
+  ],
+
+  "localKeywords": [
+    "dreadlock styling Boksburg",
+    "loc updo Boksburg",
+    "Boksburg loc stylist",
+    "East Rand dreadlock styling",
+    "twist and style Boksburg",
+    "Boksburg event hair",
+    "King Tea styling"
+  ],
+
+  "serviceArea": "Boksburg, Benoni, Brakpan, Germiston, Kempton Park, East Rand",
+  "nearbyLandmarks": [
+    "East Rand Mall",
+    "Boksburg Lake",
+    "Carnival City",
+    "Boksburg Stadium",
+    "OR Tambo Airport area"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style - R200",
+  "ctaSecondary": "WhatsApp for Styling Consultation",
+
+  "testimonials": [
+    {
+      "name": "Precious M.",
+      "location": "Boksburg",
+      "text": "King Tea styled my locs for my sister's wedding and they were PERFECT! Everyone asked who did my hair. The style lasted 3 weeks and looked amazing the entire time!",
+      "rating": 5,
+      "service": "Twist & Style"
+    },
+    {
+      "name": "Tumi K.",
+      "location": "Benoni",
+      "text": "Best R200 I spend every month! I get maintenance AND a beautiful new style. King Tea is so creative and my locs always look incredible. Highly recommend!",
+      "rating": 5,
+      "service": "Twist & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "crotchet-and-style"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin or silk scarf to protect style",
+    "Avoid excessive touching or manipulation",
+    "Light oil spray is fine, avoid heavy products that may loosen style",
+    "Style can last 1-4 weeks depending on complexity",
+    "Gentle washing possible with some styles - ask for guidance",
+    "Return for restyling when you're ready for a new look"
+  ],
+
+  "contraindications": [
+    "Severely damaged or fragile locs (repair first)",
+    "Very fresh locs (less than 2 weeks old)",
+    "Active scalp conditions or sensitivity"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A for regular appointments. R100 deposit for event styling.",
+    "cancellationPolicy": "24 hours notice required, especially for event bookings",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "Summer weddings and December holidays are popular times for styling - book early! Winter styles may need extra moisture protection.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Dreadlock Twist & Style Service",
+    "description": "Professional dreadlock maintenance and creative styling in Boksburg. Perfect for events or everyday elegance.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Boksburg",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Boksburg and East Rand",
+    "offers": {
+      "@type": "Offer",
+      "price": "200",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

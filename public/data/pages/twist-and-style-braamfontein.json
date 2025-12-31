@@ -1,0 +1,270 @@
+{
+  "id": "twist-and-style-braamfontein",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Braamfontein",
+  "locationSlug": "braamfontein",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Twist & Style Braamfontein - Creative Loc Styling R200",
+  "metaDescription": "Dreadlock twist & style in Braamfontein from R200. Professional maintenance PLUS creative styling. 1.5 hours. Perfect for events & photoshoots. Book now!",
+  "heroHeadline": "Twist & Style - Complete Loc Transformation in Braamfontein",
+  "heroSubheadline": "Professional Maintenance + Creative Styling - R200 for 1.5 Hours",
+
+  "description": "In Braamfontein's creative and artistic community, your dreadlocks are more than just hair - they're a statement of your identity, culture, and style. Our Twist & Style service combines professional loc maintenance with creative styling, giving you the complete package for R200. Perfect for students heading to special events, creative professionals preparing for shoots, or anyone who wants their locs to look absolutely stunning.\n\nThis comprehensive 1.5-hour service starts with thorough root twisting to address new growth and maintain loc health, then transitions into creative styling tailored to your vision. Whether you want an elegant updo for a formal event, creative patterns for a photoshoot around Braamfontein's artistic spaces, or unique styles that stand out in Newtown's cultural venues, we deliver professional results.\n\nOur styling expertise includes buns, ponytails, braided patterns, half-up styles, accessorized looks, and custom creative designs. We work with locs of all lengths, thicknesses, and maturity levels. Many Braamfontein clients use this service before job interviews, presentations, creative showcases, dates, or special occasions where looking polished and unique matters.\n\nWith 10+ years of experience serving Johannesburg's diverse loc community, we understand how to create styles that are both beautiful and practical. Your styled locs will hold their shape for days, allowing you to enjoy your look for multiple events or occasions. This is the perfect service for Braamfontein's vibrant, creative, and socially active community who want their locs to reflect their dynamic lifestyle.",
+
+  "shortDescription": "Complete dreadlock twist & styling service in Braamfontein for R200. Professional maintenance combined with creative styling. 1.5-hour transformation perfect for events, photoshoots, and special occasions. All loc lengths and styles. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R200",
+    "priceRange": "R200 - R250",
+    "currency": "ZAR",
+    "pricingNote": "Base price R200. Complex styles or very long locs may cost up to R250."
+  },
+
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book in advance for event dates.",
+
+  "benefits": [
+    "Complete service: maintenance + styling",
+    "Professional root twisting included",
+    "Creative custom styling options",
+    "Perfect for events and occasions",
+    "Styles that last for days",
+    "Suitable for all loc lengths",
+    "Expert with 10+ years experience",
+    "Affordable at R200"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Vision",
+      "description": "We discuss your desired look, the occasion, and any reference images you have. This ensures we understand your vision and can deliver styling that exceeds your expectations."
+    },
+    {
+      "step": 2,
+      "title": "Professional Twisting",
+      "description": "We begin with thorough root twisting to address new growth, tighten loose areas, and ensure your locs are in optimal condition before styling. This maintenance work ensures the style holds beautifully."
+    },
+    {
+      "step": 3,
+      "title": "Loc Separation & Prep",
+      "description": "Your locs are carefully separated, detangled, and prepared for styling. We ensure each loc is properly positioned for the planned style."
+    },
+    {
+      "step": 4,
+      "title": "Creative Styling",
+      "description": "We create your desired style using professional techniques. Whether it's an elegant updo, creative patterns, braided designs, or custom looks, we work with precision and artistry."
+    },
+    {
+      "step": 5,
+      "title": "Securing & Finishing",
+      "description": "The style is secured using appropriate methods - pins, bands, or wrapping - to ensure it lasts. We add finishing touches and make final adjustments."
+    },
+    {
+      "step": 6,
+      "title": "Care Instructions",
+      "description": "We provide specific guidance on maintaining your styled locs, how long the style will last, and how to sleep/care for it to maximize longevity."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring reference photos if you have specific style ideas. We'll discuss what's possible with your loc length and texture.",
+    "preparation": "Come with clean locs if possible. Wear a button-up shirt if getting an updo (easy to remove without disturbing style).",
+    "duringService": "1.5 hours of transformation. You'll feel the twisting work first, then the creative styling process. Comfortable and relaxing.",
+    "aftercare": "Your style can last 3-7 days depending on complexity and how you sleep. We provide maintenance tips to extend the style's life."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in creative loc styling",
+    "Trained in formal and casual styles",
+    "Serving Braamfontein's creative community"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional maintenance + styling",
+    "Custom designs for your vision",
+    "Styles that last for days",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1625536658660-dc9860965ca5?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Creative dreadlock styling in Braamfontein",
+      "caption": "Expert Twist & Style Service - King Tea Braamfontein"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1605180427725-95e306fc0e9a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant dreadlock updo styling",
+        "caption": "Elegant styled locs for special occasions"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1583170607643-9fcaba85073c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Creative loc styling patterns",
+        "caption": "Creative styling options"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1702236242829-a34c39814f31?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loc maintenance and styling",
+        "caption": "Professional twist and style results"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Styled dreadlocks for events",
+        "caption": "Perfect for Braamfontein events and occasions"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Twist & Style for Special Occasions",
+    "Creative Styling Options for Your Locs",
+    "Our Complete Twist & Style Process",
+    "Perfect Loc Looks for Braamfontein Events",
+    "Twist & Style FAQs",
+    "Book Your Transformation in Braamfontein"
+  ],
+
+  "faq": [
+    {
+      "question": "What styling options are available for my loc length?",
+      "answer": "Short locs (above shoulders) can be styled in mini buns, half-up styles, twisted crowns, and creative partings with accessories. Medium locs (shoulder to mid-back) offer the most versatility - full buns, ponytails, braided patterns, and complex updos. Long locs (below mid-back) can do everything including dramatic updos, wrapped styles, and flowing designs. During consultation, we'll show you what's possible with your specific length and create a style that works perfectly for you."
+    },
+    {
+      "question": "How long will my styled locs last?",
+      "answer": "Simple styles (ponytails, single buns) typically last 3-5 days with proper care. Complex updos and braided patterns can last 5-7 days or longer. The longevity depends on your activity level, how you sleep, and whether you protect the style at night. We provide specific care instructions to help your style last as long as possible. Many Braamfontein clients get styled on Friday and maintain the look through the weekend for multiple events."
+    },
+    {
+      "question": "Can I request a specific style I saw online?",
+      "answer": "Absolutely! Bring reference photos or send them via WhatsApp when booking. We love working from inspiration images. We'll let you know if the style is achievable with your loc length, thickness, and maturity level. Sometimes we need to adapt the style slightly to work with your specific locs, but we always aim to match your vision as closely as possible. Our experience with Braamfontein's creative community means we're used to unique style requests!"
+    },
+    {
+      "question": "Does the R200 include washing?",
+      "answer": "The R200 covers twisting and styling only. If you want your locs washed as well, that's an additional R50, making the total R250 for the complete package (wash + twist + style). Many clients prefer to wash at home 1-2 days before their styling appointment, which works perfectly and saves the extra cost. Come with clean, dry locs for the best styling results."
+    },
+    {
+      "question": "Can you create professional/corporate styles for job interviews?",
+      "answer": "Yes! We excel at creating polished, professional loc styles appropriate for corporate settings, interviews, and formal presentations. Popular professional styles include sleek low buns, neat ponytails, elegant twisted updos, and sophisticated half-up styles. These looks are polished and office-appropriate while still celebrating your natural hair and loc journey. Perfect for Braamfontein students preparing for interviews or young professionals with important meetings."
+    },
+    {
+      "question": "How should I sleep to maintain my styled locs?",
+      "answer": "Sleep with a satin or silk scarf/bonnet to protect the style. For updos, wrap the scarf carefully around the style without flattening it. For ponytails or down styles, wrap normally. Try to sleep on your back or side (not directly on the styled area). For very special styles you want to preserve for multiple days, some clients sleep semi-upright with neck support. We'll give you specific tips based on your particular style."
+    },
+    {
+      "question": "Do I need to book in advance for events?",
+      "answer": "Yes, especially for weekends and special event dates (graduation season, holidays, major Johannesburg events). Book at least 1-2 weeks in advance to secure your preferred time slot. For regular styling without a specific event deadline, a few days notice is usually fine. Last-minute bookings sometimes available - call or WhatsApp to check. Many Braamfontein clients book monthly appointments to stay consistently styled."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock styling",
+    "loc updo",
+    "twist and style",
+    "loc hairstyles",
+    "dreadlock maintenance and styling",
+    "professional loc styling",
+    "creative loc designs"
+  ],
+
+  "localKeywords": [
+    "loc styling Braamfontein",
+    "dreadlock updo Braamfontein",
+    "twist and style Johannesburg",
+    "loc hairstylist Braamfontein",
+    "Wits loc styling",
+    "creative dreads Braamfontein",
+    "King Tea styling"
+  ],
+
+  "serviceArea": "Braamfontein, Wits University, Parktown, Newtown, Hillbrow, Johannesburg CBD",
+  "nearbyLandmarks": [
+    "Wits Theatre",
+    "Market Theatre (Newtown)",
+    "Constitution Hill",
+    "Turbine Art Fair venues",
+    "44 Stanley Avenue"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Twist & Style - R200",
+  "ctaSecondary": "WhatsApp Style Inspiration Photos",
+
+  "testimonials": [
+    {
+      "name": "Zanele N.",
+      "location": "Braamfontein",
+      "text": "Got my locs twisted and styled for my graduation. I looked AMAZING and the style lasted the entire weekend! So many compliments. Thank you King Tea!",
+      "rating": 5,
+      "service": "Twist & Style"
+    },
+    {
+      "name": "Marcus T.",
+      "location": "Wits Student",
+      "text": "Needed a professional look for my internship interview. King Tea created the perfect polished style that showed I'm serious while keeping my locs looking great. Got the job!",
+      "rating": 5,
+      "service": "Twist & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "dreadlock-dye"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin/silk scarf to protect the style",
+    "Avoid excessive touching or manipulation",
+    "Don't wash locs while styled (wash before or after removing style)",
+    "Spritz with light water/aloe mix if locs feel dry",
+    "Remove carefully to avoid tangling",
+    "Style can be recreated at home with practice"
+  ],
+
+  "contraindications": [
+    "Very new locs (less than 2 months) may not style well",
+    "Severely damaged locs should be repaired before complex styling",
+    "Active scalp conditions (treat first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please give 24 hours notice for event bookings",
+    "reschedulingPolicy": "Flexible rescheduling available with notice"
+  },
+
+  "seasonalNotes": "Popular during graduation season (May-June), December holidays, and spring events (September-October).",
+  "specialOffers": "Book wash + twist + style package for R250 (complete transformation)!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Dreadlock Twist & Style Service",
+    "description": "Complete dreadlock maintenance and creative styling in Braamfontein. R200 for professional twist and custom styling.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braamfontein",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Braamfontein and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "200",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

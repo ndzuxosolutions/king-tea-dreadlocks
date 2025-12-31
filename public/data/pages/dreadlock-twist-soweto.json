@@ -1,0 +1,276 @@
+{
+  "id": "dreadlock-twist-soweto",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Soweto",
+  "locationSlug": "soweto",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Soweto - Expert Loc Maintenance R150 | King Tea",
+  "metaDescription": "Professional dreadlock twisting in Soweto from R150. Maintain tight, neat locs in 1 hour. Expert retwisting service. Serving Soweto township. Book now 074 790 3768!",
+
+  "heroHeadline": "Expert Dreadlock Twist Service in Soweto",
+  "heroSubheadline": "Keep Your Locs Tight & Neat - R150 for 1 Hour of Professional Care",
+
+  "description": "Maintaining your dreadlocks requires regular twisting to keep them tight, neat, and maturing properly. At King Tea Dreadlocks, we provide professional dreadlock twisting services to Soweto residents who take pride in their locs and want them looking their absolute best.\n\nOur expert retwisting technique addresses new growth at the roots, tightening loose areas, and ensuring your locs continue to mature uniformly. For Soweto's active community, regular twisting is essential - it prevents locs from combining, maintains their shape, and keeps them looking professional whether you're heading to work, school, or social events.\n\nWith over 10 years of experience in dreadlock care, we understand the unique characteristics of African hair and how it locks. Our twisting method is thorough yet gentle, providing the tension needed to maintain loc structure without causing breakage or traction alopecia. We use quality products that enhance your locs' health and appearance.\n\nServing Soweto and the greater Johannesburg area, we're committed to making professional loc maintenance accessible and affordable. Whether you have traditional locs, sisterlocks, or freeform dreads, our R150 retwisting service keeps your hair looking sharp and well-maintained. Regular twisting every 4-6 weeks is recommended to maintain optimal loc health and appearance.",
+
+  "shortDescription": "Professional dreadlock twisting in Soweto for R150. Expert retwisting service in just 1 hour. Maintains tight, neat locs. Prevents loc combining and promotes healthy maturation. Affordable, quality service. Book King Tea Dreadlocks - 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard twist service. Very long or thick locs may require additional time."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended for Soweto clients.",
+
+  "benefits": [
+    "Affordable R150 price for quality loc maintenance",
+    "Maintains tight, professional-looking locs",
+    "Prevents locs from combining or merging",
+    "Promotes uniform loc maturation",
+    "Addresses new root growth effectively",
+    "Gentle technique prevents breakage",
+    "Quick 1-hour service fits busy Soweto lifestyles",
+    "Expert care from experienced loctician",
+    "Suitable for all loc types and ages"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Loc Assessment",
+      "description": "We examine your locs to assess their current condition, identify areas needing attention, and determine the best approach for your specific loc type and maturity level."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning & Preparation",
+      "description": "Your locs are systematically sectioned to ensure we address every single dread. We check for any locs that may be combining and prepare them for individual attention."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting",
+      "description": "Using professional palm rolling and twisting techniques, we address new growth at the roots of each loc. This tightens the base and encourages the new hair to integrate into the existing dreadlock structure."
+    },
+    {
+      "step": 4,
+      "title": "Full Loc Maintenance",
+      "description": "Beyond just the roots, we work down each loc to ensure uniform tightness and shape. Loose areas are addressed, and the overall structure is refined for a polished appearance."
+    },
+    {
+      "step": 5,
+      "title": "Product Application",
+      "description": "We apply appropriate loc-safe products to enhance shine, control frizz, and support healthy loc development. Products are chosen based on your loc age and condition."
+    },
+    {
+      "step": 6,
+      "title": "Final Styling & Advice",
+      "description": "Your locs are styled as desired and we provide maintenance advice tailored to your lifestyle and Soweto's environment. We'll schedule your next maintenance appointment."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Quick discussion of your loc journey, any concerns, and your desired maintenance schedule.",
+    "preparation": "Come with dry, clean locs if possible. Wear comfortable clothing as you'll be seated for about an hour.",
+    "duringService": "You may feel tension during twisting, especially at the roots, but it should not be painful. Communicate any discomfort immediately.",
+    "aftercare": "Your locs will feel tighter and look neater. Avoid washing for 1-2 weeks to allow the retwist to set properly."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in African hair textures",
+    "Trained in multiple retwisting techniques",
+    "Knowledge of loc development stages",
+    "Experience with all loc types and styles"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional, thorough retwisting",
+    "Gentle technique to prevent damage",
+    "Consistent, uniform results",
+    "Satisfaction guaranteed",
+    "Respectful, quality service"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock twisting service in Soweto",
+      "caption": "Expert Loc Twisting - King Tea Dreadlocks Serving Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1625536658679-42d76fd167c0?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Person with well-maintained twisted dreadlocks",
+        "caption": "Tight, well-maintained locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Man with professionally twisted dreadlocks",
+        "caption": "Professional loc maintenance results"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Woman with beautiful maintained dreadlocks",
+        "caption": "Beautiful, healthy locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1730922017956-b5cd14dba480?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Man with neat twisted dreadlocks",
+        "caption": "Fresh twist, professional appearance"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Dreadlock Twisting is Essential",
+    "The King Tea Professional Retwisting Process",
+    "Benefits of Expert Loc Maintenance in Soweto",
+    "How Often Should You Twist Your Dreadlocks?",
+    "Twist vs Retwist: Understanding Loc Maintenance",
+    "Dreadlock Twisting FAQs for Soweto Residents",
+    "Book Your Dreadlock Twist in Soweto Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks twisted in Soweto?",
+      "answer": "We recommend professional retwisting every 4-6 weeks for optimal loc health and appearance. This schedule prevents excessive new growth buildup, maintains your locs' neat appearance, and promotes healthy maturation. Some Soweto clients with slower hair growth can extend to 6-8 weeks, while those with faster growth or who prefer a consistently neat look may come every 3-4 weeks. Your lifestyle, hair growth rate, and personal preference all factor into the ideal schedule."
+    },
+    {
+      "question": "Will twisting my locs too often cause damage?",
+      "answer": "When done professionally with proper technique, regular twisting every 4-6 weeks will not cause damage. The concern arises with excessive tension, too-frequent twisting (weekly or more), or improper technique. At King Tea Dreadlocks, we use appropriate tension that maintains your locs without stressing your scalp or hairline. We also educate clients on safe maintenance practices between appointments to prevent issues like traction alopecia."
+    },
+    {
+      "question": "What's the difference between the R150 Twist and R200 Twist & Style?",
+      "answer": "The R150 Twist service focuses on maintaining your locs - retwisting roots, tightening loose areas, and ensuring uniform loc structure. The R200 Twist & Style service includes all of that PLUS creative styling - updos, braided designs, accessories, or special occasion looks. If you just need maintenance, the R150 service is perfect. If you want maintenance plus a special style for an event or just to switch up your look, choose Twist & Style."
+    },
+    {
+      "question": "Can you twist all types of dreadlocks?",
+      "answer": "Absolutely! We work with all dreadlock types including traditional locs, two-strand twists, interlocked locs, freeform dreads, sisterlocks, and microlocs. Our technique adjusts based on your specific loc type, age, and condition. Having served Johannesburg's diverse communities for over 10 years, we're experienced with all the loc styles popular in Soweto and throughout South Africa."
+    },
+    {
+      "question": "Should I wash my locs before getting them twisted?",
+      "answer": "Ideally, your locs should be clean but completely dry before retwisting. If you can wash them 2-3 days before your appointment, that's perfect - they'll be clean but not freshly washed. Avoid washing the day before or day of your appointment, as wet or damp locs are harder to twist effectively and won't hold the retwist as well. If you haven't washed in a while, you can combine our Wash service (R50) with the Twist service."
+    },
+    {
+      "question": "How long after twisting can I wash my locs?",
+      "answer": "Wait at least 1-2 weeks after a professional retwist before washing your locs. This allows the twist to set and mature, ensuring it holds properly. If you wash too soon, you risk loosening the fresh retwist. For Soweto residents concerned about dust and sweat, we can show you how to refresh your scalp with a spray bottle and dry shampoo between washing sessions."
+    },
+    {
+      "question": "Is R150 the complete price or a starting price?",
+      "answer": "R150 is the complete, fixed price for our standard dreadlock twisting service for most clients. We believe in transparent, affordable pricing for Soweto residents. The price covers thorough root retwisting, full loc maintenance, product application, and styling. Very long locs (past waist length) or extremely thick hair may occasionally require additional time and slight price adjustment, but we'll discuss this before starting."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc retwisting",
+    "dreadlock maintenance",
+    "professional loc care",
+    "root twisting",
+    "palm rolling",
+    "loc tightening"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Soweto",
+    "loc retwisting Soweto",
+    "Soweto dreadlock maintenance",
+    "Soweto loctician",
+    "dreadlocks Soweto township",
+    "King Tea Dreadlocks Soweto",
+    "affordable loc care Johannesburg"
+  ],
+
+  "serviceArea": "Soweto, Diepkloof, Orlando, Meadowlands, Dobsonville, Kliptown, Pimville, surrounding townships",
+  "nearbyLandmarks": [
+    "Baragwanath Hospital",
+    "Soweto Towers",
+    "Vilakazi Street",
+    "FNB Stadium",
+    "Maponya Mall",
+    "Hector Pieterson Museum"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Dreadlock Twist - R150",
+  "ctaSecondary": "WhatsApp to Schedule",
+
+  "testimonials": [
+    {
+      "name": "Sipho N.",
+      "location": "Soweto, Meadowlands",
+      "text": "King Tea is the best! My locs always look fresh and tight after a retwist. The price is fair and the service is professional. I won't go anywhere else!",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Nomvula D.",
+      "location": "Soweto, Orlando West",
+      "text": "I've been going to King Tea for 2 years now. The retwisting is always perfect and my locs are healthy and strong. Definitely recommend to all Soweto residents with locs!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing locs for 1-2 weeks after retwisting",
+    "Sleep with a satin or silk scarf to protect the fresh twist",
+    "Avoid heavy manipulation or pulling on locs",
+    "Use light oil on scalp if needed, but avoid heavy products",
+    "Don't palm roll excessively between appointments",
+    "Schedule next retwist in 4-6 weeks for optimal maintenance"
+  ],
+
+  "contraindications": [
+    "Scalp infections or severe irritation",
+    "Recent chemical treatments (wait 2 weeks)",
+    "Extremely fragile or damaged locs (may need repair first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "Winter months (May-August) in Johannesburg may require less frequent washing between retwists due to reduced sweating. Summer (November-February) may see faster loc growth requiring slightly more frequent maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twisting Service in Soweto",
+    "description": "Expert dreadlock retwisting service for Soweto residents. Maintains tight, neat locs with professional care.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Soweto and Greater Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

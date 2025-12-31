@@ -1,0 +1,276 @@
+{
+  "id": "dreadlock-twist-fourways",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Fourways",
+  "locationSlug": "fourways",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Fourways - Expert Retwist R150 | King Tea",
+  "metaDescription": "Professional dreadlock twisting in Fourways from R150. Expert loc maintenance in 1 hour. Serving Fourways, Dainfern & Lonehill. Book King Tea today!",
+  "heroHeadline": "Professional Dreadlock Twist Service in Fourways",
+  "heroSubheadline": "Expert Retwist & Maintenance - Only R150 for 1 Hour",
+
+  "description": "Maintaining neat, tight dreadlocks requires regular professional twisting. At King Tea Dreadlocks in Fourways, we offer expert dreadlock twisting services that tighten your locs, encourage healthy growth, and keep your hairstyle looking fresh and polished. Our skilled stylists have mastered the art of loc maintenance, using proven techniques that promote maturation without causing damage or thinning.\n\nFourways residents appreciate our efficient 1-hour service that fits their busy lifestyles. Regular twisting (also called retwisting or palm rolling) is essential for maintaining the cylindrical shape of your locs and preventing them from becoming loose or messy. We work with locs at all stages - from new starter locs needing frequent maintenance to mature locs requiring less intensive upkeep.\n\nOur twisting technique focuses on the new growth at your roots, carefully manipulating each loc to maintain uniformity and encourage proper locking. We avoid excessive tension that can lead to thinning edges or traction alopecia, while still achieving the neat, tight look you desire. Located conveniently for Fourways, Dainfern, Lonehill, and surrounding northern suburbs, we've become the go-to destination for professional loc maintenance. Whether you need a quick touch-up before an important meeting or regular monthly maintenance, our R150 twisting service delivers exceptional results that keep your locs looking their absolute best in Fourways' professional and social scenes.",
+
+  "shortDescription": "Expert dreadlock twisting service in Fourways for R150. Professional retwist in 1 hour to maintain neat, tight locs. Experienced stylists use safe techniques for healthy loc growth. Serving Fourways, Dainfern & Lonehill. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard twist service. Very thick or extremely long locs may incur minimal additional charges."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Popular with Fourways professionals.",
+
+  "benefits": [
+    "Maintains neat, professional appearance",
+    "Encourages healthy loc maturation and growth",
+    "Prevents locs from becoming loose or messy",
+    "Avoids excessive tension that causes thinning",
+    "Works with all loc stages and hair types",
+    "Affordable at only R150",
+    "Convenient 1-hour service",
+    "Expert technique with 10+ years experience",
+    "Perfect for Fourways professionals"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Assessment & Consultation",
+      "description": "We examine your locs' current condition, growth patterns, and previous maintenance to determine the best approach for your specific hair and loc type."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning & Preparation",
+      "description": "Your locs are systematically sectioned to ensure we address every loc. We identify any areas needing special attention such as thinning spots or combining loose locs."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting",
+      "description": "We carefully twist the new growth at the base of each loc using appropriate tension. This encourages the new hair to loc while maintaining the cylindrical shape and preventing looseness."
+    },
+    {
+      "step": 4,
+      "title": "Palm Rolling",
+      "description": "Each loc is palm rolled to smooth the shaft, encourage cylindrical form, and distribute natural oils. This technique promotes uniform maturation and gives locs a polished appearance."
+    },
+    {
+      "step": 5,
+      "title": "Quality Check",
+      "description": "We inspect every loc to ensure consistent tension, proper twisting, and neat appearance. Any necessary adjustments are made for optimal results."
+    },
+    {
+      "step": 6,
+      "title": "Styling & Aftercare Advice",
+      "description": "Final styling and professional advice on maintaining your fresh twist, including how long to wait before washing and tips for extending the life of your retwist."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief discussion about your loc journey, maintenance schedule, and any specific concerns.",
+    "preparation": "Come with clean, dry locs if possible. Wear comfortable clothing for 1-hour seated service.",
+    "duringService": "You may feel some pulling at the scalp, which is normal. Communicate if tension feels excessive or painful.",
+    "aftercare": "Locs will appear neat and tight. Avoid washing for 3-5 days to allow new growth to settle and lock properly."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all loc types and hair textures",
+    "Trained in multiple twisting techniques",
+    "Knowledge of healthy loc maintenance practices"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Safe tension levels prevent damage",
+    "Uniform, neat appearance",
+    "Professional technique every time",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock twisting service in Fourways",
+      "caption": "Expert Loc Twisting - King Tea Dreadlocks Fourways"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Dreadlock specialist twisting client locs",
+        "caption": "Professional loc maintenance in Fourways"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Freshly twisted neat dreadlocks",
+        "caption": "Fresh, neat locs after twisting"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Beautiful maintained dreadlocks",
+        "caption": "Well-maintained healthy locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional dreadlock care",
+        "caption": "Expert loc care for Fourways residents"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Dreadlock Twisting is Essential",
+    "Our Expert Loc Twisting Process",
+    "Benefits of Professional Loc Maintenance",
+    "Serving Fourways, Dainfern & Lonehill",
+    "How Often Should You Retwist Your Locs?",
+    "Dreadlock Twisting FAQs",
+    "Book Your Retwist in Fourways Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks twisted in Fourways?",
+      "answer": "Most clients benefit from retwisting every 4-6 weeks. For new locs (under 6 months), monthly twisting helps establish proper formation. Mature locs can often go 6-8 weeks between maintenance. Your lifestyle, hair growth rate, and desired neatness level all factor into the ideal schedule. We'll recommend a personalized maintenance plan during your Fourways appointment."
+    },
+    {
+      "question": "Will frequent twisting damage my dreadlocks?",
+      "answer": "Not when done properly! At King Tea, we use appropriate tension that maintains locs without causing thinning or breakage. The key is avoiding excessive tension, especially at the hairline. We twist firmly enough to maintain neat locs but gently enough to preserve hair health. Over-twisting with too much tension can cause damage, which is why professional technique matters."
+    },
+    {
+      "question": "Can I wash my locs before or after twisting?",
+      "answer": "Ideally, wash your locs 1-2 days before your twisting appointment. Clean locs are easier to work with and produce better results. After twisting, wait 3-5 days before washing to allow the new growth to settle and begin locking. This waiting period helps your fresh twist last longer and promotes proper loc formation."
+    },
+    {
+      "question": "Do you twist locs for all hair types in Fourways?",
+      "answer": "Absolutely! We specialize in twisting dreadlocks on all hair types and textures - African, Caucasian, Asian, and mixed. Different hair types require slightly different techniques, and our 10+ years of experience means we know exactly how to maintain every loc type. Fourways' diverse community means we regularly work with all hair textures."
+    },
+    {
+      "question": "What's included in the R150 twisting service?",
+      "answer": "Our R150 service includes complete root twisting of all your locs, palm rolling for shape and smoothness, quality inspection, and aftercare advice. The price covers standard length and thickness locs. Very thick or extremely long locs may incur a small additional charge, which we'll discuss before starting. Most Fourways clients pay the standard R150."
+    },
+    {
+      "question": "Can I combine twisting with other services?",
+      "answer": "Yes! Many Fourways clients combine our R150 twist with our R50 wash for comprehensive maintenance (total R200). This ensures your locs are clean before twisting, which produces the best results. We also offer Twist & Style (R200) which includes creative styling after the twist. Ask about package options when booking."
+    },
+    {
+      "question": "How long will my fresh twist last?",
+      "answer": "With proper aftercare, your fresh twist should maintain neatness for 4-6 weeks. Avoid washing for the first 3-5 days, sleep with a satin/silk bonnet, and avoid excessive manipulation. Fourways residents with active lifestyles may need more frequent maintenance. We'll provide personalized aftercare advice based on your loc type and lifestyle."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc retwist",
+    "dreadlock maintenance",
+    "palm rolling",
+    "loc tightening",
+    "professional loc care"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Fourways",
+    "loc retwist Fourways",
+    "Fourways dreadlock maintenance",
+    "Dainfern loc care",
+    "Lonehill dreadlock twist",
+    "King Tea Fourways"
+  ],
+
+  "serviceArea": "Fourways, Dainfern, Dainfern Valley, Lonehill, Broadacres, Cedar Lakes, Steyn City, Bryanston",
+  "nearbyLandmarks": [
+    "Fourways Mall",
+    "Fourways Crossing",
+    "Montecasino",
+    "Cedar Square",
+    "Dainfern Square"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Twist - R150",
+  "ctaSecondary": "WhatsApp to Book Now",
+
+  "testimonials": [
+    {
+      "name": "Sipho M.",
+      "location": "Fourways",
+      "text": "King Tea's twisting service is exceptional! My locs stay neat for weeks and the price is unbeatable. Best loctician in Fourways!",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Jessica L.",
+      "location": "Dainfern",
+      "text": "I've been coming from Dainfern for 2 years now. Professional, quick service with amazing results. My locs have never looked better!",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Marcus T.",
+      "location": "Lonehill",
+      "text": "Perfect balance of tension - tight enough to look neat but gentle enough to protect my hairline. Highly recommend for Fourways area!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing locs for 3-5 days after twisting",
+    "Sleep with satin or silk bonnet/pillowcase",
+    "Minimize manipulation and touching of locs",
+    "Apply light oil to scalp if dry (avoid heavy products)",
+    "Avoid swimming or excessive sweating for first 3 days",
+    "Schedule next retwist in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Severe scalp conditions or infections",
+    "Extreme hair breakage or thinning (consult first)",
+    "Allergies to products (inform stylist)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "No significant seasonal variations. Year-round service suitable for Johannesburg's climate.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twist Service",
+    "description": "Expert dreadlock twisting and retwist service in Fourways. 1-hour professional loc maintenance.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Fourways",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Fourways, Dainfern, Lonehill and Northern Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

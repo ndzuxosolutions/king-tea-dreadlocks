@@ -1,0 +1,61 @@
+{
+  "id": "twist-and-style-kensington",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Kensington",
+  "locationSlug": "kensington",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Twist & Style Kensington - King Tea | Complete Loc Styling R200",
+  "metaDescription": "Professional twist and styling in Kensington from R200. King Tea - expert retwist plus creative styling in 1.5 hours. Look amazing! Book now!",
+  "heroHeadline": "Dreadlock Twist & Style Service in Kensington",
+  "heroSubheadline": "King Tea Dreadlocks Serving Kensington - R200 for Maintenance + Creative Styling",
+  "description": "Get the complete package with King Tea Dreadlocks' Twist & Style service, proudly serving Kensington! We combine professional loc maintenance with creative styling to keep you looking stunning. With over 10 years of experience, we deliver both healthy, well-maintained locs and beautiful styles. This 1.5-hour service at our accessible location gives you both professional retwisting and artistic styling. From elegant updos to trendy half-up styles, we create looks that showcase your locs beautifully for work, special events, or everyday confidence. Serving Kensington, Fairview, Bez Valley, Jeppe, Observatory, and eastern Johannesburg. At just R200, exceptional value!",
+  "shortDescription": "Professional twist and styling in Kensington for R200. King Tea combines expert retwist with creative styling in 1.5 hours. Fresh, beautifully styled locs!",
+  "pricing": {"basePrice": "R200", "priceRange": "R200 - R250", "currency": "ZAR", "pricingNote": "R200 includes retwist plus styling. Complex styles may cost more."},
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended.",
+  "benefits": ["Complete maintenance and styling", "Professional retwist", "Creative styling options", "Versatile looks", "Expert protective techniques", "Save time", "Great value at R200", "Serving Kensington", "10+ years expertise"],
+  "process": [
+    {"step": 1, "title": "Style Planning", "description": "Discuss desired style and maintenance needs."},
+    {"step": 2, "title": "Loc Assessment", "description": "Examine locs for maintenance requirements."},
+    {"step": 3, "title": "Retwisting", "description": "Professional palm rolling and tightening."},
+    {"step": 4, "title": "Creative Styling", "description": "Create your chosen style beautifully."},
+    {"step": 5, "title": "Securing", "description": "Properly secure style to last."},
+    {"step": 6, "title": "Styling Tips", "description": "Care instructions for style longevity."}
+  ],
+  "whatToExpect": {"consultation": "Style discussion and recommendations.", "preparation": "Dry locs, comfortable clothing, 1.5 hours.", "duringService": "Gentle retwisting then creative styling.", "aftercare": "Fresh, tight, beautifully styled locs."},
+  "qualifications": ["10+ years specialization", "Creative styling expertise", "Expert in protective styling", "All hair types"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Professional maintenance and styling", "Protective techniques", "Long-lasting styles", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Beautiful loc styling in Kensington", "caption": "Twist & Style - King Tea, Serving Kensington"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Elegant loc updo", "caption": "Creative styling options"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Professional styling", "caption": "Expert retwist plus styling"},
+      {"url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Beautiful styled locs", "caption": "Versatile styling"}
+    ]
+  },
+  "h2Headings": ["Why Choose Twist & Style?", "Our Complete Process", "Popular Styling Options", "Benefits of Professional Styling", "Serving Kensington", "Twist & Style FAQs", "Book Your R200 Service"],
+  "faq": [
+    {"question": "What styling options are available?", "answer": "High buns, low buns, side-swept, half-up, ponytails, braided designs, twisted updos, and more. We'll recommend options based on your loc length."},
+    {"question": "How long do styles last?", "answer": "3-7 days with proper care. Simple styles last longer. We provide care instructions."},
+    {"question": "Do you serve Kensington?", "answer": "Absolutely! We serve Kensington, Fairview, Bez Valley, and all eastern Johannesburg. Call 074 790 3768!"}
+  ],
+  "keywords": ["dreadlock styling", "loc updo", "twist and style", "loc styling"],
+  "localKeywords": ["dreadlock styling Kensington", "twist and style Kensington", "loc updo Kensington", "King Tea Kensington"],
+  "serviceArea": "Kensington, Fairview, Bez Valley, Jeppe, Observatory, Bedfordview, Eastern Johannesburg",
+  "nearbyLandmarks": ["Ellis Park Stadium", "Eastgate Shopping Centre"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style - R200",
+  "ctaSecondary": "WhatsApp for Style Consultation",
+  "testimonials": [{"name": "Zanele K.", "location": "Kensington", "text": "King Tea's styling is amazing! Perfect for events. My locs looked stunning. Best R200 spent!", "rating": 5, "service": "Twist & Style"}],
+  "relatedServices": ["dreadlock-twist", "dreadlock-wash", "crotchet-and-style"],
+  "aftercareInstructions": ["Sleep with satin scarf", "Avoid washing 3-4 days", "Limit manipulation", "Refresh gently as needed", "Schedule next retwist in 4-6 weeks"],
+  "contraindications": ["Severe scalp conditions", "Extremely damaged locs", "Very new locs"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice", "reschedulingPolicy": "Reschedule up to 4 hours before"},
+  "seasonalNotes": "Perfect year-round! Popular for events and special occasions.",
+  "specialOffers": "Ask about Wash + Twist & Style combo!",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Twist and Style Service", "description": "Professional retwist and styling in Kensington for R200 in 1.5 hours.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Kensington", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Kensington and Eastern Johannesburg", "offers": {"@type": "Offer", "price": "200", "priceCurrency": "ZAR"}}
+}

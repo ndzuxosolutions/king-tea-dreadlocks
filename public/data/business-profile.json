@@ -1,0 +1,162 @@
+{
+  "businessName": "King Tea Dreadlocks",
+  "tagline": "Professional Dreadlock Styling & Maintenance",
+  "serviceNiche": "Dreadlock Specialist",
+  "serviceArea": "Johannesburg, South Africa",
+  "yearsExperience": 10,
+  "contact": {
+    "phone": "074 790 3768",
+    "email": "info@kingteadreadlocks.com",
+    "socialMedia": ["Facebook", "Instagram", "Twitter"]
+  },
+  "locations": [
+    {
+      "name": "Roodepoort Studio",
+      "address": "2 Chisnau Crescent, Cosmo City, Roodepoort",
+      "area": "Roodepoort"
+    },
+    {
+      "name": "Kensington Studio",
+      "address": "Kensington, Johannesburg",
+      "area": "Kensington"
+    }
+  ],
+  "services": [
+    {
+      "name": "Wash",
+      "price": "R50",
+      "duration": "30 min",
+      "description": "Professional washing with specialized products for dreadlocks"
+    },
+    {
+      "name": "Twist",
+      "price": "R150",
+      "duration": "1 hour",
+      "description": "Maintenance twisting technique to keep locs neat and tight"
+    },
+    {
+      "name": "Twist & Style",
+      "price": "R200",
+      "duration": "1.5 hours",
+      "description": "Twisting with custom styling for a unique look"
+    },
+    {
+      "name": "Crotchet",
+      "price": "R250",
+      "duration": "2 hours",
+      "description": "Professional crotchet installation and maintenance"
+    },
+    {
+      "name": "Crotchet & Style",
+      "price": "R300",
+      "duration": "2.5 hours",
+      "description": "Crotchet technique with custom styling"
+    },
+    {
+      "name": "Dread Repair",
+      "price": "R300",
+      "duration": "2 hours",
+      "description": "Specialized repair for damaged or thinning dreadlocks"
+    },
+    {
+      "name": "Dye",
+      "price": "R150",
+      "duration": "1 hour",
+      "description": "Professional coloring using quality dyes safe for locs"
+    },
+    {
+      "name": "Invisible Locks",
+      "price": "R500",
+      "duration": "4 hours",
+      "description": "Seamless, natural-looking dreadlock technique"
+    },
+    {
+      "name": "Micro Locks",
+      "price": "R2500",
+      "duration": "8 hours",
+      "description": "Thin, refined dreadlocks for a detailed look"
+    }
+  ],
+  "packages": [
+    {
+      "name": "New Client Package",
+      "price": "R400",
+      "savings": "R100",
+      "includes": [
+        "Initial consultation",
+        "Crotchet installation",
+        "Complimentary maintenance session (after 2 weeks)",
+        "Starter care kit"
+      ]
+    },
+    {
+      "name": "Maintenance Package",
+      "price": "R450",
+      "savings": "R100",
+      "includes": [
+        "3 twist sessions",
+        "1 wash treatment",
+        "10% discount on products"
+      ]
+    }
+  ],
+  "products": {
+    "oils": [
+      {"name": "Organic Dreadlock Oil", "size": "50ml", "price": "R50"},
+      {"name": "Organic Dreadlock Oil", "size": "100ml", "price": "R75"},
+      {"name": "Organic Dreadlock Oil", "size": "200ml", "price": "R120"}
+    ],
+    "fauxLocs": [
+      {"length": "10\"", "price": "R550"},
+      {"length": "12\"", "price": "R650"},
+      {"length": "14\"", "price": "R750"},
+      {"length": "16\"", "price": "R850"},
+      {"length": "18\"", "price": "R1000"},
+      {"length": "20\"", "price": "R1150"},
+      {"length": "22\"", "price": "R1250"},
+      {"length": "24\"", "price": "R1350"},
+      {"length": "26\"", "price": "R1500"},
+      {"length": "32\"", "price": "R2000"}
+    ]
+  },
+  "certifications": [
+    {
+      "name": "Professional Hair Care Certification",
+      "issuer": "South African Hair Academy",
+      "year": 2015
+    },
+    {
+      "name": "Advanced Dreadlock Techniques",
+      "issuer": "International Locticians Association",
+      "year": 2017
+    }
+  ],
+  "about": {
+    "story": "With over 10 years of experience in dreadlock styling, King Tea started as a personal passion that evolved into a professional business. We believe dreadlocks are an expression of identity and culture.",
+    "philosophy": "We create customized looks based on each client's personality while maintaining optimal hair health.",
+    "uniqueSellingPoints": [
+      "10+ years expertise in dreadlock styling",
+      "Personalized service for each client",
+      "Efficiency without compromising quality",
+      "Organic and natural products only",
+      "Specializes in various techniques (crotchet, twist, micro locks, invisible locks)"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "King Tea transformed my locs completely. The attention to detail is unmatched!",
+      "author": "Thabo M.",
+      "location": "Johannesburg"
+    },
+    {
+      "quote": "Best loctician in Joburg. Been coming here for 3 years now.",
+      "author": "Nomvula K.",
+      "location": "Roodepoort"
+    },
+    {
+      "quote": "The invisible locks technique is amazing. My hair looks so natural!",
+      "author": "David S.",
+      "location": "Kensington"
+    }
+  ]
+}

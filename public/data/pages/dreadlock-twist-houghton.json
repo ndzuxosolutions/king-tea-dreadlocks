@@ -1,0 +1,267 @@
+{
+  "id": "dreadlock-twist-houghton",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Houghton",
+  "locationSlug": "houghton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Houghton - Expert Loc Tightening R150 | King Tea",
+  "metaDescription": "Professional dreadlock twisting in Houghton from R150. Expert loc maintenance and tightening in 1 hour. Keep your locs neat and tight. Book King Tea now!",
+  "heroHeadline": "Expert Dreadlock Twist Service in Houghton",
+  "heroSubheadline": "Maintain Tight, Neat Locs - Professional Twisting from R150",
+
+  "description": "Dreadlock twisting is essential for maintaining the neat, tight appearance of your locs. At King Tea Dreadlocks, we bring expert loc twisting services to Houghton, serving one of Johannesburg's most affluent neighborhoods with the professionalism and precision you expect. Our twisting service tightens loose roots, maintains your loc pattern, and keeps your dreadlocks looking polished and well-groomed.\n\nFor Houghton residents who value appearance and professionalism, regular twisting is crucial. New growth at the roots can make locs appear messy or unkempt, especially in professional or social settings. Our expert stylists use proven techniques developed over 10+ years to re-twist your roots, ensuring each loc maintains its cylindrical shape and tight formation. We work with all loc types - traditional twists, freeform, interlocked, and crochet-maintained locs.\n\nOur one-hour twisting service is perfect for busy Houghton lifestyles. Whether you're preparing for an important meeting, social event, or simply maintaining your signature look, we ensure your locs look their absolute best. We understand the unique hair textures common in South Africa and adapt our technique accordingly, whether you have coarse African hair, fine Caucasian hair, or anything in between.\n\nServing Houghton and surrounding areas including Killarney and Norwood, we provide convenient, professional loc care. Regular twisting every 4-6 weeks keeps your locs tight, prevents excessive frizz, and maintains the aesthetic you've invested time growing. Trust King Tea Dreadlocks for expert twisting services that meet Houghton's high standards.",
+
+  "shortDescription": "Expert dreadlock twisting in Houghton for R150. Professional root tightening and loc maintenance in just 1 hour. Keep your locs neat, tight, and polished. Perfect for busy professionals. 10+ years expertise serving Houghton's discerning community.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R250",
+    "currency": "ZAR",
+    "pricingNote": "R150 for standard length. Very long or thick locs may incur additional charges. Consultation provided."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Evening appointments available by request for busy professionals.",
+
+  "benefits": [
+    "Tightens loose roots for neat appearance",
+    "Maintains cylindrical loc shape",
+    "Prevents excessive frizzing and unraveling",
+    "Promotes healthy loc development",
+    "Perfect for professional settings in Houghton",
+    "Works with all loc types and hair textures",
+    "Quick 1-hour service",
+    "Affordable at R150",
+    "10+ years of expert technique",
+    "Immediate visible improvement"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Loc Assessment",
+      "description": "We examine your locs to assess their current condition, identify areas needing extra attention, and determine the best twisting approach for your specific loc type and hair texture."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning & Preparation",
+      "description": "Your locs are carefully sectioned to ensure we work through your entire head systematically. We prepare each section for twisting, separating any locs that may have begun to merge."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting",
+      "description": "Using expert palm rolling or two-strand twist technique, we tighten the new growth at the root of each loc. This process re-establishes the loc pattern and creates a neat, uniform appearance from root to tip."
+    },
+    {
+      "step": 4,
+      "title": "Product Application",
+      "description": "We apply minimal, loc-safe product to help hold the twist and provide light moisture without causing buildup. Only premium products suitable for dreadlocks are used."
+    },
+    {
+      "step": 5,
+      "title": "Full Head Review",
+      "description": "We review your entire head to ensure every loc has been properly twisted and tightened. Any necessary touch-ups are completed to guarantee uniform, professional results."
+    },
+    {
+      "step": 6,
+      "title": "Styling & Aftercare Advice",
+      "description": "We style your freshly twisted locs and provide guidance on maintaining them between appointments, including sleeping techniques and product recommendations."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Quick assessment of your loc condition and discussion of any specific concerns about appearance or maintenance.",
+    "preparation": "Come with dry locs. Wear comfortable clothing. The process takes about 1 hour for average-length locs.",
+    "duringService": "Comfortable seated process. Some mild pulling sensation is normal during twisting but should not be painful. Communicate any discomfort immediately.",
+    "aftercare": "Your locs will look immediately neater and tighter. Avoid getting them wet for 24-48 hours to allow the twist to set. Use a satin scarf or bonnet when sleeping."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all twisting techniques (palm rolling, two-strand, interlocking)",
+    "Trained in diverse hair textures",
+    "Knowledge of loc-safe products and techniques"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Proper tension - tight but not painful",
+    "Uniform, professional results",
+    "Loc-safe products only",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1730922017956-b5cd14dba480?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock twisting service in Houghton",
+      "caption": "Expert Loc Twisting - King Tea Dreadlocks Houghton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Well-maintained twisted dreadlocks",
+        "caption": "Neat, tight locs after professional twisting"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Dreadlock maintenance process",
+        "caption": "Professional loc maintenance techniques"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Styled dreadlocks after twisting",
+        "caption": "Fresh twisted locs ready for any occasion"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Dreadlock Twisting is Essential",
+    "The King Tea Professional Twisting Process",
+    "Benefits of Expert Loc Maintenance in Houghton",
+    "How Often Should You Get Your Locs Twisted?",
+    "Dreadlock Twisting FAQs",
+    "Book Your Loc Twist Service in Houghton"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks twisted in Houghton?",
+      "answer": "Most clients benefit from twisting every 4-6 weeks, depending on hair growth rate and desired neatness. If you have a fast hair growth rate or prefer very neat locs for professional settings in Houghton, monthly twisting works well. Those with slower growth or a more relaxed loc aesthetic can stretch to 6-8 weeks. We'll help you determine the ideal schedule based on your hair and lifestyle."
+    },
+    {
+      "question": "What's the difference between twisting and retwisting?",
+      "answer": "The terms are often used interchangeably. Both refer to maintaining your existing dreadlocks by twisting the new growth at the roots. At King Tea, our twist service focuses on tightening roots, maintaining loc shape, and ensuring your locs continue to mature properly. This is different from the initial twisting done when first creating locs, which is more extensive and time-consuming."
+    },
+    {
+      "question": "Will twisting damage my locs or hairline?",
+      "answer": "No, not when done properly by professionals. King Tea stylists use appropriate tension - tight enough to maintain locs but not so tight it causes stress to your scalp or hairline. Damage typically occurs from excessive tension, especially at the hairline. We're trained to avoid this. If you feel pain during twisting, communicate immediately so we can adjust our technique."
+    },
+    {
+      "question": "Can you twist all types of dreadlocks?",
+      "answer": "Yes! We twist all loc types: traditional two-strand twists, palm-rolled locs, interlocked locs, crochet-maintained locs, freeform locs, and even sisterlocks/microlocs. We also work with all hair textures common in Johannesburg. Our technique adapts to your specific loc type and hair characteristics to provide optimal results."
+    },
+    {
+      "question": "Should I wash my locs before or after twisting?",
+      "answer": "Ideally, wash your locs 1-2 days before your twisting appointment. Clean locs twist better and the results last longer. However, make sure they're completely dry before your appointment. If you prefer, we can combine our washing service (R50) with twisting for comprehensive maintenance in one visit."
+    },
+    {
+      "question": "Why does twisting cost R150 when washing is only R50?",
+      "answer": "Twisting is significantly more labor-intensive and time-consuming than washing. While washing takes 30 minutes, twisting requires about 1 hour of focused, detailed work on each individual loc. We're not just cleaning but actively maintaining and shaping your locs, which requires skill and precision. The R150 investment ensures your locs maintain their appearance and health between major maintenance sessions."
+    },
+    {
+      "question": "What products do you use for twisting?",
+      "answer": "We use lightweight, loc-safe products that hold the twist without causing buildup. Typically this includes natural gels or loc creams that don't contain heavy waxes or petroleum. We avoid products that attract lint or leave residue. For Houghton clients, we offer premium product options. All products are safe for dreadlocks and won't compromise their development."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc twisting",
+    "dreadlock retwist",
+    "loc maintenance",
+    "root tightening",
+    "dreadlock tightening",
+    "loc upkeep"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Houghton",
+    "loc twisting Houghton",
+    "Houghton dreadlock maintenance",
+    "retwist Houghton Johannesburg",
+    "loc salon Houghton",
+    "King Tea Dreadlocks Houghton",
+    "professional loc care Houghton"
+  ],
+
+  "serviceArea": "Houghton, Killarney, Norwood, Orange Grove, Oaklands, Highlands North, Waverley, Parktown",
+  "nearbyLandmarks": [
+    "Nelson Mandela's Houghton Residence",
+    "Houghton Golf Club",
+    "Houghton Estate",
+    "Killarney Mall",
+    "Norwood Shopping Centre"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Dreadlock Twist - R150",
+  "ctaSecondary": "WhatsApp to Schedule",
+
+  "testimonials": [
+    {
+      "name": "Mandla N.",
+      "location": "Houghton",
+      "text": "King Tea has been twisting my locs for over a year now. Always professional, always neat results. My locs have never looked better. Highly recommend for Houghton residents!",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Jessica B.",
+      "location": "Killarney",
+      "text": "Perfect twisting every time. The right tension, great results, and my locs stay neat for weeks. Worth every rand. King Tea is the best in Johannesburg!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid getting locs wet for 24-48 hours after twisting",
+    "Sleep with a satin or silk scarf/bonnet to maintain the twist",
+    "Avoid heavy manipulation for the first 2-3 days",
+    "Don't apply additional products immediately after service",
+    "Keep locs separated to prevent merging",
+    "Schedule next twist appointment in 4-6 weeks for optimal maintenance"
+  ],
+
+  "contraindications": [
+    "Active scalp infections or severe irritation",
+    "Very fragile or severely damaged locs (may need repair first)",
+    "Brand new locs less than 2 weeks old"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Johannesburg's dry winter (May-August) is ideal for twisting as locs set well. Summer humidity (November-February) may require more frequent maintenance.",
+  "specialOffers": "Combine with Wash service (R50) for complete maintenance package!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twisting Service",
+    "description": "Expert dreadlock twisting and root tightening in Houghton. Maintain neat, tight locs with professional care.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houghton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Houghton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

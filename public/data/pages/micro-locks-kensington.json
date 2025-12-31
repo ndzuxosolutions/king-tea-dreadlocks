@@ -1,0 +1,62 @@
+{
+  "id": "micro-locks-kensington",
+  "service": "Micro Locks",
+  "serviceSlug": "micro-locks",
+  "location": "Kensington",
+  "locationSlug": "kensington",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Micro Locks Kensington - King Tea | Premium Sisterlocks R2500",
+  "metaDescription": "Professional micro locs in Kensington from R2500. King Tea - precision sisterlocks-style in 8 hours. Ultimate styling freedom. Book consultation!",
+  "heroHeadline": "Expert Micro Locks Installation in Kensington",
+  "heroSubheadline": "King Tea Serving Kensington - Precision Micro Locs from R2500",
+  "description": "Experience ultimate dreadlock artistry with King Tea Dreadlocks' Micro Locks service, proudly serving Kensington! We specialize in tiny, versatile micro locs (sisterlocks-style) offering unmatched styling freedom and professional appearance. Our 8-hour installation creates hundreds of precisely sectioned, uniformly sized micro locs. These pencil-width or thinner locs allow extraordinary versatility - elegant buns, braided styles, ponytails, updos, and more. Perfect for professional environments. Serving Kensington, Fairview, Bez Valley, and eastern Johannesburg. At R2500, invest in years of versatile, low-maintenance beauty with over 10 years of micro loc expertise.",
+  "shortDescription": "Professional micro locs in Kensington from R2500. Precision sisterlocks-style in 8 hours. Ultimate styling freedom with tiny versatile locs!",
+  "pricing": {"basePrice": "R2500", "priceRange": "R2500 - R3500", "currency": "ZAR", "pricingNote": "R2500 for standard. Very long/thick hair may cost more. Free consultation for accurate pricing."},
+  "duration": "8 hours (full day with breaks)",
+  "availability": "By appointment only - book 2 weeks ahead. Saturday full-day available.",
+  "benefits": ["Maximum styling versatility", "Professional refined appearance", "All hair textures", "Low maintenance once established", "Natural elegant aesthetic", "Less weight than traditional", "Can be colored and styled", "Long-lasting with proper care", "Serving Kensington", "10+ years micro loc expertise"],
+  "process": [
+    {"step": 1, "title": "Detailed Consultation", "description": "Discuss vision, assess hair, plan grid and size."},
+    {"step": 2, "title": "Hair Preparation", "description": "Wash, condition, detangle completely."},
+    {"step": 3, "title": "Grid Pattern Creation", "description": "Systematic grid across entire scalp."},
+    {"step": 4, "title": "Micro Loc Installation", "description": "Create each individual micro loc (6-7 hours)."},
+    {"step": 5, "title": "Quality Inspection", "description": "Inspect every loc for consistency."},
+    {"step": 6, "title": "Styling & Education", "description": "Style and provide comprehensive aftercare."}
+  ],
+  "whatToExpect": {"consultation": "In-depth discussion, hair assessment, planning. Bring reference photos. Free consultation.", "preparation": "Clean, detangled hair. Very comfortable clothing for 8 hours. Bring snacks, water, entertainment. Plan breaks every 2 hours.", "duringService": "Long rewarding process. Regular breaks. Some scalp tenderness normal, not painful.", "aftercare": "Scalp may feel tight 2-3 days. Locs will shrink 30-50% first 6 months. Full maturation 12-18 months. First retighten 4-6 weeks."},
+  "qualifications": ["10+ years micro loc specialization", "Certified micro loc/sisterlocks techniques", "Precision grid expert", "All hair textures trained", "Hundreds successful installations"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Professional uniform installation", "Precise grid and sizing", "Comprehensive aftercare support", "Free maintenance consultation (first 30 days)", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Micro locs installation in Kensington", "caption": "Expert Micro Locks - King Tea, Serving Kensington"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Versatile micro locs styling", "caption": "Endless styling possibilities"},
+      {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Micro loc grid pattern", "caption": "Precision grid for uniform locs"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Micro loc installation", "caption": "Expert technique"},
+      {"url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Mature micro locs", "caption": "Stunning results"}
+    ]
+  },
+  "h2Headings": ["What Are Micro Locs?", "Benefits vs Traditional Dreadlocks", "Our Installation Process", "Micro Locs Styling", "Maintenance and Care", "Serving Kensington", "Micro Locs FAQs"],
+  "faq": [
+    {"question": "What's the difference between micro locs and traditional?", "answer": "Micro locs are significantly smaller (pencil-width or thinner) offering far more styling versatility, refined appearance, and lighter weight. We create hundreds versus dozens."},
+    {"question": "How long does installation take?", "answer": "7-10 hours, typically full 8-hour day. Extended time because we create 200-400+ individual micro locs. Time investment delivers superior versatility."},
+    {"question": "Do you serve Kensington?", "answer": "Yes! We serve Kensington, Fairview, Bez Valley, and eastern Johannesburg. Call 074 790 3768 for free consultation!"}
+  ],
+  "keywords": ["micro locs", "micro locks", "sisterlocks", "tiny locs", "precision locs"],
+  "localKeywords": ["micro locs Kensington", "micro locks Kensington", "sisterlocks Kensington", "King Tea Kensington"],
+  "serviceArea": "Kensington, Fairview, Bez Valley, Jeppe, Observatory, Bedfordview, Eastern Johannesburg",
+  "nearbyLandmarks": ["Ellis Park Stadium", "Eastgate Shopping Centre"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Micro Locs Consultation",
+  "ctaSecondary": "WhatsApp for Free Assessment",
+  "testimonials": [{"name": "Palesa N.", "location": "Kensington", "text": "King Tea's micro locs changed my life! Professional look for work. Precision was incredible. Worth R2500!", "rating": 5, "service": "Micro Locks"}],
+  "relatedServices": ["invisible-locks", "dreadlock-twist", "dreadlock-wash"],
+  "aftercareInstructions": ["Wait 2-4 weeks before first wash", "Residue-free shampoo only", "Satin scarf/bonnet nightly", "Avoid heavy oils/buildup products", "Don't pick or manipulate excessively", "First retighten 4-6 weeks", "Expect 30-50% shrinkage first 6 months", "Be patient - full maturation 12-18 months"],
+  "contraindications": ["Severe scalp conditions", "Hair shorter than 7cm (3 inches)", "Extremely damaged brittle hair", "Active hair loss/alopecia"],
+  "bookingInfo": {"depositRequired": true, "depositAmount": "R500 (non-refundable, applied to cost)", "cancellationPolicy": "72 hours notice or forfeit deposit", "reschedulingPolicy": "Reschedule once with 72 hours notice"},
+  "seasonalNotes": "Year-round installation. Winter ideal as cooler Johannesburg weather aids locking.",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Micro Locks Installation", "description": "Professional micro locs in Kensington from R2500 in 8 hours. Ultimate styling versatility.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Kensington", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Kensington and Eastern Johannesburg", "offers": {"@type": "Offer", "price": "2500", "priceCurrency": "ZAR"}}
+}

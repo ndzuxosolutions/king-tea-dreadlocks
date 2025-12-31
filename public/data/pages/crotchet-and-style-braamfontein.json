@@ -1,0 +1,271 @@
+{
+  "id": "crotchet-and-style-braamfontein",
+  "service": "Crotchet & Style",
+  "serviceSlug": "crotchet-and-style",
+  "location": "Braamfontein",
+  "locationSlug": "braamfontein",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Crochet & Style Braamfontein - Complete Transformation R300",
+  "metaDescription": "Crochet dreadlock maintenance + creative styling in Braamfontein from R300. 2.5-hour complete transformation. Perfect for special events. Book King Tea now!",
+  "heroHeadline": "Crochet & Style - Ultimate Loc Transformation Braamfontein",
+  "heroSubheadline": "Professional Crochet Maintenance + Creative Styling - R300 for 2.5 Hours",
+
+  "description": "For the ultimate dreadlock transformation in Braamfontein, our Crochet & Style service combines the tightening power of professional crochet maintenance with creative styling expertise. At R300 for 2.5 hours, this comprehensive service delivers exceptionally tight, neat locs styled to perfection - ideal for special occasions, events, photoshoots, or anytime you want your locs to look absolutely flawless.\n\nWe begin with thorough crochet maintenance using specialized hooks to pull loose hairs into the loc body, tighten roots, and address any weak spots or frizz. This creates the foundation of exceptionally neat, tight dreadlocks. Then we transition into creative styling tailored to your vision - elegant updos, creative patterns, formal styles, or unique designs perfect for Braamfontein's vibrant cultural scene.\n\nThis service is particularly popular among students preparing for graduation ceremonies, young professionals heading to important events, artists preparing for performances or shoots, and anyone who wants their locs to make a statement. The combination of crochet tightening and professional styling means your locs will look polished and hold their style beautifully for days.\n\nWith 10+ years of experience serving Johannesburg's diverse loc community, we understand how to create styles that are both stunning and practical. Whether you're attending events at Wits Theatre, performances in Newtown, creative showcases around Braamfontein, or corporate functions in Sandton, your locs will represent you beautifully.",
+
+  "shortDescription": "Complete dreadlock crochet and styling service in Braamfontein for R300. Professional crochet maintenance combined with creative styling. 2.5-hour ultimate transformation perfect for graduations, events, and special occasions. Expert results that last. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R350",
+    "currency": "ZAR",
+    "pricingNote": "Base price R300. Very long locs or complex styling may cost up to R350."
+  },
+
+  "duration": "2.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book well in advance for special event dates.",
+
+  "benefits": [
+    "Complete service: crochet + styling",
+    "Exceptionally tight, neat results",
+    "Creative custom styling",
+    "Perfect for special occasions",
+    "Styles last 5-7 days",
+    "Professional crochet technique",
+    "Expert styling for all loc lengths",
+    "Long-lasting transformation"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Comprehensive Consultation",
+      "description": "We discuss your event, styling vision, and maintenance needs. Reference photos welcome. This ensures we deliver exactly the transformation you're envisioning."
+    },
+    {
+      "step": 2,
+      "title": "Professional Crochet Work",
+      "description": "Using specialized crochet hooks, we systematically address every loc - tightening roots, pulling in loose hairs, securing weak spots, and eliminating frizz for exceptionally neat results."
+    },
+    {
+      "step": 3,
+      "title": "Loc Separation & Styling Prep",
+      "description": "We carefully separate all locs, ensuring none are merging, and prepare them for styling. This foundation work ensures the style holds beautifully."
+    },
+    {
+      "step": 4,
+      "title": "Creative Styling",
+      "description": "We create your desired style using professional techniques - updos, patterns, braided designs, formal styles, or creative looks tailored to your occasion and personality."
+    },
+    {
+      "step": 5,
+      "title": "Securing & Finishing Touches",
+      "description": "The style is secured professionally using appropriate methods. Final touches, adjustments, and perfecting details ensure a flawless result."
+    },
+    {
+      "step": 6,
+      "title": "Maintenance Guidance",
+      "description": "We provide specific instructions for maintaining both the crocheted tightness and the styled look, maximizing how long your transformation lasts."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring event details and style inspiration. We'll create a plan for the perfect look for your occasion.",
+    "preparation": "Come with clean locs. Wear a button-up shirt for updos. Allocate 2.5-3 hours for the full transformation.",
+    "duringService": "You'll feel the crochet work (pulling/tugging) followed by the gentler styling process. Comfortable and relaxing overall.",
+    "aftercare": "Your locs will be exceptionally tight and beautifully styled. Can last 5-7 days with proper care and sleeping with satin protection."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in crochet hook techniques",
+    "Professional loc styling expertise",
+    "Serving Braamfontein's creative community"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional crochet + styling",
+    "Custom designs for your vision",
+    "Long-lasting results",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1689756360558-74813b1ad097?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Complete crochet and style dreadlock transformation in Braamfontein",
+      "caption": "Expert Crochet & Style Service - King Tea Braamfontein"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1594254773847-9fce26e950bc?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant crocheted and styled locs",
+        "caption": "Professional crochet and style results"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1679140603666-d21fc8d9f18d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Styled dreadlocks for special occasions",
+        "caption": "Perfect for Braamfontein events"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1714327676750-e32e24e68786?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Tight crocheted locs styling",
+        "caption": "Exceptionally neat crocheted locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1730768782179-6aa8720af65a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Creative loc updo styling",
+        "caption": "Creative styling for all occasions"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Crochet & Style for Special Events",
+    "The Ultimate Loc Transformation Process",
+    "Crochet vs Traditional Maintenance + Styling",
+    "Perfect Looks for Braamfontein Special Occasions",
+    "Crochet & Style FAQs",
+    "Book Your Transformation in Braamfontein"
+  ],
+
+  "faq": [
+    {
+      "question": "What's included in the R300 Crochet & Style service?",
+      "answer": "The R300 covers complete crochet maintenance (using hooks to tighten all locs, address roots, pull in loose hairs) PLUS creative custom styling (updos, patterns, braids, formal or casual styles). It's our most comprehensive service - think of it as a complete loc makeover in 2.5 hours. You get the tightening benefits of crochet that last 6-8 weeks, plus beautiful styling that lasts 5-7 days. Perfect value for special occasions when you want to look absolutely incredible."
+    },
+    {
+      "question": "How far in advance should I book for my event?",
+      "answer": "For important events (graduation, weddings, major functions), book 2-4 weeks in advance to guarantee your preferred date and time. Weekend slots fill quickly, especially during graduation season (April-June) and December holidays. For regular styling without a specific deadline, one week notice is usually sufficient. Last-minute bookings sometimes possible - call or WhatsApp to check availability. Many Braamfontein students book their graduation appointments months ahead!"
+    },
+    {
+      "question": "How long will the crocheted tightness and styling last?",
+      "answer": "The crochet maintenance lasts 6-8 weeks before you'll need another maintenance appointment - much longer than simple twisting. The styling portion lasts 5-7 days depending on complexity and how you care for it. So you get long-term tightness benefits plus a week of beautiful styling. Perfect for events that span multiple days or when you have several occasions within a week. The best of both worlds!"
+    },
+    {
+      "question": "Can I request a specific style I've seen?",
+      "answer": "Absolutely! Bring reference photos or send them via WhatsApp when booking. We love working from inspiration images. During consultation, we'll assess what's possible with your loc length, thickness, and the crocheted texture, then create the closest match or an adapted version that works perfectly for you. Our experience with Braamfontein's creative community means we're comfortable with unique, bold style requests!"
+    },
+    {
+      "question": "Is this service suitable for new locs or only mature ones?",
+      "answer": "This service works best on locs that are at least 2-3 months old. Very new locs (under 2 months) may not style well and could be damaged by aggressive crochet work. For newer locs, we recommend Twist & Style instead. For locs 3+ months old, Crochet & Style delivers amazing results. During booking, mention your loc age so we can recommend the best service. Most Wits students with established locs love this service for campus events!"
+    },
+    {
+      "question": "Should I wash my locs before the appointment?",
+      "answer": "Yes, ideally wash your locs 1-2 days before your Crochet & Style appointment. Clean locs are more pleasant to work with and style better. Don't wash the same day though - slightly dirty hair actually grips better during styling. After the service, don't wash while the style is in place (usually 5-7 days). You can gently wash after taking the style down. Plan your washing schedule around your event for best results."
+    },
+    {
+      "question": "Can this service fix damaged or neglected locs?",
+      "answer": "Yes! The crochet component is excellent for rehabilitating neglected locs - we can tighten loose areas, address thinning spots, and pull in loose hairs that have escaped. However, if your locs are severely damaged, we might recommend our Dread Repair service first (R300), then Crochet & Style for your event. During consultation, we'll honestly assess your locs and recommend the best approach for achieving your desired look by your event date."
+    }
+  ],
+
+  "keywords": [
+    "crochet and style",
+    "dreadlock transformation",
+    "loc event styling",
+    "crochet maintenance styling",
+    "professional loc makeover",
+    "special occasion locs",
+    "complete loc service"
+  ],
+
+  "localKeywords": [
+    "crochet style Braamfontein",
+    "loc transformation Braamfontein",
+    "graduation locs Wits",
+    "event styling Braamfontein",
+    "complete loc service Johannesburg",
+    "professional locs Braamfontein",
+    "King Tea crochet style"
+  ],
+
+  "serviceArea": "Braamfontein, Wits University, Parktown, Newtown, Hillbrow, Johannesburg CBD",
+  "nearbyLandmarks": [
+    "Wits Great Hall (graduations)",
+    "Market Theatre Complex",
+    "Turbine Art Fair",
+    "Constitution Hill",
+    "Wits Theatre"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet & Style - R300",
+  "ctaSecondary": "WhatsApp Event Details & Style Ideas",
+
+  "testimonials": [
+    {
+      "name": "Precious N.",
+      "location": "Braamfontein",
+      "text": "Got this service for my graduation and I was the star of the ceremony! My locs were so tight and the updo was STUNNING. Lasted the whole weekend. Worth every rand!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    },
+    {
+      "name": "Thando K.",
+      "location": "Wits Student",
+      "text": "Complete transformation! The crochet made my locs super neat and the styling was creative and unique. Perfect for my art exhibition opening. Everyone asked where I got it done!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "twist-and-style",
+    "dreadlock-wash"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin/silk scarf to protect style and maintain crochet tightness",
+    "Avoid washing while style is in place (5-7 days)",
+    "Don't manipulate or touch excessively",
+    "For multi-day events, rewrap scarf each night",
+    "After removing style, locs remain tight from crochet work",
+    "Next full crochet maintenance needed in 6-8 weeks",
+    "Can get simple styling between crochet appointments"
+  ],
+
+  "contraindications": [
+    "Very new locs (under 2 months old)",
+    "Severely damaged locs (repair first)",
+    "Active scalp infections (treat medically first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R100 for event bookings (applied to service cost)",
+    "cancellationPolicy": "48 hours notice required for event bookings or deposit forfeited",
+    "reschedulingPolicy": "Reschedule once with 48 hours notice without penalty"
+  },
+
+  "seasonalNotes": "Extremely popular during graduation season (April-June), December holidays, and cultural event periods. Book early!",
+  "specialOffers": "Add wash service for R50 extra (R350 total for wash + crochet + style - complete package)!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Crochet & Style Dreadlock Service",
+    "description": "Complete dreadlock crochet maintenance and creative styling in Braamfontein. R300 for ultimate loc transformation.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braamfontein",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Braamfontein and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

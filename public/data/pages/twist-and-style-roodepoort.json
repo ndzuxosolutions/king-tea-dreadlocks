@@ -1,0 +1,277 @@
+{
+  "id": "twist-and-style-roodepoort",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Roodepoort",
+  "locationSlug": "roodepoort",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Twist & Style Roodepoort - King Tea | Complete Loc Styling R200",
+  "metaDescription": "Professional dreadlock twist and styling in Roodepoort from R200. King Tea at Cosmo City - expert retwist + creative styling in 1.5 hours. Look amazing! Book now!",
+  "heroHeadline": "Dreadlock Twist & Style Service in Roodepoort",
+  "heroSubheadline": "King Tea Dreadlocks - Complete Maintenance + Creative Styling for R200",
+
+  "description": "Get the complete package with King Tea Dreadlocks' Twist & Style service in Roodepoort! Located at 2 Chisnau Crescent, Cosmo City, we combine professional loc maintenance with creative styling to keep you looking absolutely stunning. With over 10 years of experience serving the Roodepoort community, we're your one-stop destination for beautiful, well-maintained dreadlocks.\n\nOur Twist & Style service goes beyond basic maintenance. We start with a thorough retwisting to tighten new growth, address frizz, and maintain your locs' health and structure. Then we add that extra touch of artistry - creating beautiful styles that showcase your locs beautifully. Whether you want an elegant updo for a special occasion, a trendy half-up style for everyday wear, or intricate loc styling, our creative expertise brings your vision to life.\n\nThis 1.5-hour service at our Cosmo City location is perfect for those who want to maintain their locs while enjoying the versatility of different styles. We can create buns, ponytails, braided styles using your locs, twisted updos, side-swept looks, and many other creative options. Your locs will be fresh, tight, and beautifully styled - ready for any occasion from work meetings to special events to everyday confidence.\n\nServing Roodepoort, Cosmo City, Honeydew, Florida, and surrounding western Johannesburg areas, we understand that your locs are an expression of your personality and style. At just R200 for both maintenance and styling, you get exceptional value and leave feeling like royalty. Our local Roodepoort expertise ensures you always look your best.",
+
+  "shortDescription": "Professional dreadlock twist and styling service in Roodepoort for R200. King Tea Dreadlocks at Cosmo City combines expert loc maintenance with creative styling in 1.5 hours. Fresh retwist plus beautiful styling options. Look amazing with over 10 years of loc expertise!",
+
+  "pricing": {
+    "basePrice": "R200",
+    "priceRange": "R200 - R250",
+    "currency": "ZAR",
+    "pricingNote": "R200 includes standard retwist plus styling. Complex or elaborate styles may incur additional fee. Consultation provided."
+  },
+
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended, especially for special occasions.",
+
+  "benefits": [
+    "Complete maintenance and styling in one service",
+    "Professional retwist for healthy, tight locs",
+    "Creative styling options to suit any occasion",
+    "Versatile looks from casual to formal",
+    "Expert techniques that protect your locs",
+    "Save time with combined service",
+    "Great value at R200 for both services",
+    "Leave feeling confident and beautiful",
+    "Local Roodepoort expertise at Cosmo City",
+    "Over 10 years of creative loc styling experience"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Style Planning",
+      "description": "We discuss your desired style, the occasion, and your preferences. Looking at your loc length, thickness, and condition, we recommend styles that will work beautifully while maintaining loc health."
+    },
+    {
+      "step": 2,
+      "title": "Loc Assessment & Preparation",
+      "description": "We examine your locs to identify areas needing extra attention during retwisting. Your locs are carefully sectioned for efficient maintenance and styling preparation."
+    },
+    {
+      "step": 3,
+      "title": "Professional Retwisting",
+      "description": "Using expert palm rolling and twisting techniques, we tighten new growth at the roots, address frizz, and ensure your locs are neat and well-maintained throughout. This foundation ensures your styled locs look polished."
+    },
+    {
+      "step": 4,
+      "title": "Creative Styling Application",
+      "description": "We create your chosen style using your freshly twisted locs. Whether it's an updo, braided design, ponytail, or other creative arrangement, we work artistically to achieve the look you want."
+    },
+    {
+      "step": 5,
+      "title": "Finishing Touches & Securing",
+      "description": "Your style is refined and secured properly to ensure it lasts. We use loc-safe accessories and techniques that won't damage your hair while keeping your style intact for days."
+    },
+    {
+      "step": 6,
+      "title": "Final Inspection & Styling Tips",
+      "description": "We ensure you're completely satisfied with both the maintenance and styling. You'll receive tips on maintaining your style, when to refresh it, and how to protect it overnight."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Discussion about your desired style, occasion, and maintenance needs. We'll recommend options based on your loc length and condition.",
+    "preparation": "Come with dry locs (or add our wash service). Wear comfortable clothing and bring any hair accessories you'd like incorporated. Allow 1.5 hours.",
+    "duringService": "Gentle retwisting followed by creative styling. You'll feel gentle manipulation as we create your style. The process should be comfortable and relaxing.",
+    "aftercare": "Your locs will look fresh, tight, and beautifully styled. Follow care instructions to maintain your style for 3-7 days or longer depending on the design."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization and styling expertise",
+    "Trained in diverse loc styling techniques",
+    "Expert in creative updos, braiding, and loc arrangements",
+    "Knowledge of protective styling methods",
+    "Trusted Roodepoort community stylist"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and loc styling",
+  "guarantees": [
+    "Professional maintenance and creative styling",
+    "Protective techniques that don't damage locs",
+    "Styles that last for days with proper care",
+    "Complete customer satisfaction",
+    "Local Roodepoort reliability and artistry"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful dreadlock styling at King Tea Dreadlocks Roodepoort",
+      "caption": "Twist & Style Service - King Tea, Cosmo City, Roodepoort"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Styled dreadlocks in elegant updo",
+        "caption": "Creative loc styling for any occasion"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loc maintenance and styling process",
+        "caption": "Expert retwist plus beautiful styling"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautiful styled locs showcasing versatility",
+        "caption": "Versatile styling options at King Tea"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fresh twisted and styled dreadlocks",
+        "caption": "Maintenance meets artistry - Roodepoort's loc specialists"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Twist & Style Service in Roodepoort?",
+    "Our Complete Maintenance and Styling Process",
+    "Popular Dreadlock Styling Options at King Tea",
+    "Benefits of Professional Loc Styling",
+    "Serving Roodepoort with Creative Loc Artistry",
+    "Twist & Style FAQs",
+    "Book Your R200 Twist & Style Service in Roodepoort"
+  ],
+
+  "faq": [
+    {
+      "question": "What styling options are available with the Twist & Style service?",
+      "answer": "We offer numerous styling options at our Cosmo City location! Popular choices include high buns, low buns, side-swept styles, half-up half-down looks, ponytails, braided designs using your locs, twisted updos, crown styles, and side parts. The possibilities depend on your loc length and thickness. During consultation, we'll discuss what works best for your locs and the occasion. We can create both everyday casual styles and elegant formal looks."
+    },
+    {
+      "question": "How long will my styled locs hold their style?",
+      "answer": "Style longevity depends on several factors - the specific style, your loc length and texture, and how you care for it. Simple styles like buns or ponytails can last 3-7 days with proper nighttime protection. More elaborate styles may last several days to a week. We provide care instructions to maximize your style's lifespan. Sleeping with a satin scarf or bonnet is essential. The retwist portion lasts 4-6 weeks as normal."
+    },
+    {
+      "question": "Is the Twist & Style service suitable for shorter locs?",
+      "answer": "Yes! While longer locs offer more styling versatility, we can create beautiful styles even with shorter dreadlocks. For shorter locs (shoulder-length or above), we might create styles like top knots, side parts, twisted crowns, or textured looks. During your consultation at King Tea, we'll assess your loc length and recommend styles that will work beautifully. Even newer locs can be styled with the right techniques."
+    },
+    {
+      "question": "Can I request a specific style I've seen online?",
+      "answer": "Absolutely! We encourage you to bring reference photos to your appointment at our Roodepoort location. Show us the styles you love, and we'll assess whether they're achievable with your loc length, thickness, and texture. We can often recreate or adapt styles to suit your specific locs. Our 10+ years of experience means we can execute a wide range of loc styling techniques and offer creative alternatives if needed."
+    },
+    {
+      "question": "Do you use any products that might damage my locs?",
+      "answer": "No! At King Tea Dreadlocks, we use only loc-safe products and techniques. We avoid heavy waxes, gels with buildup, or products that leave residue. For styling, we might use light holding sprays or natural oils, all specifically chosen for dreadlocks. Any accessories we use (bobby pins, elastics, etc.) are gentle and won't cause breakage. Protecting your loc health is our priority while creating beautiful styles."
+    },
+    {
+      "question": "Should I wash my locs before the Twist & Style service?",
+      "answer": "You can, but it's not required. Many clients prefer starting with clean locs, and we offer our R50 wash service which can be combined with Twist & Style for a complete pampering session. If you wash at home, ensure locs are completely dry before your appointment. Some clients prefer getting the retwist first and washing later, which also works well. We can discuss the best approach for your needs."
+    },
+    {
+      "question": "How is Twist & Style different from just getting a regular Twist?",
+      "answer": "Our regular Twist service (R150) focuses solely on maintenance - retwisting new growth and addressing frizz to keep locs healthy and neat. The Twist & Style service (R200) includes that full maintenance plus adds creative styling. You get both fresh, well-maintained locs AND a beautiful style for events, work, or just feeling fabulous. It's perfect when you want to look extra special or need your locs styled for a particular occasion."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock styling",
+    "loc updo",
+    "twist and style",
+    "dreadlock maintenance and styling",
+    "loc creative styles",
+    "professional loc styling",
+    "dreadlock updos"
+  ],
+
+  "localKeywords": [
+    "dreadlock styling Roodepoort",
+    "loc updo Roodepoort",
+    "twist and style Roodepoort",
+    "Cosmo City loc styling",
+    "dreadlock specialist Roodepoort",
+    "loc styling Roodepoort",
+    "King Tea Dreadlocks Roodepoort"
+  ],
+
+  "serviceArea": "Roodepoort, Cosmo City, Honeydew, Florida, Northgate, Randburg, Constantia Kloof",
+  "nearbyLandmarks": [
+    "Cosmo City Shopping Centre",
+    "Clearwater Mall",
+    "Northgate Shopping Centre",
+    "Johannesburg Botanical Garden",
+    "Florida Lake"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R200 Twist & Style Now",
+  "ctaSecondary": "WhatsApp for Style Consultation",
+
+  "testimonials": [
+    {
+      "name": "Zanele P.",
+      "location": "Cosmo City, Roodepoort",
+      "text": "King Tea's styling is incredible! I got the twist and style for my graduation and received so many compliments. The updo was elegant and lasted the whole weekend. Best R200 I've ever spent!",
+      "rating": 5,
+      "service": "Twist & Style"
+    },
+    {
+      "name": "Mpho K.",
+      "location": "Honeydew",
+      "text": "I love that I can get my locs maintained and beautifully styled in one session. King Tea always knows exactly what style will work for my events. Creative, professional, and right here in Roodepoort!",
+      "rating": 5,
+      "service": "Twist & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "crotchet-and-style"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin or silk scarf to protect your style",
+    "Avoid washing for 3-4 days to allow retwist to set",
+    "Limit manipulation of your styled locs",
+    "Refresh the style as needed by gently reshaping",
+    "Use light oil spray if locs feel dry",
+    "Remove any accessories before bed if applicable",
+    "Schedule next retwist in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Severe scalp conditions or infections",
+    "Extremely damaged or breaking locs",
+    "Very new locs (less than 2 weeks old)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Perfect for all seasons! Summer styles might focus on keeping locs off your neck, while winter allows for more elaborate updos. Roodepoort's climate is ideal for maintaining styles year-round.",
+  "specialOffers": "Ask about our Wash + Twist & Style combo for the ultimate pampering experience!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Dreadlock Twist and Style Service",
+    "description": "Professional dreadlock maintenance and creative styling in Roodepoort. Complete twist and style service for R200 in 1.5 hours at Cosmo City.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Chisnau Crescent, Cosmo City",
+        "addressLocality": "Roodepoort",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "+27747903768"
+    },
+    "areaServed": "Roodepoort, Cosmo City, Honeydew, Florida, and Western Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "200",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "id": "dreadlock-wash-sandton",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Sandton",
+  "locationSlug": "sandton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Sandton - R50 Professional Loc Care | King Tea",
+  "metaDescription": "Professional dreadlock washing in Sandton from R50. Expert cleansing for healthy locs in 30 minutes. Call 074 790 3768 for same-day appointments at King Tea Dreadlocks.",
+  "heroHeadline": "Professional Dreadlock Wash Service in Sandton",
+  "heroSubheadline": "Keep Your Locs Fresh & Healthy - Only R50 for 30 Minutes",
+
+  "description": "Looking for professional dreadlock washing services in Sandton? King Tea Dreadlocks brings over 10 years of expertise to Africa's richest square mile. Your locs deserve specialized care that goes beyond ordinary hair washing, and that's exactly what we deliver at our Sandton-accessible studios.\n\nSandton's fast-paced professional environment demands hair that always looks immaculate. Whether you're heading to meetings in Sandton City, networking at Nelson Mandela Square, or working in the business district, your locs represent your style and commitment to excellence. Our specialized dreadlock washing service removes buildup, environmental pollutants, and product residue without compromising the integrity of your locs.\n\nUnlike regular shampooing, dreadlock washing requires specific techniques and products. We use residue-free, loc-safe shampoos that cleanse deeply without leaving behind wax or conditioning agents that can weaken your locs over time. Each 30-minute session includes scalp massage to promote circulation and healthy hair growth - essential for maintaining strong, mature locs in Johannesburg's urban environment.\n\nServicing Sandton, Morningside, Rivonia, and surrounding areas, King Tea Dreadlocks understands the unique needs of professionals with dreadlocks. Regular professional washing every 4-6 weeks keeps your locs fresh, prevents odor, and maintains that polished appearance Sandton professionals demand. Book your appointment today at 074 790 3768 and experience the difference expert care makes.",
+
+  "shortDescription": "Expert dreadlock washing in Sandton for just R50. Professional 30-minute service using residue-free products. Includes scalp massage for healthy growth. Perfect for busy Sandton professionals. Call King Tea Dreadlocks at 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Convenient location serving Sandton area."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, flexible hours. Call 074 790 3768 for same-day appointments.",
+
+  "benefits": [
+    "Removes buildup and residue specific to Johannesburg's urban environment",
+    "Prevents odor - essential for professional settings in Sandton",
+    "Promotes healthy scalp and loc growth",
+    "Residue-free, loc-safe shampoo products",
+    "Relaxing scalp massage included",
+    "Maintains loc structure and tightness",
+    "Affordable R50 pricing",
+    "Quick 30-minute service perfect for busy Sandton schedules",
+    "10+ years expertise in dreadlock care"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We examine your locs to identify buildup areas and scalp concerns specific to your needs. This personalized approach ensures optimal results for Sandton clients."
+    },
+    {
+      "step": 2,
+      "title": "Pre-Wash Preparation",
+      "description": "Your locs are carefully sectioned for thorough access. We check for areas needing special attention while ensuring all locs are accessible for complete cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Gentle Shampooing",
+      "description": "Using residue-free, loc-safe shampoo, we carefully wash each section. The formula penetrates deep to remove dirt, oil, and urban pollution while maintaining loc structure."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage",
+      "description": "We perform a relaxing scalp massage to promote circulation, stimulate healthy hair growth, and ensure your scalp is thoroughly cleansed and rejuvenated."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Complete rinsing removes all shampoo and loosened debris. No residue remains - crucial for maintaining healthy, clean dreadlocks long-term."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Aftercare Guidance",
+      "description": "Locs are gently squeezed to remove excess water. We provide personalized aftercare advice for maintaining cleanliness between professional washes."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of your loc condition and scalp health. We discuss any concerns about your dreadlocks.",
+    "preparation": "Wear comfortable clothing. You'll be seated for approximately 30 minutes in our professional Johannesburg studio.",
+    "duringService": "Relaxing experience with gentle handling. Slight pulling during sectioning is normal but should never be painful.",
+    "aftercare": "Locs will feel lighter and fresher. Allow 4-8 hours for complete air drying depending on thickness. Avoid heavy products immediately after."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all hair types and textures",
+    "Professional loc maintenance training",
+    "Trusted by Sandton professionals"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and loc care",
+  "guarantees": [
+    "Gentle handling prevents loc damage",
+    "Residue-free shampooing guaranteed",
+    "Professional service every visit",
+    "Customer satisfaction assured"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Sandton, Johannesburg",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Sandton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=1200&q=80",
+        "alt": "Dreadlock scalp massage during professional wash",
+        "caption": "Relaxing scalp massage included with every wash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=1200&q=80",
+        "alt": "Clean fresh dreadlocks after professional washing",
+        "caption": "Fresh, healthy locs after expert care"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1595475884562-073c30d45670?w=1200&q=80",
+        "alt": "Professional loc-safe shampoo products",
+        "caption": "Premium residue-free hair care products"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Professional Dreadlock Washing in Sandton?",
+    "Our Specialized Loc-Safe Washing Process",
+    "Benefits of Regular Loc Maintenance for Sandton Professionals",
+    "King Tea Dreadlocks: Sandton's Trusted Loc Specialist",
+    "Dreadlock Washing FAQs - Sandton Clients",
+    "Book Your Dreadlock Wash in Sandton Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get professional dreadlock washing in Sandton?",
+      "answer": "We recommend professional washing every 4-6 weeks for most clients. If you work in Sandton's bustling business district, exercise frequently, or spend time in Johannesburg's urban pollution, monthly washes help maintain optimal loc health. Regular professional washing prevents buildup and odor while maintaining that polished appearance essential for Sandton professionals. Between visits, you can rinse with water, but avoid over-washing which can weaken new locs."
+    },
+    {
+      "question": "Will washing damage my dreadlocks or cause them to unravel?",
+      "answer": "Not when done professionally. Our expert techniques and loc-safe products are specifically designed to cleanse without loosening dreadlocks. We use gentle squeezing motions rather than rubbing, and our residue-free shampoo won't create slippage. Mature locs (6+ months old) are quite stable during washing. For newer locs, we take extra care to maintain structure while providing thorough cleansing. With 10+ years of experience, we know exactly how to handle your locs."
+    },
+    {
+      "question": "What products do you use for dreadlock washing?",
+      "answer": "We use premium, residue-free shampoos specifically formulated for dreadlocks. These contain no wax, heavy oils, or conditioning agents that could create buildup inside your locs. Our pH-balanced shampoos cleanse effectively while maintaining scalp health. We avoid products with silicones, sulfates, or heavy fragrances that can accumulate over time and cause problems. Quality products are essential for Sandton professionals who need their locs looking immaculate."
+    },
+    {
+      "question": "Do you serve clients throughout Sandton and surrounding areas?",
+      "answer": "Yes! While our studios are based in Roodepoort and Kensington, we serve clients throughout Sandton, Morningside, Rivonia, Bryanston, Sunninghill, Woodmead, and the greater northern suburbs. Many Sandton professionals choose King Tea Dreadlocks for our expertise and affordable pricing. Call 074 790 3768 to discuss the most convenient location for your appointment."
+    },
+    {
+      "question": "How long does it take for dreadlocks to dry after washing?",
+      "answer": "Drying time varies based on loc thickness and length. Thin to medium locs typically dry in 4-6 hours with air drying. Thick or very mature locs can take 6-12 hours or longer. We recommend air drying in Johannesburg's climate - it's gentle and thorough. Avoid going to bed with wet locs as this can cause mildew odor. You can speed drying by sitting in sunlight or using a fan, but avoid excessive heat which can damage locs."
+    },
+    {
+      "question": "Can you wash dreadlocks of all types and textures?",
+      "answer": "Absolutely! We specialize in washing dreadlocks on all hair types - African, Caucasian, Asian, and mixed textures. Different hair types form locs differently and have unique washing needs. Our experience with Johannesburg's diverse community, especially Sandton's international professionals, means we understand how to care for every hair texture while maintaining loc integrity and promoting scalp health."
+    },
+    {
+      "question": "Is R50 the total price for the wash service?",
+      "answer": "Yes, R50 is our fixed price for standard dreadlock wash service (30 minutes). This includes residue-free shampooing, scalp massage, and thorough rinsing. The price doesn't vary based on hair length or thickness for this basic maintenance service. If you combine washing with other services like twisting or repair, those are priced separately. We believe in transparent, affordable pricing that Sandton professionals appreciate."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional loc care",
+    "dreadlock cleansing",
+    "loc maintenance",
+    "residue-free shampoo",
+    "loc scalp care"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Sandton",
+    "loc care Sandton",
+    "Sandton dreadlock specialist",
+    "Johannesburg dreadlock wash",
+    "dreadlocks Sandton professionals",
+    "Sandton loc maintenance",
+    "King Tea Dreadlocks Sandton",
+    "Morningside dreadlock wash",
+    "Rivonia loc care"
+  ],
+
+  "serviceArea": "Sandton, Morningside, Rivonia, Bryanston, Sunninghill, Woodmead, Fourways, Hyde Park",
+  "nearbyLandmarks": [
+    "Sandton City",
+    "Nelson Mandela Square",
+    "Sandton Convention Centre",
+    "Gautrain Sandton Station",
+    "Sandton Medical Centre",
+    "Sandton Sun Hotel"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R50 Dreadlock Wash in Sandton",
+  "ctaSecondary": "Call 074 790 3768 for Same-Day Appointments",
+
+  "testimonials": [
+    {
+      "name": "Thabo M.",
+      "location": "Sandton",
+      "text": "Best loc wash I've had in Johannesburg! My dreads feel so fresh and clean, and the scalp massage was amazing. Perfect for my busy schedule in Sandton. Great value at R50!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely before sleeping (4-12 hours depending on thickness)",
+    "Sit in sunlight or use a fan to speed drying if needed",
+    "Avoid applying heavy products immediately after washing",
+    "Don't re-twist or palm roll for at least 24 hours",
+    "Keep locs loose and separated while drying to prevent mildew",
+    "Schedule your next professional wash in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections (seek medical treatment first)",
+    "Severe scalp sensitivity or open wounds",
+    "Brand new locs (less than 1 week old) - consult first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "In Johannesburg's dry winter months (May-August), you may need more frequent washing to address dry scalp. Summer (November-February) increased sweating may require regular maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Expert dreadlock washing in Sandton using residue-free products. Includes scalp massage and thorough cleansing for healthy locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sandton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Sandton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

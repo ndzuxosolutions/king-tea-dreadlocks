@@ -1,0 +1,259 @@
+{
+  "id": "dreadlock-wash-bedfordview",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Bedfordview",
+  "locationSlug": "bedfordview",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Bedfordview - Premium Loc Care R50 | King Tea",
+  "metaDescription": "Professional dreadlock washing in Bedfordview from R50. Expert loc cleansing in 30 mins. Serving Bedfordview, Edenvale & Kensington. Book today!",
+  "heroHeadline": "Professional Dreadlock Wash Service in Bedfordview",
+  "heroSubheadline": "Premium Loc Care for Bedfordview Residents - Only R50",
+
+  "description": "Maintaining clean, healthy dreadlocks is essential for their longevity and appearance. At King Tea Dreadlocks serving Bedfordview, we offer professional dreadlock washing services that thoroughly cleanse your locs without causing damage or loosening. Our expert stylists understand the unique needs of dreadlocks and use specialized techniques to remove buildup, dirt, and product residue while preserving the integrity of your locs.\n\nBedfordview residents appreciate our attention to detail and professional approach to loc care. Unlike regular hair washing, dreadlock cleansing requires specific methods to prevent unraveling and maintain the tight, mature structure you've worked hard to achieve. We use gentle, residue-free shampoos specifically formulated for dreadlocks that won't leave behind wax or buildup.\n\nOur washing process includes scalp massage to promote healthy hair growth and circulation, ensuring your scalp remains clean and free from dandruff or itchiness. Conveniently located for Bedfordview, Edenvale, Kensington, and surrounding East Rand areas, we've built a reputation for exceptional loc care. Whether you're maintaining established locs or caring for newer dreadlocks, our washing service is an essential part of your loc care routine. Regular professional washing (recommended monthly to bi-monthly) helps prevent odor, removes environmental pollutants, and keeps your locs looking and feeling their absolute best in Bedfordview's suburban environment.",
+
+  "shortDescription": "Expert dreadlock washing service in Bedfordview for just R50. Professional cleansing in 30 minutes using residue-free products. Keep your locs fresh, clean, and healthy. Scalp massage included. Serving Bedfordview and East Rand communities.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Additional services may incur extra charges."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Convenient for Bedfordview professionals.",
+
+  "benefits": [
+    "Removes buildup without damaging locs",
+    "Prevents odor and keeps locs fresh",
+    "Promotes healthy scalp and hair growth",
+    "Uses residue-free, loc-safe shampoo",
+    "Relaxing scalp massage included",
+    "Maintains loc structure and tightness",
+    "Affordable at only R50",
+    "Quick 30-minute service for busy professionals",
+    "Conveniently located for Bedfordview area"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We examine your locs to identify specific needs, buildup areas, or scalp concerns, tailoring the service to you."
+    },
+    {
+      "step": 2,
+      "title": "Pre-Wash Preparation",
+      "description": "Careful sectioning and preparation ensures all locs are accessible for thorough cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Gentle Shampooing",
+      "description": "Residue-free, loc-safe shampoo removes dirt and buildup while maintaining loc structure."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage",
+      "description": "Relaxing massage promotes circulation and ensures thorough scalp cleansing."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Complete rinsing removes all shampoo and debris for healthy dreadlocks."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Finishing",
+      "description": "Gentle drying with aftercare advice for maintaining cleanliness."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of loc condition and concerns.",
+    "preparation": "Comfortable seating for 30-minute service.",
+    "duringService": "Relaxing experience with gentle handling.",
+    "aftercare": "Lighter, fresher locs. Allow 4-8 hours drying time."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all hair types and textures",
+    "Trained in loc maintenance techniques",
+    "Knowledge of loc-safe products"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling prevents damage",
+    "Residue-free shampooing",
+    "Satisfaction guaranteed",
+    "Professional service always"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Bedfordview",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Bedfordview"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Dreadlock specialist with client",
+        "caption": "Professional loc care in Bedfordview"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Clean healthy dreadlocks",
+        "caption": "Fresh, clean locs after washing"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Beautiful maintained dreadlocks",
+        "caption": "Well-maintained healthy locs"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Bedfordview Residents Choose King Tea for Loc Washing",
+    "Our Professional Loc-Safe Washing Process",
+    "Benefits of Regular Dreadlock Maintenance",
+    "Serving Bedfordview, Edenvale & East Rand",
+    "What Sets King Tea Apart",
+    "Dreadlock Washing FAQs",
+    "Book Your Bedfordview Loc Wash Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I wash my dreadlocks in Bedfordview?",
+      "answer": "We recommend professional washing every 4-6 weeks. For Bedfordview residents with active lifestyles, monthly washes help maintain fresh, healthy locs. Regular professional washing prevents buildup and odor while maintaining loc health. Between visits, you can rinse with water, but avoid over-washing which can weaken new locs."
+    },
+    {
+      "question": "Will professional washing damage my dreadlocks?",
+      "answer": "No, when done properly at King Tea. Our expert technique and loc-safe products cleanse without loosening your dreadlocks. We use gentle squeezing motions and residue-free shampoo. Mature locs (6+ months) are stable during washing. For newer locs, we take extra care to maintain their structure."
+    },
+    {
+      "question": "Do you serve Edenvale and Kensington areas?",
+      "answer": "Yes! We serve all of Bedfordview and surrounding areas including Edenvale, Kensington, Germiston, Dunvegan, and the broader East Rand. Many of our regular clients come from these neighborhoods for our affordable R50 wash service and expert loc care."
+    },
+    {
+      "question": "Can I combine washing with other services?",
+      "answer": "Absolutely! Many Bedfordview clients combine our R50 wash with twisting (R150), styling, or repair services for comprehensive loc maintenance. This saves time and ensures your locs receive complete care in one visit. We can provide a quote for combined services when you book."
+    },
+    {
+      "question": "What makes your washing service different?",
+      "answer": "King Tea specializes exclusively in dreadlocks with 10+ years experience. We use only residue-free, loc-safe products, never regular shampoos that can cause buildup. Our technique preserves loc structure while thoroughly cleansing. Plus, our scalp massage promotes healthy hair growth. All this for just R50!"
+    },
+    {
+      "question": "How do I book an appointment in Bedfordview?",
+      "answer": "Simply WhatsApp or call 074 790 3768 to book. We recommend scheduling in advance, especially for weekend appointments. Our hours are Monday to Saturday, 9 AM to 6 PM. Many Bedfordview professionals book during early morning or late afternoon slots."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional loc care",
+    "dreadlock cleansing",
+    "loc maintenance"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Bedfordview",
+    "loc care Bedfordview",
+    "Bedfordview dreadlock specialist",
+    "Edenvale loc washing",
+    "East Rand dreadlocks",
+    "King Tea Bedfordview"
+  ],
+
+  "serviceArea": "Bedfordview, Edenvale, Kensington, Germiston, Dunvegan, Dowerglen, East Rand",
+  "nearbyLandmarks": [
+    "Eastgate Shopping Centre",
+    "Bedford Centre",
+    "Bedfordview Main Road",
+    "Van Riebeeck Avenue",
+    "Kensington Golf Course"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Wash Now - R50",
+  "ctaSecondary": "WhatsApp to Book",
+
+  "testimonials": [
+    {
+      "name": "Nomsa T.",
+      "location": "Bedfordview",
+      "text": "King Tea is my go-to for loc maintenance! R50 for such professional service is unbeatable. My locs have never been healthier.",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "James K.",
+      "location": "Edenvale",
+      "text": "Quick, professional, and affordable. I drive from Edenvale monthly for this service. Highly recommend to anyone with locs!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow complete air drying (4-12 hours)",
+    "Use sunlight or fan to speed drying",
+    "Avoid heavy products after washing",
+    "Wait 24 hours before re-twisting",
+    "Keep locs separated while drying",
+    "Book next wash in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections",
+    "Severe scalp sensitivity",
+    "Very new locs (under 1 week)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required",
+    "reschedulingPolicy": "Reschedule up to 4 hours before"
+  },
+
+  "seasonalNotes": "Winter (May-August) may require more frequent washing for dry scalp. Summer (November-February) heat increases washing needs.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Expert dreadlock washing in Bedfordview with residue-free products and scalp massage.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Bedfordview",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Bedfordview, Edenvale, East Rand",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

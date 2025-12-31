@@ -1,0 +1,279 @@
+{
+  "id": "dreadlock-dye-roodepoort",
+  "service": "Dye",
+  "serviceSlug": "dreadlock-dye",
+  "location": "Roodepoort",
+  "locationSlug": "roodepoort",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Dye Roodepoort - King Tea | Color Your Locs R150",
+  "metaDescription": "Professional dreadlock coloring in Roodepoort from R150. King Tea at Cosmo City - expert loc dyeing in 1 hour. Bold colors, natural tones. Book your color transformation!",
+  "heroHeadline": "Professional Dreadlock Dyeing Service in Roodepoort",
+  "heroSubheadline": "King Tea Dreadlocks - Transform Your Locs with Color from R150",
+
+  "description": "Add vibrant personality to your dreadlocks with King Tea Dreadlocks' professional dyeing service in Roodepoort! Located at 2 Chisnau Crescent, Cosmo City, we specialize in coloring locs safely and beautifully. With over 10 years of experience serving the Roodepoort community, we know how to achieve stunning color results while maintaining your locs' health and integrity.\n\nColoring dreadlocks requires different techniques than coloring loose hair. Our expert stylists understand how to ensure even color penetration throughout thick locs, proper processing time for locked hair, and safe application that won't damage your loc structure. Whether you want bold fashion colors, natural tones, highlights, ombre effects, or covering gray, we have the expertise to deliver beautiful results.\n\nDuring your 1-hour dyeing session at our Cosmo City location, we carefully apply your chosen color using loc-safe techniques. We ensure thorough coverage, even saturation, and proper processing for vibrant, long-lasting results. Our approach protects your locs while delivering the color transformation you desire. From subtle enhancements to dramatic changes, we bring your color vision to life.\n\nServing Roodepoort, Cosmo City, Honeydew, Florida, and surrounding western Johannesburg areas, we understand that colored locs are a bold statement of personal style. At just R150 for professional dyeing service, you can transform your look affordably while ensuring your locs stay healthy and strong throughout the color process.",
+
+  "shortDescription": "Professional dreadlock dyeing service in Roodepoort from R150. King Tea Dreadlocks at Cosmo City offers expert loc coloring in 1 hour. Bold colors, natural shades, highlights. Safe techniques that protect your locs. Over 10 years color expertise!",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R350",
+    "currency": "ZAR",
+    "pricingNote": "R150 for single color application. Multiple colors, highlights, or ombre may cost more. Bleaching extra. Consultation provided."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended, especially for complex color work.",
+
+  "benefits": [
+    "Professional color application for even results",
+    "Loc-safe dyeing techniques",
+    "Wide range of color options available",
+    "Covers gray effectively",
+    "Bold fashion colors or natural tones",
+    "Highlights and ombre effects possible",
+    "Maintains loc health during coloring",
+    "Affordable from R150",
+    "Local Roodepoort expertise at Cosmo City",
+    "Over 10 years of loc coloring experience"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Color Consultation",
+      "description": "We discuss your desired color, assess your current loc color and condition, and recommend appropriate options. We'll show color swatches, discuss maintenance, and set realistic expectations for results."
+    },
+    {
+      "step": 2,
+      "title": "Preparation and Protection",
+      "description": "Your locs are prepared for dyeing. We protect your skin, clothing, and work area. For certain colors, we may need to clarify locs first to remove buildup that could affect color uptake."
+    },
+    {
+      "step": 3,
+      "title": "Color Application",
+      "description": "Using loc-safe techniques, we apply color thoroughly to ensure even saturation throughout each dreadlock. Proper application is crucial for uniform color, especially on thick or mature locs."
+    },
+    {
+      "step": 4,
+      "title": "Processing Time",
+      "description": "Color is left to process for the appropriate time based on your hair type, loc thickness, and desired result. We monitor processing to ensure optimal color development."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Color is rinsed out completely using techniques that remove all dye residue without disturbing loc structure. This is essential for healthy locs and color longevity."
+    },
+    {
+      "step": 6,
+      "title": "Color Sealing and Aftercare",
+      "description": "We may apply color-sealing treatments and provide detailed aftercare instructions for maintaining your new color and protecting your locs during the color settling period."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Discussion about desired color, current hair condition, and maintenance requirements. We'll recommend colors that work with your hair and lifestyle.",
+    "preparation": "Come with clean locs (we can wash them first for additional fee). Wear dark clothing as hair dye can stain. Plan for 1-2 hours depending on complexity.",
+    "duringService": "You'll relax while color processes. Some scalp warmth during processing is normal. The scent of hair dye will be present.",
+    "aftercare": "Your locs will be your new color! Color may darken or shift slightly over next 1-2 weeks as it fully settles. Follow care instructions carefully."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock coloring specialization",
+    "Trained in loc-safe dyeing techniques",
+    "Expert in color theory and application",
+    "Knowledge of different dye types and formulations",
+    "Trusted Roodepoort community colorist"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlock coloring",
+  "guarantees": [
+    "Professional color application",
+    "Loc-safe techniques that protect hair health",
+    "Even, vibrant color results",
+    "Complete aftercare guidance",
+    "Customer satisfaction commitment"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful colored dreadlocks at King Tea Roodepoort",
+      "caption": "Professional Dreadlock Dyeing - King Tea, Cosmo City, Roodepoort"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Vibrant colored dreadlocks",
+        "caption": "Bold, beautiful color transformations"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loc dyeing process",
+        "caption": "Expert color application at King Tea"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Naturally toned colored locs",
+        "caption": "Natural tones to bold colors - your choice"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautifully colored maintained dreadlocks",
+        "caption": "Stunning color results - Roodepoort's color specialists"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Color Your Dreadlocks?",
+    "Popular Dreadlock Color Options in Roodepoort",
+    "Our Loc-Safe Dyeing Process",
+    "Caring for Colored Dreadlocks",
+    "Color Ideas and Inspiration",
+    "Dreadlock Dyeing FAQs",
+    "Book Your Color Transformation in Roodepoort"
+  ],
+
+  "faq": [
+    {
+      "question": "Can all dreadlocks be dyed, or are there restrictions?",
+      "answer": "Most dreadlocks can be dyed! However, very new locs (less than 3 months old) should wait to allow proper maturation first. Previously chemically treated hair or very damaged locs may have limitations. Dark locs wanting light colors will need bleaching first. At King Tea in Roodepoort, we assess your specific locs during consultation and recommend what's safely achievable. Healthy, mature locs take color beautifully."
+    },
+    {
+      "question": "How is dyeing dreadlocks different from dyeing loose hair?",
+      "answer": "Dreadlocks require more thorough saturation since the locked structure is denser than loose hair. We work color through each loc carefully to ensure even penetration to the core. Processing times may be longer for thick or mature locs. Rinsing is also different - we ensure complete color removal without disturbing loc structure. Our Cosmo City team has specialized training in these loc-specific techniques that regular hair colorists may not have."
+    },
+    {
+      "question": "Will dyeing my dreadlocks damage them?",
+      "answer": "All hair coloring causes some degree of dryness, but when done professionally with quality products and proper technique, damage is minimal. We use loc-safe application methods, appropriate processing times, and conditioning treatments to minimize impact. The key is avoiding over-processing and using harsh products. At King Tea, we prioritize loc health while delivering beautiful color. Following our aftercare guidance helps maintain both color and loc integrity."
+    },
+    {
+      "question": "Can I get highlights or ombre on my dreadlocks?",
+      "answer": "Absolutely! We can create beautiful highlights, ombre effects, two-tone colors, and even multi-color looks on dreadlocks. These techniques typically cost more than single-color application (R250-350) due to additional time and complexity. Highlights on locs look stunning and add dimension. During consultation at our Roodepoort location, we'll discuss placement options and show you examples of what's possible with your loc length and thickness."
+    },
+    {
+      "question": "How long does dreadlock color last?",
+      "answer": "Color longevity depends on several factors - dye type (permanent vs semi-permanent), color choice (reds fade faster than browns), washing frequency, and aftercare. Permanent color typically lasts until it grows out, though may fade somewhat over time. Semi-permanent color lasts 4-8 weeks depending on care. We provide aftercare instructions to maximize color life, including using color-safe products and proper washing techniques for colored locs."
+    },
+    {
+      "question": "Can you cover gray in dreadlocks effectively?",
+      "answer": "Yes! We regularly help clients cover gray in their locs. Gray coverage typically requires permanent color for lasting results. Depending on percentage of gray and your natural color, we recommend appropriate coverage options. Gray locs actually take color very well. Many clients choose to embrace their gray or do a blend, while others prefer full coverage. At R150 for single-color application, gray coverage is very affordable at King Tea."
+    },
+    {
+      "question": "What colors are available for dreadlocks at King Tea?",
+      "answer": "We offer a full spectrum! Natural tones include black, dark brown, medium brown, light brown, auburn, and various reds. Fashion colors include burgundy, purple, blue, green, pink, orange, and more. We can also mix custom colors. For very light colors (blonde, platinum, pastel tones), bleaching is required first which is an additional service. During consultation, we'll show you color options and discuss what works with your hair and desired look."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock dye",
+    "loc coloring",
+    "color dreadlocks",
+    "dyed locs",
+    "dreadlock highlights",
+    "loc color service",
+    "professional loc dyeing"
+  ],
+
+  "localKeywords": [
+    "dreadlock dye Roodepoort",
+    "color locs Roodepoort",
+    "loc coloring Roodepoort",
+    "Cosmo City dreadlock dye",
+    "dyed locs Roodepoort",
+    "loc color Roodepoort",
+    "King Tea Dreadlocks Roodepoort"
+  ],
+
+  "serviceArea": "Roodepoort, Cosmo City, Honeydew, Florida, Northgate, Randburg, Constantia Kloof",
+  "nearbyLandmarks": [
+    "Cosmo City Shopping Centre",
+    "Clearwater Mall",
+    "Northgate Shopping Centre",
+    "Johannesburg Botanical Garden",
+    "Florida Lake"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Dreadlock Dyeing - R150",
+  "ctaSecondary": "WhatsApp for Color Consultation",
+
+  "testimonials": [
+    {
+      "name": "Ayanda L.",
+      "location": "Cosmo City, Roodepoort",
+      "text": "Got my locs dyed burgundy at King Tea and I'm obsessed! The color is so even and vibrant. Everyone keeps asking where I got it done. R150 for this quality is amazing!",
+      "rating": 5,
+      "service": "Dye"
+    },
+    {
+      "name": "Mbali S.",
+      "location": "Honeydew",
+      "text": "King Tea covered my gray perfectly. My locs look 10 years younger! They knew exactly how to apply color to thick locs. Professional service right here in Roodepoort.",
+      "rating": 5,
+      "service": "Dye"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "dreadlock-twist",
+    "twist-and-style"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 5-7 days before first wash after coloring",
+    "Use color-safe, residue-free shampoo only",
+    "Avoid excessive sun exposure which can fade color",
+    "Moisturize locs with light oils to prevent dryness",
+    "Sleep with satin or silk protection",
+    "Don't use hot water when washing colored locs",
+    "Expect some color bleeding during first few washes (normal)",
+    "Schedule color refresh as needed (typically every 6-12 weeks for roots)"
+  ],
+
+  "contraindications": [
+    "Very new locs (less than 3 months old)",
+    "Severely damaged or breaking locs",
+    "Active scalp infections or sensitivity",
+    "Allergies to hair dye (patch test available)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Color can be done year-round. Consider that summer sun may fade color faster. Winter is ideal for bold colors as there's less sun exposure in Johannesburg.",
+  "specialOffers": "Ask about our Color + Twist package for freshly colored AND maintained locs!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Dyeing Service",
+    "description": "Expert dreadlock coloring in Roodepoort, Cosmo City. Professional loc dyeing from R150 in 1 hour. Bold colors, natural tones, highlights available.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Chisnau Crescent, Cosmo City",
+        "addressLocality": "Roodepoort",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "+27747903768"
+    },
+    "areaServed": "Roodepoort, Cosmo City, Honeydew, Florida, and Western Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "dreadlock-repair-kensington",
+  "service": "Dread Repair",
+  "serviceSlug": "dreadlock-repair",
+  "location": "Kensington",
+  "locationSlug": "kensington",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Repair Kensington - King Tea | Fix Damaged Locs R300",
+  "metaDescription": "Professional dreadlock repair in Kensington from R300. King Tea - fix thinning, breaking, or damaged locs in 2 hours. Expert repair! Book now!",
+  "heroHeadline": "Expert Dreadlock Repair Service in Kensington",
+  "heroSubheadline": "King Tea Serving Kensington - Restore Your Damaged Locs from R300",
+  "description": "Don't give up on damaged dreadlocks! King Tea Dreadlocks, proudly serving Kensington, specializes in professional loc repair. With over 10 years mastering repair techniques, we restore thinning, breaking, loose, or problematic dreadlocks. We address damage from over-tightening, chemicals, neglect, or DIY mishaps using crochet repair, interlocking, reinforcement, and grafting. Our 2-hour repair session saves your locs. Serving Kensington, Fairview, Bez Valley, and eastern Johannesburg at R300 - save years of growth instead of starting over!",
+  "shortDescription": "Professional dreadlock repair in Kensington from R300. Fix thinning, breaking, or damaged locs in 2 hours. Expert repair techniques!",
+  "pricing": {"basePrice": "R300", "priceRange": "R300 - R500", "currency": "ZAR", "pricingNote": "R300 starting price. Extensive damage may cost more. Consultation first."},
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended.",
+  "benefits": ["Save years of growth", "Expert damage diagnosis", "Multiple repair techniques", "Strengthen thinning locs", "Rebuild broken sections", "Prevent future damage", "Restore appearance", "Affordable at R300", "Serving Kensington", "10+ years repair expertise"],
+  "process": [
+    {"step": 1, "title": "Damage Assessment", "description": "Thorough examination of all locs."},
+    {"step": 2, "title": "Repair Planning", "description": "Explain techniques and outcomes."},
+    {"step": 3, "title": "Targeted Repair", "description": "Work on each damaged loc."},
+    {"step": 4, "title": "Reinforcement", "description": "Strengthen thinning or weak locs."},
+    {"step": 5, "title": "Quality Check", "description": "Test repairs for strength."},
+    {"step": 6, "title": "Prevention Education", "description": "Prevent recurrence guidance."}
+  ],
+  "whatToExpect": {"consultation": "Honest assessment of repairability.", "preparation": "Clean, dry locs. Bring progress photos if available.", "duringService": "Intensive work. Some pulling and tension.", "aftercare": "Stronger locs. Gentle care needed 2-4 weeks."},
+  "qualifications": ["10+ years repair specialization", "Expert in repair techniques", "Damage assessment trained", "All damage types knowledge"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Honest assessment", "Expert repair techniques", "Strengthened locs when possible", "Prevention education", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Professional loc repair in Kensington", "caption": "Expert Repair - King Tea, Serving Kensington"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Restored locs", "caption": "Professional repair restores health"},
+      {"url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Repair work", "caption": "Specialized techniques"},
+      {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Healthy locs", "caption": "Save your locs"}
+    ]
+  },
+  "h2Headings": ["Common Damage Types We Repair", "Our Repair Process", "Causes and Prevention", "When Can Locs Be Saved?", "Serving Kensington", "Repair FAQs", "Book Consultation"],
+  "faq": [
+    {"question": "What damage can you repair?", "answer": "Thinning locs, breakage, loose/unraveling sections, combining locs, damaged roots, split ends, and chemical damage. We assess each case individually."},
+    {"question": "Can all damaged locs be repaired?", "answer": "Most can be repaired to some degree. Very thin (less than 50% thickness), completely broken, or severely damaged throughout may not be salvageable. We'll be honest during consultation."},
+    {"question": "Do you serve Kensington?", "answer": "Yes! We serve Kensington, Fairview, Bez Valley, and all eastern Johannesburg. Call 074 790 3768 for consultation!"}
+  ],
+  "keywords": ["dreadlock repair", "loc repair", "fix damaged dreadlocks", "thinning locs repair"],
+  "localKeywords": ["dreadlock repair Kensington", "loc repair Kensington", "fix damaged locs Kensington", "King Tea Kensington"],
+  "serviceArea": "Kensington, Fairview, Bez Valley, Jeppe, Observatory, Bedfordview, Eastern Johannesburg",
+  "nearbyLandmarks": ["Ellis Park Stadium", "Eastgate Shopping Centre"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Repair Consultation - R300",
+  "ctaSecondary": "WhatsApp for Assessment",
+  "testimonials": [{"name": "Kgotso R.", "location": "Kensington", "text": "Thought I'd have to cut my thinning locs. King Tea saved them! Incredible repair work. So grateful!", "rating": 5, "service": "Dread Repair"}],
+  "relatedServices": ["crotchet-dreadlocks", "dreadlock-twist", "dreadlock-wash"],
+  "aftercareInstructions": ["Avoid washing 7-10 days", "Be gentle 2-4 weeks", "Satin scarf protection", "No tight styling", "Use loc-safe products", "Monitor repaired areas", "Follow prevention strategies", "Regular maintenance"],
+  "contraindications": ["Active scalp infections", "Locs from severe burns", "Extremely compromised hair"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice", "reschedulingPolicy": "Reschedule up to 4 hours before"},
+  "seasonalNotes": "Repair year-round. Protect from sun, chlorine, harsh weather during healing.",
+  "specialOffers": "Combine with wash service!",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Dreadlock Repair", "description": "Expert dreadlock repair in Kensington from R300 in 2 hours.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Kensington", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Kensington and Eastern Johannesburg", "offers": {"@type": "Offer", "price": "300", "priceCurrency": "ZAR"}}
+}

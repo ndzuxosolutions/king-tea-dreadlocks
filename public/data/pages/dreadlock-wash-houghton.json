@@ -1,0 +1,271 @@
+{
+  "id": "dreadlock-wash-houghton",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Houghton",
+  "locationSlug": "houghton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Houghton - Professional Loc Care R50 | King Tea",
+  "metaDescription": "Premium dreadlock washing in Houghton from R50. Expert cleansing for healthy, fresh locs near Nelson Mandela's residence. 30-min service. Book King Tea today!",
+  "heroHeadline": "Professional Dreadlock Wash Service in Houghton",
+  "heroSubheadline": "Keep Your Locs Clean, Fresh & Healthy - Only R50 for 30 Minutes",
+
+  "description": "Maintaining clean and healthy dreadlocks is essential for their longevity and appearance. At King Tea Dreadlocks, we bring professional loc care to Houghton, one of Johannesburg's most prestigious neighborhoods. Our expert dreadlock washing service thoroughly cleanses your locs without causing damage or loosening, using specialized techniques developed over 10+ years of experience.\n\nOur stylists understand the unique needs of dreadlocks and the discerning standards of Houghton residents. We use gentle, residue-free shampoos specifically formulated for dreadlocks that won't leave behind wax or buildup. Unlike regular hair washing, dreadlock cleansing requires specific methods to prevent unraveling and maintain the tight, mature structure you've worked hard to achieve.\n\nServing the affluent Houghton community and surrounding areas, we provide a premium loc care experience at an accessible R50 price point. Our washing process includes a relaxing scalp massage to promote healthy hair growth and circulation, ensuring your scalp remains clean and free from dandruff or itchiness. Whether you're maintaining established locs or caring for newer dreadlocks, our washing service is an essential part of your loc care routine.\n\nLocated conveniently for Houghton residents, we understand the lifestyle and hair care expectations of this exclusive neighborhood. Regular professional washing (recommended monthly to bi-monthly) helps prevent odor, removes environmental pollutants from Johannesburg's urban air, and keeps your locs looking and feeling their best. Trust King Tea Dreadlocks for expert loc care in Houghton.",
+
+  "shortDescription": "Expert dreadlock washing service in Houghton for just R50. Professional cleansing in 30 minutes using residue-free products. Keep your locs fresh, clean, and healthy without damage. Scalp massage included. Serving Houghton's discerning community with 10+ years of expertise.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Additional services may incur extra charges."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended for Houghton clients.",
+
+  "benefits": [
+    "Removes buildup and residue without damaging locs",
+    "Prevents odor and keeps locs fresh in Johannesburg's climate",
+    "Promotes healthy scalp and hair growth",
+    "Uses premium residue-free, loc-safe shampoo",
+    "Includes relaxing scalp massage",
+    "Maintains loc structure and tightness",
+    "Affordable premium service at only R50",
+    "Quick 30-minute service perfect for busy Houghton lifestyles",
+    "10+ years of dreadlock expertise"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We begin by examining your locs to identify any specific needs, buildup areas, or scalp concerns. This personalized approach ensures we tailor the washing process to your individual requirements and loc type."
+    },
+    {
+      "step": 2,
+      "title": "Pre-Wash Preparation",
+      "description": "Your locs are carefully sectioned and prepared for washing. We check for any areas requiring special attention and ensure all locs are accessible for thorough cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Gentle Shampooing",
+      "description": "Using premium residue-free, loc-safe shampoo, we carefully wash each section of your dreadlocks. The shampoo penetrates deep into the locs to remove dirt, oil, and buildup while maintaining their structure."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage",
+      "description": "We perform a relaxing scalp massage to promote circulation, stimulate hair growth, and ensure your scalp is thoroughly cleansed and free from flakes or irritation."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Your locs are rinsed completely to remove all shampoo and loosened debris. We ensure no residue remains, as this is crucial for maintaining healthy, clean dreadlocks."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Finishing",
+      "description": "Locs are gently squeezed to remove excess water. We provide aftercare advice to help you maintain cleanliness between professional washes."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of your loc condition and any specific concerns about your scalp or dreadlocks.",
+    "preparation": "Your hair will be sectioned for easy access. Wear comfortable clothing as you'll be seated for about 30 minutes.",
+    "duringService": "Relaxing experience with gentle handling of your locs. You may feel slight pulling during sectioning but the process should be comfortable.",
+    "aftercare": "Your locs will feel lighter and fresher. Allow adequate air drying time (4-8 hours depending on thickness). Avoid heavy products immediately after washing."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Trained in multiple loc maintenance techniques",
+    "Expert in all hair types and textures",
+    "Knowledge of premium loc-safe products"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling to prevent loc damage",
+    "Premium residue-free shampooing",
+    "Satisfaction guaranteed",
+    "Professional service every time"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Houghton",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Houghton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Clean healthy dreadlocks after professional wash",
+        "caption": "Fresh, clean locs after expert washing"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional dreadlock care service",
+        "caption": "Professional loc care in Houghton"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Well-maintained dreadlocks",
+        "caption": "Healthy locs with regular maintenance"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Dreadlock scalp care",
+        "caption": "Scalp health is essential for beautiful locs"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Professional Dreadlock Washing Matters in Houghton",
+    "Our Premium Loc-Safe Washing Process",
+    "Benefits of Regular Dreadlock Maintenance",
+    "What Makes King Tea Different in Houghton",
+    "Dreadlock Washing FAQs",
+    "Book Your Dreadlock Wash in Houghton Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks professionally washed in Houghton?",
+      "answer": "We recommend professional washing every 4-6 weeks, depending on your lifestyle and activity level. For Houghton residents with active lifestyles - gym sessions, outdoor activities - monthly washes work best. Johannesburg's urban pollution can also affect loc cleanliness, making regular professional washing essential. Between professional washes, you can rinse with water, but avoid over-washing which can weaken new locs."
+    },
+    {
+      "question": "Will washing my dreadlocks cause them to unravel?",
+      "answer": "No, not when done professionally by King Tea Dreadlocks. Our expert technique and premium loc-safe products are specifically designed to cleanse without loosening your dreadlocks. We use gentle squeezing motions rather than rubbing, and our residue-free shampoo won't create slippage. Mature locs (6+ months old) are quite stable during washing. For newer locs, we take extra care to maintain their structure while still providing thorough cleansing."
+    },
+    {
+      "question": "What products do you use for dreadlock washing?",
+      "answer": "We use premium, residue-free shampoos specifically formulated for dreadlocks. These products contain no wax, heavy oils, or conditioning agents that could create buildup inside your locs. Our shampoos are pH-balanced to cleanse effectively while maintaining scalp health. We avoid products with silicones, sulfates, or heavy fragrances that can accumulate over time and cause loc problems. Only the best for Houghton's discerning clientele."
+    },
+    {
+      "question": "Can you wash dreadlocks of any age or type?",
+      "answer": "Yes! We wash dreadlocks at all stages - from brand new starter locs to decade-old mature locs. We also work with all installation methods including twist, crochet, interlocking, freeform, and sisterlocks/microlocs. Our technique adjusts based on your loc age, hair texture, and specific needs. Even if you have loc extensions or colored locs, we can safely wash them."
+    },
+    {
+      "question": "How long does it take for dreadlocks to dry after washing?",
+      "answer": "Drying time varies based on loc thickness and length. Thin or medium locs typically dry in 4-6 hours with air drying. Thick or very mature locs can take 6-12 hours or longer. We recommend air drying in Johannesburg's climate, especially during sunny days in Houghton. Avoid going to bed with wet locs as this can cause mildew odor. You can speed drying by sitting in sunlight or using a fan."
+    },
+    {
+      "question": "Do you serve all of Houghton and surrounding areas?",
+      "answer": "Absolutely! We serve all of Houghton including areas near Nelson Mandela Square, Houghton Golf Club, and surrounding neighborhoods like Killarney, Norwood, and Orange Grove. Our convenient location makes professional loc care accessible to Johannesburg's northern suburbs. We understand the expectations of Houghton residents and deliver premium service every time."
+    },
+    {
+      "question": "Is R50 really the total price?",
+      "answer": "Yes! R50 is our fixed price for a standard dreadlock wash service (30 minutes). This includes premium residue-free shampooing, scalp massage, and rinsing. The price doesn't vary based on hair length or thickness for this basic service. If you combine washing with other services like twisting or repair, those are priced separately. We believe in transparent, affordable pricing for essential loc maintenance."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional dreadlock care",
+    "loc cleansing",
+    "dreadlock maintenance",
+    "residue-free shampoo",
+    "loc scalp care"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Houghton",
+    "loc care Houghton",
+    "Houghton dreadlock specialist",
+    "dreadlocks Houghton Johannesburg",
+    "Houghton loc maintenance",
+    "King Tea Dreadlocks Houghton",
+    "dreadlock salon near Nelson Mandela Square"
+  ],
+
+  "serviceArea": "Houghton, Killarney, Norwood, Orange Grove, Oaklands, Highlands North, Waverley",
+  "nearbyLandmarks": [
+    "Nelson Mandela's Houghton Residence",
+    "Houghton Golf Club",
+    "Houghton Estate",
+    "Killarney Mall",
+    "Norwood Shopping Centre"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Dreadlock Wash - R50",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {
+      "name": "Thabo M.",
+      "location": "Houghton",
+      "text": "Best loc wash I've had in Johannesburg! King Tea knows exactly how to handle mature locs. My dreads feel so fresh and clean, and the scalp massage was amazing. Great value for R50.",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "Sarah K.",
+      "location": "Killarney",
+      "text": "I've been getting my locs washed at King Tea for months now. Professional, gentle, and my locs have never looked better. Highly recommend for anyone in Houghton area!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely before sleeping (4-12 hours depending on thickness)",
+    "Sit in Johannesburg's sunny weather or use a fan to speed drying if needed",
+    "Avoid applying heavy products immediately after washing",
+    "Don't re-twist or palm roll for at least 24 hours",
+    "Keep locs loose and separated while drying to prevent mildew",
+    "Schedule your next professional wash in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections (seek medical treatment first)",
+    "Severe scalp sensitivity or open wounds",
+    "Brand new locs (less than 1 week old) - consult first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations to avoid a cancellation fee",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "In Johannesburg's dry winter months (May-August), you may need more frequent washing to address dry scalp. In summer (November-February), increased sweating in Houghton's warm climate may require more regular maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Expert dreadlock washing service in Houghton using premium residue-free products. Includes scalp massage and thorough cleansing for healthy locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houghton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Houghton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

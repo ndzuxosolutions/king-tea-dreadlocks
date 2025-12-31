@@ -1,0 +1,281 @@
+{
+  "id": "micro-locks-braamfontein",
+  "service": "Micro Locks",
+  "serviceSlug": "micro-locks",
+  "location": "Braamfontein",
+  "locationSlug": "braamfontein",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Micro Locks Braamfontein - Premium Tiny Locs R2500",
+  "metaDescription": "Expert micro locs installation in Braamfontein from R2500. 8-hour precision service. Versatile tiny locs for maximum styling freedom. Book King Tea now!",
+  "heroHeadline": "Micro Locks - Ultimate Versatility in Braamfontein",
+  "heroSubheadline": "Precision Tiny Locs - R2500 for 8-Hour Expert Installation",
+
+  "description": "Micro locs represent the pinnacle of dreadlock artistry - tiny, precision locs that offer unprecedented styling versatility and a refined, professional appearance. At King Tea Dreadlocks in Braamfontein, we specialize in expert micro loc installation for R2500, providing Johannesburg's students and young professionals with the ultimate in loc freedom and sophistication.\n\nUnlike traditional dreadlocks which are typically pencil-thick or larger, micro locs are significantly smaller - often the width of a thin pen or even smaller. This tiny size creates hundreds of individual locs across your scalp, allowing for styling options that traditional locs simply can't achieve. Wear them in elegant buns perfect for corporate Sandton, flowing down for creative Braamfontein events, in intricate braided patterns, ponytails, half-up styles, or countless other configurations.\n\nOur micro loc installation is an intensive 8-hour process requiring exceptional patience, precision, and expertise. We create a systematic grid pattern across your entire scalp, then install each individual micro loc using professional techniques - two-strand twisting, interlocking, or braiding methods depending on your hair texture and preferences. Every loc is carefully sized and placed to ensure even distribution and natural appearance.\n\nMicro locs are particularly popular among Braamfontein's diverse community - students, creative professionals, corporate interns, and anyone seeking a polished yet natural loc aesthetic. The investment of R2500 covers extensive time, expertise, and creates hundreds of locs that will serve you for years with proper maintenance. This is not just a hairstyle - it's a lifestyle commitment to low-maintenance beauty and maximum styling freedom.",
+
+  "shortDescription": "Premium micro locs installation in Braamfontein for R2500. Expert 8-hour service creating hundreds of tiny, versatile locs. Maximum styling freedom for professional and casual settings. All hair textures welcome. Comprehensive aftercare and maintenance guidance. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R2500",
+    "priceRange": "R2500 - R3500",
+    "currency": "ZAR",
+    "pricingNote": "R2500 for standard length (shoulder or shorter). Very long, thick, or dense hair may cost R2800-R3500. Consultation provided before booking."
+  },
+
+  "duration": "8 hours (full day with breaks)",
+  "availability": "By appointment only. Book at least 2-3 weeks in advance. Full Saturday or weekday appointments available.",
+
+  "benefits": [
+    "Maximum styling versatility",
+    "Professional, refined appearance",
+    "Suitable for corporate environments",
+    "Low maintenance once established",
+    "Natural, sophisticated aesthetic",
+    "Less weight than traditional locs",
+    "Can be colored and styled",
+    "Long-lasting with proper care",
+    "Expert precision installation",
+    "Comprehensive aftercare guidance"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Comprehensive Consultation",
+      "description": "Detailed discussion about your vision, hair assessment, grid pattern planning, and maintenance expectations. We ensure you understand the micro loc journey before starting."
+    },
+    {
+      "step": 2,
+      "title": "Hair Preparation",
+      "description": "Thorough washing, conditioning, and detangling. Your hair is prepared in optimal condition for the installation process. Clean, detangled hair is essential for quality micro locs."
+    },
+    {
+      "step": 3,
+      "title": "Grid Pattern Creation",
+      "description": "Precise grid pattern marked across entire scalp, determining where each micro loc will be placed. Systematic approach ensures even distribution, consistent size, and natural results."
+    },
+    {
+      "step": 4,
+      "title": "Micro Loc Installation",
+      "description": "Using professional techniques (two-strand twist, interlocking, or braiding), we create each individual micro loc. This 6-7 hour phase requires focused, meticulous work to ensure every loc is uniform."
+    },
+    {
+      "step": 5,
+      "title": "Quality Check & Refinement",
+      "description": "Careful inspection of every micro loc for consistency in size, tension, and formation. Any necessary adjustments ensure flawless results that will mature beautifully."
+    },
+    {
+      "step": 6,
+      "title": "Styling & Education",
+      "description": "Initial styling and comprehensive aftercare education. You'll learn washing schedules, maintenance techniques, maturation expectations, and how to care for your new micro locs."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring reference photos if you have specific goals. We'll discuss grid patterns, loc size options, and realistic expectations for your hair type.",
+    "preparation": "Come with clean, detangled hair. Wear very comfortable clothing. Bring snacks, entertainment (phone, tablet, book). Plan for 8 hours with breaks every 2 hours.",
+    "duringService": "Long but rewarding. Some scalp tenderness is normal but shouldn't be painful. Communicate any discomfort. We break every 2 hours for stretching and refreshments.",
+    "aftercare": "Scalp may feel tight for 2-3 days. Locs appear fuzzy initially and may shrink up to 50% in first months. Full maturation takes 6-12 months. First retightening needed in 4-6 weeks."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in micro loc installation",
+    "Certified in precision loc techniques",
+    "Trained in all hair textures",
+    "Hundreds of successful installations"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and micro locs",
+  "guarantees": [
+    "Professional, uniform installation",
+    "Precise grid pattern and sizing",
+    "Comprehensive aftercare support",
+    "Free maintenance consultation within 30 days",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1624708255603-84fdfd9fd8b4?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional micro locs installation in Braamfontein",
+      "caption": "Expert Micro Locks - King Tea Braamfontein"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1568631982221-1fb409cbde0e?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Micro locs styling versatility",
+        "caption": "Endless styling possibilities"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1605389196941-c3c6595528c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Micro locs grid pattern precision",
+        "caption": "Precision grid for uniform results"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1679140603666-d21fc8d9f18d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant micro locs styling",
+        "caption": "Sophisticated and versatile"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1729204424260-539dce2a07d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional micro loc installation",
+        "caption": "8 hours of expert craftsmanship"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "What Are Micro Locs? Understanding This Premium Style",
+    "The Expert Micro Loc Installation Process",
+    "Micro Locs vs Traditional Dreadlocks",
+    "Styling Freedom for Braamfontein's Diverse Lifestyle",
+    "Micro Locs Maintenance and Care",
+    "Why Choose King Tea for Micro Locs in Braamfontein",
+    "Micro Locs FAQs - Everything You Need to Know"
+  ],
+
+  "faq": [
+    {
+      "question": "How many micro locs will I get for R2500?",
+      "answer": "Micro loc installations typically create 200-400+ individual locs depending on your head size, desired loc size, and hair density. We create as many locs as needed to achieve even coverage with your chosen micro loc thickness. During consultation, we'll estimate the number based on your specific hair and preferences. The R2500 covers the full 8-hour installation regardless of exact number - you pay for the time and expertise, not per loc."
+    },
+    {
+      "question": "How long before micro locs look mature?",
+      "answer": "Micro locs go through distinct maturation stages. Initially (0-3 months), they look neat and defined. The 'budding' stage (3-6 months) brings fuzziness and significant shrinkage (up to 50%). 'Teenage' stage (6-12 months) sees internal locking begin. Full maturation occurs at 12-24 months when locs are solid and completely locked. Throughout this journey, your locs are beautiful and styleable - just evolving. Many Braamfontein clients love documenting the transformation journey on social media!"
+    },
+    {
+      "question": "Can I get micro locs with relaxed or natural hair?",
+      "answer": "Yes! Micro locs work on both natural and relaxed hair, though natural hair is ideal. If you have relaxed hair, it should be in reasonably healthy condition - severely damaged hair may not hold locs well. Micro locs are actually excellent for transitioning from relaxed to natural, as they allow you to gradually grow out chemically treated ends while maintaining a polished look. During consultation, we'll assess your hair condition and advise on the best approach for your situation."
+    },
+    {
+      "question": "How often do micro locs need retightening?",
+      "answer": "Micro locs need retightening every 4-8 weeks depending on your hair growth rate and desired neatness level. Retightening appointments (2-4 hours, R250-400) address new growth at roots using interlocking or palm rolling. Between appointments, wash every 1-2 weeks with residue-free shampoo. While micro locs require regular maintenance, they're actually lower maintenance than loose natural hair long-term - no daily styling needed, just periodic professional care."
+    },
+    {
+      "question": "Can I style micro locs for both work and social events?",
+      "answer": "Absolutely! This is micro locs' greatest advantage. For corporate environments in Sandton, create sleek low buns, neat ponytails, or sophisticated updos. For Braamfontein's creative scene, wear them flowing, in braided patterns, half-up styles, or with accessories. The tiny size means they behave like individual strands, giving exceptional versatility. Many young professionals choose micro locs specifically for this dual-purpose styling freedom - professional by day, creative by night!"
+    },
+    {
+      "question": "Why are micro locs so much more expensive than traditional locs?",
+      "answer": "The R2500 cost reflects the significant time investment (8 hours vs 2-4 hours for traditional), advanced skill required, and hundreds of individual locs being created. We're creating 3-5 times more locs than traditional installation, each requiring precision sectioning and technique. The cost includes consultation, full day of expert work, aftercare education, and the expertise from 10+ years of specialization. Consider it an investment in years of styling versatility and low-maintenance beauty."
+    },
+    {
+      "question": "Can micro locs damage my hairline or cause hair loss?",
+      "answer": "When properly installed and maintained with appropriate tension, micro locs should not damage your hairline or cause loss. Problems typically arise from excessive tightness during installation or maintenance, neglect, or DIY attempts. At King Tea, we ensure comfortable tension that secures locs without stressing your scalp. With professional installation and proper maintenance every 4-8 weeks, micro locs can actually protect your hair and promote healthy growth by minimizing daily manipulation."
+    }
+  ],
+
+  "keywords": [
+    "micro locs",
+    "micro locks",
+    "tiny locs",
+    "small dreadlocks",
+    "sisterlocks style",
+    "versatile locs",
+    "professional loc installation"
+  ],
+
+  "localKeywords": [
+    "micro locs Braamfontein",
+    "micro locks Johannesburg",
+    "sisterlocks Braamfontein",
+    "tiny locs Wits",
+    "professional loctician Braamfontein",
+    "versatile dreads Braamfontein",
+    "King Tea micro locs"
+  ],
+
+  "serviceArea": "Braamfontein, Wits University, Parktown, Hillbrow, Newtown, Johannesburg CBD, Sandton",
+  "nearbyLandmarks": [
+    "Wits University",
+    "Sandton CBD (for corporate clients)",
+    "Constitution Hill",
+    "Market Theatre",
+    "44 Stanley Avenue"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Micro Locs - R2500",
+  "ctaSecondary": "WhatsApp for Consultation",
+
+  "testimonials": [
+    {
+      "name": "Nomvula K.",
+      "location": "Braamfontein (Wits Graduate)",
+      "text": "Got micro locs before starting my corporate job. Perfect decision! Professional enough for the office, versatile for weekend styling. King Tea's precision work is incredible. Worth every cent!",
+      "rating": 5,
+      "service": "Micro Locks"
+    },
+    {
+      "name": "Tshepo M.",
+      "location": "Braamfontein",
+      "text": "8 hours of installation but absolutely worth it. My micro locs are beautiful, uniform, and so versatile. King Tea educated me thoroughly on care. Best hair decision I've made!",
+      "rating": 5,
+      "service": "Micro Locks"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "dreadlock-twist",
+    "invisible-locks"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 2-4 weeks before first wash (new locs need settling time)",
+    "Use only residue-free, loc-safe shampoo",
+    "Sleep with satin/silk protection to minimize frizz",
+    "Avoid heavy oils and buildup-causing products",
+    "Don't pick or excessively manipulate locs",
+    "Schedule first retightening in 4-6 weeks",
+    "Expect 30-50% shrinkage in first 6 months",
+    "Stay hydrated and maintain healthy diet for growth",
+    "Be patient - full maturation takes 12-24 months",
+    "Document your journey - the transformation is beautiful!"
+  ],
+
+  "contraindications": [
+    "Severe scalp conditions (treat medically first)",
+    "Hair shorter than 5-8cm (too short for micro locs)",
+    "Extremely damaged or brittle hair",
+    "Active significant hair loss (consult first)",
+    "Inability to commit 8 hours for installation"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R500 (non-refundable, applied to service cost)",
+    "cancellationPolicy": "1 week notice required or deposit forfeited (due to full-day booking commitment)",
+    "reschedulingPolicy": "Reschedule once with 1 week notice without losing deposit"
+  },
+
+  "seasonalNotes": "Popular before new academic year (January), internship seasons, and major life transitions. Winter months (May-August) ideal for installation - drier weather aids initial locking.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Micro Locs Installation Service",
+    "description": "Premium micro locs installation in Braamfontein. Expert 8-hour service creating tiny, versatile locs from R2500.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braamfontein",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Braamfontein and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "2500",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

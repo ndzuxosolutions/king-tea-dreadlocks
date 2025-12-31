@@ -1,0 +1,65 @@
+{
+  "id": "twist-and-style-bedfordview",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Bedfordview",
+  "locationSlug": "bedfordview",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Twist & Style Bedfordview - Complete Styling R200 | King Tea",
+  "metaDescription": "Professional dreadlock twist & styling in Bedfordview from R200. Expert retwist plus creative styling in 1.5 hours. Serving Bedfordview & East Rand. Book now!",
+  "heroHeadline": "Twist & Style Service in Bedfordview",
+  "heroSubheadline": "Complete Retwist + Creative Styling - Only R200",
+  "description": "Elevate your loc game with King Tea's Twist & Style service in Bedfordview! This comprehensive service combines expert twisting with creative styling for a polished look. Perfect for special events, professional settings, or when you want your locs to make a statement.\n\nOur service includes complete root twisting plus professional styling tailored to your preferences. Whether for weddings, work, or social events in Bedfordview and East Rand, we deliver stunning results. We work with all loc lengths and stages, creating styles that complement your personal aesthetic.\n\nBedfordview residents appreciate this service's versatility and value. In 1.5 hours, you get freshly twisted locs AND beautiful styling for R200. From elegant updos to trendy arrangements, we transform your locs while maintaining health.",
+  "shortDescription": "Expert Twist & Style in Bedfordview for R200. Complete retwist plus creative styling in 1.5 hours. Perfect for events or elegance. Serving Bedfordview & Edenvale.",
+  "pricing": {"basePrice": "R200", "priceRange": "R200-R250", "currency": "ZAR", "pricingNote": "R200 for standard styles. Complex styles may incur small additional charge."},
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM.",
+  "benefits": ["Complete twisting", "Professional styling", "Versatile options", "Event-ready", "R200 value", "1.5 hours", "Expert stylists", "All locs welcome"],
+  "process": [
+    {"step": 1, "title": "Consultation", "description": "Discuss desired look."},
+    {"step": 2, "title": "Twisting", "description": "Complete root twisting."},
+    {"step": 3, "title": "Styling", "description": "Creative styling."},
+    {"step": 4, "title": "Finishing", "description": "Final touches."},
+    {"step": 5, "title": "Tips", "description": "Maintenance advice."}
+  ],
+  "whatToExpect": {"consultation": "Bring inspiration.", "preparation": "Clean locs.", "duringService": "Relaxing.", "aftercare": "Style lasts days."},
+  "qualifications": ["10+ years", "Creative expertise", "All types", "Event experience"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Professional twisting", "Beautiful styling", "Long-lasting", "Satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1553263170120-573922b5b820?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Twist and styling Bedfordview", "caption": "Twist & Style - King Tea Bedfordview"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Styled locs", "caption": "Beautiful styling"},
+      {"url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Creative style", "caption": "Creative options"},
+      {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Elegant locs", "caption": "Elegant styling"}
+    ]
+  },
+  "h2Headings": ["What's Included", "Popular Styles", "For Events", "Serving Bedfordview", "FAQs", "Book Now"],
+  "faq": [
+    {"question": "Difference between services?", "answer": "Twist (R150) is maintenance. Twist & Style (R200) adds creative styling - perfect for events."},
+    {"question": "Styling options?", "answer": "Buns, ponytails, updos, braided arrangements, and more. Bring photos or ask for suggestions."},
+    {"question": "Style duration?", "answer": "Twist lasts 4-6 weeks. Styling holds 3-7 days with proper care."},
+    {"question": "Short locs?", "answer": "Yes! Beautiful styles for all lengths."},
+    {"question": "Book ahead?", "answer": "Yes, 1-2 weeks for events."}
+  ],
+  "keywords": ["twist style", "loc styling", "updo"],
+  "localKeywords": ["twist style Bedfordview", "loc styling Bedfordview", "Edenvale loc hairstyles"],
+  "serviceArea": "Bedfordview, Edenvale, Kensington, East Rand",
+  "nearbyLandmarks": ["Eastgate Shopping Centre", "Bedford Centre"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style - R200",
+  "ctaSecondary": "WhatsApp Now",
+  "testimonials": [
+    {"name": "Nomvula S.", "location": "Bedfordview", "text": "Stunning styling for my birthday! Professional service, great price. Highly recommend!", "rating": 5, "service": "Twist & Style"},
+    {"name": "Grant L.", "location": "Edenvale", "text": "Excellent! My locs looked perfect for my wedding. R200 was a steal!", "rating": 5, "service": "Twist & Style"}
+  ],
+  "relatedServices": ["dreadlock-twist", "dreadlock-wash", "dreadlock-repair"],
+  "aftercareInstructions": ["No washing 3-5 days", "Satin bonnet", "Minimal touch", "Light oil", "Can restyle"],
+  "contraindications": ["Scalp conditions", "Breakage"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours", "reschedulingPolicy": "4 hours"},
+  "seasonalNotes": "Popular wedding season.",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Twist & Style", "description": "Twisting plus styling in Bedfordview.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Bedfordview", "addressRegion": "Gauteng", "addressCountry": "ZA"}}, "areaServed": "Bedfordview, Edenvale, East Rand", "offers": {"@type": "Offer", "price": "200", "priceCurrency": "ZAR"}}
+}

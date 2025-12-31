@@ -1,0 +1,280 @@
+{
+  "id": "micro-locks-houghton",
+  "service": "Micro Locks",
+  "serviceSlug": "micro-locks",
+  "location": "Houghton",
+  "locationSlug": "houghton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Micro Locks Houghton - Premium Installation R2500 | King Tea",
+  "metaDescription": "Professional micro locs installation in Houghton from R2500. 8-hour expert service for tiny, versatile locs. Maximum styling freedom. Book King Tea now!",
+  "heroHeadline": "Expert Micro Locks Installation in Houghton",
+  "heroSubheadline": "Precision Tiny Locs for Maximum Styling Freedom - R2500 Full Day Service",
+
+  "description": "Micro locs represent the pinnacle of dreadlock artistry - tiny, precise locs that offer unmatched versatility and styling options. At King Tea Dreadlocks in Houghton, we specialize in creating beautiful micro locs perfect for discerning clients who want the benefits of locked hair with maximum styling freedom. Our comprehensive 8-hour installation creates hundreds of individual tiny locs that can be styled in countless ways while maintaining a polished, professional appearance.\n\nFor Houghton's image-conscious professionals and style enthusiasts, micro locs are ideal. Unlike traditional dreadlocks, micro locs are significantly smaller (typically pencil-width or thinner), allowing you to wear them in elegant updos, flowing ponytails, intricate braids, or sophisticated buns. The smaller size means they look more similar to natural hair texture when styled, making them perfect for corporate environments and formal occasions while still providing the low-maintenance benefits of locked hair.\n\nOur micro loc installation is an intensive full-day process requiring patience, precision, and expertise. We use professional techniques including interlocking or two-strand twist methods to create uniform, well-sectioned locs that will mature beautifully over time. Every loc is carefully sized and placed to ensure even distribution across your scalp, creating a natural, balanced look that meets Houghton's high aesthetic standards.\n\nServing Houghton and surrounding affluent areas for over 10 years, we understand the commitment involved in starting micro locs. The R2500 investment covers the extensive time, advanced skill, and precision required to create hundreds of individual micro locs that will serve you for years or decades. This is more than a hairstyle - it's a lifestyle transformation that provides years of styling versatility and beautiful, manageable hair.",
+
+  "shortDescription": "Premium micro locs installation in Houghton for R2500. Expert 8-hour service creating hundreds of tiny, versatile locs. Maximum styling freedom perfect for professionals. Comprehensive aftercare included. 10+ years expertise serving Houghton's elite community.",
+
+  "pricing": {
+    "basePrice": "R2500",
+    "priceRange": "R2500 - R3500",
+    "currency": "ZAR",
+    "pricingNote": "R2500 for average length/density. Very long or extremely thick hair may cost extra. Consultation determines final pricing."
+  },
+
+  "duration": "8 hours (full day with breaks)",
+  "availability": "By appointment only. Book at least 2 weeks in advance. Saturday and weekday full-day appointments available.",
+
+  "benefits": [
+    "Maximum styling versatility - updos, braids, ponytails all possible",
+    "Professional appearance suitable for corporate settings",
+    "Low maintenance once established",
+    "Natural, refined aesthetic",
+    "Less weight on scalp than traditional locs",
+    "Can be colored and styled extensively",
+    "Suitable for all hair textures and types",
+    "Long-lasting results with proper care",
+    "Expert precision installation",
+    "Comprehensive aftercare guidance included"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Comprehensive Consultation",
+      "description": "We discuss your vision, lifestyle needs, and styling goals. We assess your hair texture and density, and determine optimal grid pattern and loc size. We answer all questions about the micro loc journey and set realistic expectations."
+    },
+    {
+      "step": 2,
+      "title": "Hair Preparation",
+      "description": "Your hair is thoroughly washed and prepared. We section and completely detangle your hair, ensuring it's in optimal condition for the locking process. This foundation work is crucial for creating uniform, well-formed micro locs."
+    },
+    {
+      "step": 3,
+      "title": "Precise Grid Pattern Creation",
+      "description": "We create a meticulous grid pattern across your entire scalp, marking where each micro loc will be placed. This systematic approach ensures even distribution, consistent loc size, and a natural-looking result. Proper sectioning is essential for long-term appearance."
+    },
+    {
+      "step": 4,
+      "title": "Micro Loc Installation",
+      "description": "Using professional interlocking or two-strand twist techniques, we create each individual micro loc. This is the most time-intensive phase, requiring 6-7 hours of focused, precise work. We work methodically section by section, ensuring every loc is uniform in size and properly secured."
+    },
+    {
+      "step": 5,
+      "title": "Quality Control & Refinement",
+      "description": "After installation, we carefully inspect every micro loc, ensuring consistency in size, tension, and formation. Any necessary adjustments are made to guarantee a flawless result that will mature beautifully over the coming months."
+    },
+    {
+      "step": 6,
+      "title": "Styling & Comprehensive Aftercare Education",
+      "description": "We style your new micro locs and provide extensive aftercare instructions, including washing schedules, maintenance techniques, what to expect during maturation, and how to style them. You leave fully educated on caring for your investment."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "30-minute pre-service consultation to discuss goals, assess hair, and plan installation. Bring reference photos if you have specific styling visions.",
+    "preparation": "Come with clean, detangled hair. Wear very comfortable clothing. Plan for full 8-hour day. Bring snacks, water, entertainment (phone, tablet, book, headphones). Prepare mentally for long process.",
+    "duringService": "Long but rewarding process. We take breaks every 2 hours for stretching, bathroom, refreshments. Some scalp tenderness is normal but should not be painful. Communicate any significant discomfort immediately.",
+    "aftercare": "Scalp may feel tight for 2-3 days. Locs will appear fuzzy and may shrink up to 50% in first months - this is completely normal. Full maturation takes 6-12 months. First retightening needed in 4-6 weeks."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Certified in micro loc installation techniques",
+    "Trained in sisterlocks-style methods",
+    "Expert in all hair textures",
+    "Hundreds of successful micro loc installations"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and micro locs",
+  "guarantees": [
+    "Professional, uniform installation",
+    "Precise grid pattern and sizing",
+    "Comprehensive aftercare support",
+    "Free consultation for maintenance questions within first 30 days",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1763347120796-f811f8d8337a?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional micro locs installation in Houghton",
+      "caption": "Expert Micro Locs Installation - King Tea Dreadlocks Houghton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1763347120836-5afd4a60fc01?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Beautiful micro locs styling versatility",
+        "caption": "Endless styling possibilities with micro locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1711637819201-1f2671641b4e?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional micro loc styling",
+        "caption": "Elegant, versatile micro locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1701796068999-c27721e036a2?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Micro locs grid pattern precision",
+        "caption": "Precision grid pattern for uniform locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Mature styled micro locs",
+        "caption": "Mature micro locs offer incredible versatility"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "What Are Micro Locs? Understanding This Premium Style",
+    "The King Tea Micro Loc Installation Process",
+    "Micro Locs vs Traditional Dreadlocks: Which is Right for You?",
+    "Styling Freedom: What You Can Do With Micro Locs",
+    "Micro Locs Maintenance and Long-Term Care in Houghton",
+    "Why Choose King Tea for Micro Locs in Houghton",
+    "Micro Locs FAQs - Everything You Need to Know"
+  ],
+
+  "faq": [
+    {
+      "question": "What's the difference between micro locs and sisterlocks?",
+      "answer": "Sisterlocks is a trademarked technique requiring certification, using a specific tool and grid pattern. Micro locs is a general term for very small locs created using various methods (interlocking, two-strand twists, braids, or coils). At King Tea, we create micro locs using professional interlocking techniques similar to sisterlocks but at a more accessible price point (R2500 vs R4000-6000 for sisterlocks). The visual result is comparable - tiny, versatile locs - but without the certification requirements and premium pricing. Perfect for Houghton clients who want the aesthetic without the sisterlocks cost."
+    },
+    {
+      "question": "How long does micro loc installation really take?",
+      "answer": "Micro loc installation typically takes 6-10 hours depending on your hair length, density, and texture. For most clients, we allocate a full 8-hour day with scheduled breaks every 2 hours. Very thick or very long hair may require additional time, occasionally extending to 9-10 hours. This is significantly longer than traditional loc installation (2-4 hours) because we're creating 3-5 times more individual locs (often 200-400 or more), each requiring precise sectioning and installation. The time investment results in superior, more versatile final product that serves you for years."
+    },
+    {
+      "question": "Can I get micro locs if I have relaxed or chemically treated hair?",
+      "answer": "Yes, with some considerations. We can install micro locs on relaxed, colored, or previously chemically treated hair, though hair should be in reasonably healthy condition. Severely damaged or over-processed hair may not hold locs well or could break during installation. If you're transitioning from relaxed to natural hair, micro locs are actually an excellent option as they allow you to gradually grow out your relaxed ends while maintaining a polished, professional look - perfect for Houghton's corporate environments. During consultation, we'll assess your hair's condition and advise on best approach."
+    },
+    {
+      "question": "How do I maintain micro locs and how often do they need retightening?",
+      "answer": "Micro locs require retightening every 4-8 weeks, depending on your hair growth rate and desired neatness level. For Houghton professionals who prefer very neat locs, monthly maintenance (R400-600 for 2-4 hours) works well. Those comfortable with some new growth can stretch to 6-8 weeks. During retightening, we address new growth at roots using interlocking or palm rolling. Between appointments, wash every 1-2 weeks using residue-free shampoo. Micro locs are actually lower maintenance than loose natural hair once established - no daily styling needed!"
+    },
+    {
+      "question": "Will micro locs damage my hair or hairline?",
+      "answer": "When properly installed and maintained, micro locs should not cause damage. The key is avoiding excessive tension during installation and maintenance. At King Tea, we ensure comfortable tension that secures locs without stressing your scalp or hairline - crucial for long-term loc health. Problems typically arise from DIY attempts, excessive tightness during retightening, or neglect. With our professional installation and proper maintenance (which we teach you), micro locs can actually protect your hair and promote healthy growth by minimizing daily manipulation. Many Houghton clients maintain healthy micro locs for 5-10+ years."
+    },
+    {
+      "question": "Why do micro locs cost R2500 when traditional locs cost R250?",
+      "answer": "The R2500 cost reflects the massive time investment (8 hours vs 2 hours), advanced skills required, and the hundreds of individual locs being created. Traditional loc installation creates perhaps 40-80 locs in 2 hours. Micro loc installation creates 200-400+ locs in 8 hours - that's 4x the work time and 5x more locs. Each requires precision sectioning, installation, and quality control. The cost also includes comprehensive consultation, professional grid design, and extensive aftercare education. Consider it an investment in years of styling versatility, professional appearance, and low-maintenance beauty. For Houghton's discerning clients, the quality and results justify the investment."
+    },
+    {
+      "question": "How long before micro locs look mature and fully locked?",
+      "answer": "Micro locs go through predictable stages. Initially (0-3 months), they'll appear neat and defined - perfect for Houghton's professional settings. Then comes the 'budding' stage (3-6 months) where they may look fuzzy and experience significant shrinkage (up to 50%). The 'teenage' stage (6-12 months) sees them beginning to mature and lock internally. Full maturation typically occurs at 12-24 months when locs are solid, cylindrical, and fully locked throughout. Throughout this entire journey, your locs will be beautiful and style able - just evolving in appearance. Many clients love the journey and the changes."
+    }
+  ],
+
+  "keywords": [
+    "micro locs",
+    "micro locks",
+    "tiny locs",
+    "small dreadlocks",
+    "sisterlocks style",
+    "professional loc installation",
+    "versatile dreadlocks"
+  ],
+
+  "localKeywords": [
+    "micro locs Houghton",
+    "micro locks Johannesburg",
+    "Houghton sisterlocks",
+    "micro loc specialist Houghton",
+    "small locs Houghton",
+    "professional loctician Houghton",
+    "King Tea micro locs"
+  ],
+
+  "serviceArea": "Houghton, Killarney, Norwood, Orange Grove, Oaklands, Highlands North, Waverley, Parktown, Westcliff, Melrose",
+  "nearbyLandmarks": [
+    "Nelson Mandela's Houghton Residence",
+    "Houghton Golf Club",
+    "Houghton Estate",
+    "Killarney Mall",
+    "The Residence shopping center"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Micro Locs Installation - R2500",
+  "ctaSecondary": "WhatsApp for Consultation",
+
+  "testimonials": [
+    {
+      "name": "Nomsa P.",
+      "location": "Houghton",
+      "text": "The micro locs King Tea installed are absolutely perfect! The precision and attention to detail were incredible. I can finally wear my hair up for work in elegant styles. Worth every rand and every hour!",
+      "rating": 5,
+      "service": "Micro Locks"
+    },
+    {
+      "name": "Jennifer M.",
+      "location": "Killarney",
+      "text": "Best hair decision I've ever made. My micro locs are gorgeous and so versatile. King Tea educated me on every step and the aftercare. Truly expert service. Highly recommend for Houghton professionals!",
+      "rating": 5,
+      "service": "Micro Locks"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "dreadlock-twist",
+    "invisible-locks"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 2-4 weeks before first wash (new locs need time to settle)",
+    "Use only residue-free, loc-safe shampoo",
+    "Sleep with satin or silk scarf/bonnet to minimize frizz",
+    "Avoid heavy oils and products that cause buildup",
+    "Don't pick or manipulate locs excessively",
+    "Schedule first retightening in 4-6 weeks",
+    "Expect significant shrinkage (up to 50%) in first 6 months - this is normal",
+    "Drink plenty of water and maintain healthy diet for hair growth",
+    "Be patient - full maturation takes 12-24 months",
+    "Embrace the journey and enjoy each stage"
+  ],
+
+  "contraindications": [
+    "Severe scalp conditions (seek medical treatment first)",
+    "Hair shorter than 5cm (2 inches)",
+    "Extremely damaged or brittle hair",
+    "Active hair loss or alopecia (consult first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R500 (non-refundable, applied to service cost)",
+    "cancellationPolicy": "72 hours notice required for cancellations or deposit is forfeited",
+    "reschedulingPolicy": "Reschedule once without penalty with 48 hours notice"
+  },
+
+  "seasonalNotes": "Allow extra drying time during Johannesburg's rainy summer season (November-March). Winter months (May-August) are ideal for installation as cooler, drier weather aids in initial locking and the full-day process is more comfortable.",
+  "specialOffers": "Package deal: Book micro loc installation + first 2 retightening appointments in advance, get 10% off total!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Micro Locs Installation",
+    "description": "Premium micro locs installation in Houghton. Expert 8-hour service creating tiny, versatile locs with maximum styling freedom.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houghton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Houghton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "2500",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

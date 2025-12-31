@@ -1,0 +1,277 @@
+{
+  "id": "twist-and-style-soweto",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Soweto",
+  "locationSlug": "soweto",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Twist & Style Soweto - Dreadlock Styling R200 | King Tea Dreads",
+  "metaDescription": "Professional dreadlock twist & style in Soweto from R200. Maintenance plus creative styling in 1.5 hours. Updos, braids, special occasions. Book 074 790 3768!",
+
+  "heroHeadline": "Dreadlock Twist & Style Service in Soweto",
+  "heroSubheadline": "Maintenance + Creative Styling - R200 for 1.5 Hours of Expert Care",
+
+  "description": "Why settle for just maintenance when you can have beautifully styled locs too? At King Tea Dreadlocks, our Twist & Style service combines professional retwisting with creative styling to give you locs that look absolutely stunning for any occasion.\n\nThis premium service is perfect for Soweto residents who want their locs maintained AND styled for special events, work presentations, weddings, parties, or just because you deserve to look your best. We start with thorough retwisting to address new growth and tighten your locs, then we create the style of your choice - elegant updos, intricate braided designs, high buns, half-up styles, or accessorized looks.\n\nWith over 10 years of dreadlock styling experience, we know how to work with locs of all lengths, thicknesses, and maturity levels. Our styling techniques are gentle yet secure, ensuring your look lasts days without damaging your locs. We can incorporate accessories like beads, wraps, or cuffs, or create clean, sophisticated styles perfect for professional environments.\n\nServing Soweto and greater Johannesburg, we understand that your locs are an expression of your identity and culture. Our Twist & Style service celebrates that while giving you the versatility to switch up your look. Whether you have traditional locs, sisterlocks, or freeform dreads, we'll create a style that makes you feel confident and beautiful.",
+
+  "shortDescription": "Dreadlock twist & style in Soweto for R200. Professional retwisting plus creative styling in 1.5 hours. Updos, braids, special occasion styles. Perfect for events or everyday elegance. Expert care from King Tea Dreadlocks. Book now - 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R200",
+    "priceRange": "R200",
+    "currency": "ZAR",
+    "pricingNote": "Includes full retwist plus styling. Very long locs or complex styles may require additional time."
+  },
+
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book in advance for special occasions.",
+
+  "benefits": [
+    "Complete maintenance plus beautiful styling",
+    "Perfect for special occasions and events",
+    "Versatile styling options - updos, braids, buns",
+    "Professional look for work or social settings",
+    "Gentle styling techniques that protect locs",
+    "Can incorporate beads, wraps, and accessories",
+    "Styles that last for days",
+    "Expert advice on maintaining your style",
+    "Affordable R200 price for premium service"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Style Selection",
+      "description": "We discuss your desired style, the occasion, and your loc characteristics. Whether you have a specific look in mind or want our expert recommendations, we'll plan the perfect style for you."
+    },
+    {
+      "step": 2,
+      "title": "Loc Assessment & Preparation",
+      "description": "We examine your locs' condition, length, and thickness to ensure they're suitable for your chosen style. Locs are detangled if needed and prepared for styling."
+    },
+    {
+      "step": 3,
+      "title": "Professional Retwisting",
+      "description": "We perform thorough root retwisting to address new growth and tighten your locs. This maintenance foundation ensures your styled locs look neat and polished."
+    },
+    {
+      "step": 4,
+      "title": "Creative Styling",
+      "description": "Using professional techniques, we create your chosen style - whether it's an elegant updo, braided design, high bun, twisted crown, or accessorized look. Each style is crafted to be secure yet gentle on your locs."
+    },
+    {
+      "step": 5,
+      "title": "Finishing Touches",
+      "description": "We add any desired accessories, smooth flyaways, and perfect every detail. Your style is set with appropriate products to ensure it lasts."
+    },
+    {
+      "step": 6,
+      "title": "Style Maintenance Education",
+      "description": "We teach you how to protect your style while sleeping, how long it should last, and how to refresh it if needed. We'll also schedule your next maintenance appointment."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring photos of styles you love! We'll discuss what's achievable with your loc length and type.",
+    "preparation": "Come with clean, dry locs. Wear a front-opening shirt if getting an updo to avoid messing it up when changing.",
+    "duringService": "You'll feel tension during twisting and some pulling during styling, but nothing painful. Relax and enjoy the transformation!",
+    "aftercare": "Your style can last 3-7 days or longer depending on the complexity. Sleep with a silk/satin scarf to preserve it."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock styling experience",
+    "Expert in creative loc designs",
+    "Trained in protective styling techniques",
+    "Knowledge of all loc types and textures",
+    "Experience with special occasion styling"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and styling",
+  "guarantees": [
+    "Professional retwist and styling",
+    "Gentle techniques that protect locs",
+    "Styles that last for days",
+    "Satisfaction guaranteed",
+    "Expert, creative service"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Woman with beautifully styled dreadlocks in Soweto",
+      "caption": "Expert Dreadlock Styling - King Tea Dreadlocks Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Woman with elegant styled dreadlocks",
+        "caption": "Elegant loc styling for any occasion"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Creative dreadlock braided style",
+        "caption": "Creative braided loc designs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Man with professionally styled locs",
+        "caption": "Professional styling for all genders"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Styled dreadlocks with accessories",
+        "caption": "Accessorized loc styles available"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Twist & Style Over Basic Maintenance?",
+    "Popular Dreadlock Styles We Create",
+    "The Complete Twist & Style Process",
+    "Styling Ideas for Different Occasions",
+    "Caring for Your Styled Locs",
+    "Twist & Style FAQs for Soweto Residents",
+    "Book Your Twist & Style Service Today"
+  ],
+
+  "faq": [
+    {
+      "question": "What's included in the R200 Twist & Style service?",
+      "answer": "The Twist & Style service includes everything in our basic R150 Twist service (full root retwisting, loc maintenance, product application) PLUS creative styling of your choice. This could be an updo, braided design, high bun, half-up style, twisted crown, or accessorized look. It's essentially two services in one - maintenance and styling - making it excellent value at R200 for 1.5 hours of expert care."
+    },
+    {
+      "question": "How long will my styled locs last?",
+      "answer": "Most styles last 3-7 days with proper care. Simple updos and buns can last a week or more, while intricate braided designs typically last 3-5 days. To maximize longevity, sleep with a silk or satin scarf, avoid excessive touching, and don't get your locs wet. The retwist portion lasts 4-6 weeks as usual, so you can wear your locs down between styled looks."
+    },
+    {
+      "question": "Can you style short locs or new locs?",
+      "answer": "Styling options depend on loc length and maturity. Very short locs (less than 10cm) have limited updo options but can still be accessorized or styled in creative ways with headbands, wraps, or partial styles. Medium to long locs offer the most versatility. During consultation, we'll show you what's achievable with your current loc length and suggest styles that will work beautifully."
+    },
+    {
+      "question": "Do I need to bring my own accessories?",
+      "answer": "We have a selection of beads, cuffs, and wraps available, but you're welcome to bring your own accessories if you have specific items you'd like incorporated into your style. If you're planning a wedding or special event and have particular accessories in mind, definitely bring them along. We can work with any accessories you provide."
+    },
+    {
+      "question": "Can men get the Twist & Style service?",
+      "answer": "Absolutely! Dreadlock styling isn't gender-specific. Many of our male clients in Soweto love the Twist & Style service for special occasions, professional photos, or just to switch up their look. Popular men's styles include high top buns, half-up styles, braided designs, and accessorized locs. We create masculine, stylish looks that suit your personal aesthetic."
+    },
+    {
+      "question": "Should I book Twist & Style for my wedding or important event?",
+      "answer": "Yes! The Twist & Style service is perfect for weddings, graduations, professional photos, important meetings, dates, parties, and any occasion where you want to look your absolute best. We recommend booking 1-2 weeks in advance for special events. If you want a trial run of a specific style before the big day, book a consultation appointment to discuss and test the look."
+    },
+    {
+      "question": "What if I just want styling without the retwist?",
+      "answer": "While the Twist & Style service is designed as a complete package, we can accommodate styling-only requests if your locs were recently retwisted (within 2 weeks). However, we find that most clients prefer the full service as freshly retwisted locs hold styles better and look neater. Speak with us about your specific needs and we'll find the best solution for you."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock styling",
+    "loc updo",
+    "dreadlock braids",
+    "loc twist and style",
+    "special occasion locs",
+    "creative loc styles",
+    "dreadlock accessories"
+  ],
+
+  "localKeywords": [
+    "dreadlock styling Soweto",
+    "loc updo Soweto",
+    "Soweto dreadlock specialist",
+    "twist and style Soweto",
+    "Soweto loc stylist",
+    "King Tea Dreadlocks Soweto",
+    "dreadlock wedding Johannesburg"
+  ],
+
+  "serviceArea": "Soweto, Diepkloof, Orlando, Meadowlands, Dobsonville, Kliptown, Pimville, surrounding townships",
+  "nearbyLandmarks": [
+    "Baragwanath Hospital",
+    "Soweto Towers",
+    "Vilakazi Street",
+    "FNB Stadium",
+    "Maponya Mall",
+    "Hector Pieterson Museum"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style - R200",
+  "ctaSecondary": "WhatsApp for Style Ideas",
+
+  "testimonials": [
+    {
+      "name": "Precious M.",
+      "location": "Soweto, Kliptown",
+      "text": "King Tea did my locs for my sister's wedding and I looked AMAZING! The updo was perfect, lasted the whole day, and I got so many compliments. Worth every rand!",
+      "rating": 5,
+      "service": "Twist & Style"
+    },
+    {
+      "name": "Bongani S.",
+      "location": "Soweto, Pimville",
+      "text": "I got the Twist & Style service for my graduation photos. My locs looked sharp and professional. King Tea really knows how to make locs look good!",
+      "rating": 5,
+      "service": "Twist & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "invisible-locks"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with silk or satin scarf to protect your style",
+    "Avoid getting locs wet to preserve the style",
+    "Don't touch or manipulate the style excessively",
+    "If flyaways appear, use small amount of gel to smooth them",
+    "Remove accessories gently when taking down the style",
+    "Style can be worn for 3-7 days depending on complexity",
+    "Schedule next retwist in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Very new locs (less than 2 months old) may have limited styling options",
+    "Severely damaged or fragile locs may not support certain styles",
+    "Scalp infections or irritation"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment. Book early for special events."
+  },
+
+  "seasonalNotes": "Summer weddings and December holiday season are busy times - book well in advance for special occasion styling during these periods.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Dreadlock Twist & Style Service in Soweto",
+    "description": "Professional dreadlock retwisting and creative styling service for Soweto residents. Maintenance plus beautiful styles for any occasion.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Soweto and Greater Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "200",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

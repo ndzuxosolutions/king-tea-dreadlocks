@@ -1,0 +1,272 @@
+{
+  "id": "twist-and-style-houghton",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Houghton",
+  "locationSlug": "houghton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Twist & Style Houghton - Premium Loc Styling R200 | King Tea",
+  "metaDescription": "Professional dreadlock twist and styling in Houghton from R200. Expert loc maintenance plus creative styling in 1.5 hours. Look your best. Book now!",
+  "heroHeadline": "Dreadlock Twist & Style Service in Houghton",
+  "heroSubheadline": "Complete Loc Maintenance + Creative Styling - R200 for 1.5 Hours",
+
+  "description": "Elevate your loc game with our comprehensive Twist & Style service at King Tea Dreadlocks in Houghton. This premium service combines expert root twisting with creative styling, perfect for Houghton's discerning clientele who demand both maintenance and aesthetic excellence. Whether you're preparing for a special event, important meeting, or simply want to look your absolute best, our Twist & Style service delivers outstanding results.\n\nOur service begins with thorough root twisting to tighten new growth and maintain your locs' neat appearance. But we don't stop there - our skilled stylists then create beautiful, sophisticated styles that complement your face shape, personal aesthetic, and occasion. From elegant updos perfect for Houghton's social scene to professional styles suitable for corporate settings, we customize each style to your needs.\n\nServing Houghton's affluent community for over 10 years, we understand that presentation matters. Your locs are an expression of your identity and lifestyle, and they deserve professional attention that goes beyond basic maintenance. Our stylists are experts in loc styling techniques including updos, ponytails, braided styles, buns, and accessorized looks. We work with all loc lengths and types, from shoulder-length to waist-length locs.\n\nThe 1.5-hour service provides ample time for both meticulous twisting and creative styling. We use premium loc-safe products that hold styles beautifully without causing buildup or damage. For R200, you receive complete transformation - from freshly twisted roots to a stunning finished style that makes you feel confident and beautiful. Perfect for busy Houghton professionals who want to look polished without spending hours styling themselves.",
+
+  "shortDescription": "Premium twist and style service in Houghton for R200. Professional root tightening plus creative styling in 1.5 hours. Perfect for special occasions, professional settings, or when you want to look your best. Expert loc styling with 10+ years experience serving Houghton.",
+
+  "pricing": {
+    "basePrice": "R200",
+    "priceRange": "R200 - R300",
+    "currency": "ZAR",
+    "pricingNote": "R200 for standard length with basic styling. Complex styles or very long locs may cost extra. Consultation provided."
+  },
+
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Booking recommended, especially for weekend appointments.",
+
+  "benefits": [
+    "Complete maintenance and styling in one appointment",
+    "Freshly twisted roots for neat appearance",
+    "Creative, professional styling options",
+    "Perfect for special events and occasions",
+    "Saves time compared to separate appointments",
+    "Expert styling techniques",
+    "Premium loc-safe products",
+    "Customized to your preferences",
+    "Long-lasting results",
+    "Confidence-boosting transformation"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Style Discussion",
+      "description": "We discuss your desired style, the occasion, and your preferences. We assess your loc length, texture, and condition to determine the best styling approach."
+    },
+    {
+      "step": 2,
+      "title": "Loc Assessment & Sectioning",
+      "description": "Your locs are examined and sectioned for systematic twisting. We identify any areas needing special attention and prepare for the maintenance phase."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting & Tightening",
+      "description": "We thoroughly twist your roots using expert palm rolling or two-strand technique, ensuring every loc is tight and neat from root to tip. This provides the foundation for beautiful styling."
+    },
+    {
+      "step": 4,
+      "title": "Style Creation",
+      "description": "Using your freshly twisted locs, we create your chosen style. This may include updos, braided patterns, buns, ponytails, or other creative arrangements. We use professional techniques for styles that last."
+    },
+    {
+      "step": 5,
+      "title": "Finishing & Accessorizing",
+      "description": "We add finishing touches, secure the style properly, and can incorporate accessories if desired. Every detail is perfected for a polished final look."
+    },
+    {
+      "step": 6,
+      "title": "Style Coaching",
+      "description": "We provide guidance on maintaining your style at home, how to sleep with it, and when to refresh. You leave with complete knowledge of your new look."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "5-10 minute style consultation. Bring reference photos if you have a specific look in mind. We'll advise what's achievable with your loc length and texture.",
+    "preparation": "Come with dry, clean locs. Wear a button-up shirt or zip-up to avoid disturbing your finished style when changing. Plan for 1.5 hours.",
+    "duringService": "Comfortable seated process. Twisting phase may involve some pulling sensation. Styling phase is relaxing. Communicate if you feel any discomfort.",
+    "aftercare": "Your styled locs should last 1-2 weeks depending on the style complexity. Sleep with a satin scarf. Avoid getting the style wet for maximum longevity."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in creative loc styling techniques",
+    "Trained in updo artistry and formal styling",
+    "Knowledge of all hair textures and loc types"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional twisting and styling",
+    "Secure, long-lasting styles",
+    "Premium products only",
+    "Satisfaction guaranteed or we'll restyle"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock styling in Houghton",
+      "caption": "Expert Twist & Style - King Tea Dreadlocks Houghton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Creative dreadlock updo styling",
+        "caption": "Elegant loc styling for any occasion"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional loc maintenance and styling",
+        "caption": "Complete transformation with twist and style"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658679-42d76fd167c0?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Styled dreadlocks for professional settings",
+        "caption": "Polished styles perfect for Houghton professionals"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763347120796-f811f8d8337a?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Beautiful loc styling results",
+        "caption": "Stunning results that boost confidence"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Twist & Style Over Basic Twisting?",
+    "Popular Loc Styles for Houghton's Social Scene",
+    "The King Tea Twist & Style Process",
+    "Best Occasions for Professional Loc Styling",
+    "Maintaining Your Styled Locs at Home",
+    "Twist & Style FAQs for Houghton Clients"
+  ],
+
+  "faq": [
+    {
+      "question": "What's the difference between Twist and Twist & Style?",
+      "answer": "Our basic Twist service (R150) focuses solely on root maintenance - tightening new growth and keeping locs neat. Twist & Style (R200) includes this same expert twisting PLUS creative styling. After twisting, we create an updo, ponytail, braided style, or other arrangement. Think of it as maintenance plus artistry. If you have a special event or want to look extra polished, Twist & Style is the way to go."
+    },
+    {
+      "question": "How long will my styled locs last?",
+      "answer": "Style longevity depends on the complexity and your activities. Simple ponytails or low buns can last 1-2 weeks. More intricate updos with pins and accessories typically last 3-7 days. We use techniques to maximize durability. Sleeping with a satin scarf and avoiding water will extend your style. Many Houghton clients get Twist & Style for weekend events and keep the style through the following week."
+    },
+    {
+      "question": "Can you style short locs or newly started locs?",
+      "answer": "Styling options increase with loc length. Very short locs (less than 6 inches) have limited styling options, though we can still create neat looks with strategic parting and minimal accessories. Medium-length locs (6-12 inches) open up more possibilities like small buns and partial updos. Long locs (12+ inches) can be styled in virtually any way. During consultation, we'll show you what's achievable with your current length."
+    },
+    {
+      "question": "Do you charge extra for complex styles or accessories?",
+      "answer": "Our base R200 price includes standard styling - professional updos, ponytails, buns, or braided arrangements. Very intricate styles requiring extensive pinning, accessories, or special techniques may incur a small additional fee (typically R50-100 extra). We'll always discuss this during your consultation before beginning. If you bring your own loc jewelry or accessories, we're happy to incorporate them at no extra charge."
+    },
+    {
+      "question": "Can I get Twist & Style for a wedding or special event?",
+      "answer": "Absolutely! Twist & Style is perfect for weddings, corporate events, gala dinners, or any special occasion in Houghton's social calendar. We recommend booking at least a week in advance for event styling, and bringing reference photos of styles you love. We can create everything from elegant formal updos to creative artistic styles. Many clients also book a trial run before major events to perfect the look."
+    },
+    {
+      "question": "Should I wash my locs before Twist & Style?",
+      "answer": "Yes, please wash your locs 1-2 days before your appointment and ensure they're completely dry. Clean locs twist better and hold styles longer. If you can't wash beforehand, we can add our Wash service (additional R50) before Twist & Style, though this extends your appointment time by 30 minutes."
+    },
+    {
+      "question": "Will styling damage my locs?",
+      "answer": "No! We use gentle techniques that won't damage your locs. Unlike tight braiding or harsh pulling, our styling methods work with your locs' natural movement. We avoid excessive tension and use loc-safe bobby pins and accessories that won't snag. Our goal is beautiful styles that protect and preserve your locs' health and integrity."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock styling",
+    "loc styling",
+    "dreadlock updo",
+    "loc twist and style",
+    "professional loc styling",
+    "dreadlock hairstyles",
+    "loc maintenance and styling"
+  ],
+
+  "localKeywords": [
+    "dreadlock styling Houghton",
+    "loc updo Houghton",
+    "Houghton loc salon",
+    "twist and style Houghton Johannesburg",
+    "professional loc styling Houghton",
+    "King Tea Dreadlocks Houghton",
+    "special event loc styling Houghton"
+  ],
+
+  "serviceArea": "Houghton, Killarney, Norwood, Orange Grove, Oaklands, Highlands North, Waverley, Parktown, Westcliff",
+  "nearbyLandmarks": [
+    "Nelson Mandela's Houghton Residence",
+    "Houghton Golf Club",
+    "Houghton Estate",
+    "Killarney Mall",
+    "The Residence shopping center"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Twist & Style - R200",
+  "ctaSecondary": "WhatsApp for Styling Consultation",
+
+  "testimonials": [
+    {
+      "name": "Zanele M.",
+      "location": "Houghton",
+      "text": "Got Twist & Style for a wedding and received so many compliments! King Tea created the most beautiful updo. My locs looked stunning and the style lasted the entire weekend. Absolutely worth it!",
+      "rating": 5,
+      "service": "Twist & Style"
+    },
+    {
+      "name": "David L.",
+      "location": "Killarney",
+      "text": "I get Twist & Style every month before important meetings. Always professional, always polished. King Tea understands what Houghton professionals need. Highly recommend!",
+      "rating": 5,
+      "service": "Twist & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "invisible-locks"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin or silk scarf to preserve the style",
+    "Avoid getting styled locs wet - use a shower cap",
+    "Don't manipulate or touch the style excessively",
+    "Avoid vigorous exercise that may cause sweating and style loosening",
+    "If pins are used, remove them carefully after 3-7 days",
+    "You can refresh the style yourself with light re-pinning between appointments"
+  ],
+
+  "contraindications": [
+    "Very fragile or damaged locs (may need repair first)",
+    "Active scalp conditions or severe irritation",
+    "Locs shorter than 4 inches (very limited styling options)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "Book early for holiday season (December) and wedding season (September-April) as slots fill quickly. Johannesburg's dry winter is ideal for long-lasting styles.",
+  "specialOffers": "Combine with Dye service for a complete transformation!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twist and Style Service",
+    "description": "Expert dreadlock twisting and creative styling in Houghton. Complete maintenance plus beautiful styles for any occasion.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houghton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Houghton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "200",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

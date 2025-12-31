@@ -1,0 +1,274 @@
+{
+  "id": "dreadlock-twist-orange-farm",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Orange Farm",
+  "locationSlug": "orange-farm",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Orange Farm - Expert Retwist R150 | King Tea",
+  "metaDescription": "Professional dreadlock twisting in Orange Farm from R150. Expert maintenance in 1 hour. Strengthen & tighten your locs. Call King Tea 074 790 3768!",
+  "heroHeadline": "Expert Dreadlock Twist Service in Orange Farm",
+  "heroSubheadline": "Maintain & Tighten Your Locs - R150 for 1 Hour of Expert Care",
+
+  "description": "Dreadlock twisting is essential maintenance for keeping your locs tight, neat, and well-formed. At King Tea Dreadlocks, we bring professional retwisting services to Orange Farm's vibrant community of 180,000 residents. Our expert twisting technique maintains and tightens your dreadlocks, addressing new growth at the roots and keeping your entire loc structure healthy and strong.\n\nRegular twisting is the foundation of beautiful, mature dreadlocks. Whether you're maintaining established locs or nurturing younger dreadlocks in Orange Farm, our R150 twist service provides comprehensive care that prevents unraveling, reduces frizz, and promotes even maturation. We understand that Orange Farm residents lead busy lives, which is why we've perfected a 1-hour service that delivers professional results without taking up your entire day.\n\nOur stylists have over 10 years of experience specializing in dreadlocks across all hair types and textures. We use proper tension—firm enough to tighten and secure your locs, but gentle enough to protect your scalp and hairline. Many Orange Farm clients have experienced traction alopecia from overly tight styling, so we're especially mindful of maintaining healthy tension that promotes growth rather than damage.\n\nServing Orange Farm and surrounding southern Johannesburg areas, we're proud to be part of this dynamic community's loc culture. Our affordable R150 pricing reflects our commitment to making professional loc care accessible to everyone. Book your retwist appointment today and experience why Orange Farm residents trust King Tea Dreadlocks for their loc maintenance.",
+
+  "shortDescription": "Expert dreadlock twisting in Orange Farm for R150. Professional retwist in 1 hour. Tighten roots, reduce frizz, and maintain beautiful locs. 10+ years experience. Serving Orange Farm's loc community. Call King Tea Dreadlocks at 074 790 3768 to book.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R200",
+    "currency": "ZAR",
+    "pricingNote": "Price may vary slightly based on loc length and density. Extra-long or very thick locs may incur additional charge. Consultation provided."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended for Orange Farm residents.",
+
+  "benefits": [
+    "Tightens new growth at the roots",
+    "Reduces frizz and flyaways",
+    "Maintains uniform loc structure",
+    "Prevents unraveling and loosening",
+    "Promotes even loc maturation",
+    "Protects hairline with healthy tension",
+    "Affordable R150 community pricing",
+    "Quick 1-hour service for busy Orange Farm schedules",
+    "Expert care from 10+ years loc specialists"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Loc Assessment",
+      "description": "We examine your locs to assess their current condition, maturation stage, and specific maintenance needs. This helps us determine the best twisting approach for your hair."
+    },
+    {
+      "step": 2,
+      "title": "Root Preparation",
+      "description": "We carefully section your locs and prepare the roots for twisting. Any buildup or debris around the roots is addressed to ensure clean, effective twisting."
+    },
+    {
+      "step": 3,
+      "title": "Expert Twisting Technique",
+      "description": "Using professional palm-rolling and twisting methods, we work through each loc systematically, tightening new growth and refreshing the entire loc structure. We use proper tension that secures without stressing your scalp."
+    },
+    {
+      "step": 4,
+      "title": "Edge and Hairline Care",
+      "description": "Special attention is paid to your hairline and edges, areas that are vulnerable to traction damage. We ensure these delicate areas are cared for with appropriate, gentle tension."
+    },
+    {
+      "step": 5,
+      "title": "Quality Check",
+      "description": "After twisting all locs, we inspect our work to ensure even tension, uniform appearance, and that all new growth has been properly addressed."
+    },
+    {
+      "step": 6,
+      "title": "Styling & Maintenance Advice",
+      "description": "We style your freshly twisted locs and provide personalized advice on how long to wait before washing, how to maintain the twist, and when to schedule your next retwist based on Orange Farm's climate."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Quick assessment of your loc condition, new growth, and any concerns you have about maintenance.",
+    "preparation": "Come with dry, clean locs if possible. Wear comfortable clothing for the 1-hour session.",
+    "duringService": "You'll feel gentle pulling and tension as we twist. This should be comfortable, never painful. Communicate immediately if you feel excessive tightness.",
+    "aftercare": "Your locs will look neat, tight, and refreshed. Avoid washing for 1-2 weeks to allow the twist to set. Sleep with a durag or satin scarf to maintain the fresh look."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in palm-rolling and twisting techniques",
+    "Trained in healthy tension methods",
+    "Serving Orange Farm and Johannesburg townships"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Healthy tension - no hairline damage",
+    "Even, professional twisting throughout",
+    "Satisfaction guaranteed",
+    "Long-lasting results",
+    "Community-focused care in Orange Farm"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock twisting service in Orange Farm",
+      "caption": "Expert Loc Twisting - King Tea Dreadlocks Orange Farm"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Man with freshly twisted dreadlocks",
+        "caption": "Fresh retwist for Orange Farm residents"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loc maintenance Orange Farm",
+        "caption": "Expert maintenance for all loc stages"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Healthy dreadlocks after twisting",
+        "caption": "Healthy, tight locs with professional care"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautiful dreadlock maintenance",
+        "caption": "Premium loc retwist services"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Dreadlock Twisting Matters in Orange Farm",
+    "Our Professional Twisting Process",
+    "How Often Should You Retwist Your Locs?",
+    "Healthy Tension vs. Damaging Tension",
+    "Dreadlock Twisting FAQs for Orange Farm Residents",
+    "Book Your Retwist in Orange Farm Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks retwisted in Orange Farm?",
+      "answer": "We recommend retwisting every 4-6 weeks for most clients. This timeline allows enough new growth to work with while preventing excessive looseness or frizz. Orange Farm's urban environment can mean more dust and buildup, so consistent maintenance is important. If your hair grows quickly, you may need retwisting every 4 weeks. Slower growth may allow 6-8 weeks between appointments. We'll help you determine the ideal schedule during your first visit based on your hair type, loc stage, and lifestyle."
+    },
+    {
+      "question": "Will frequent twisting damage my hairline or cause traction alopecia?",
+      "answer": "Not when done properly! At King Tea Dreadlocks, we use healthy tension that secures your locs without stressing your scalp or hairline. Many Orange Farm clients have come to us after experiencing hairline damage from other stylists who twist too tightly. We prioritize your long-term hair health over temporary neatness. Proper tension feels snug but never painful. Your hairline should never feel sore after a retwist. We're trained to protect your edges while still delivering beautiful, tight locs."
+    },
+    {
+      "question": "Can you twist all types of dreadlocks?",
+      "answer": "Yes! We twist all loc types and stages—from brand new starter locs to decade-old mature locs. We work with traditional twisted locs, freeform locs, interlocked locs, and even loc extensions. Whether your locs were started with twist, comb coil, sponge, or freeform methods, we have the expertise to maintain them properly. Orange Farm's diverse community means we work with all African hair textures daily, and we understand the unique needs of each."
+    },
+    {
+      "question": "What's the difference between twisting and palm rolling?",
+      "answer": "Both are maintenance techniques we use! Twisting (also called retwisting) involves sectioning the new growth at the root and twisting it to tighten the loc base. Palm rolling is a technique where we roll the entire loc between our palms to smooth it, encourage cylindrical shape, and tighten it overall. We typically use both during a full maintenance session—twisting the roots for new growth, then palm rolling the length for smoothness and shape. The combination gives you the best results."
+    },
+    {
+      "question": "Should I wash my locs before or after a retwist?",
+      "answer": "Ideally, wash your locs 2-3 days before your retwist appointment, so they're clean but completely dry. Clean locs are easier to work with and the results last longer. However, if your locs are dirty, we can wash them first (additional R50 charge). After retwisting, wait at least 1-2 weeks before washing to allow the twist to set and lock in properly. Orange Farm's climate means locs dry quickly, which is perfect for the setting process."
+    },
+    {
+      "question": "Why is retwisting R150 in Orange Farm?",
+      "answer": "R150 is our standard community price for professional dreadlock retwisting services. This reflects approximately 1 hour of expert work. We believe Orange Farm residents deserve the same quality loc care as any other Johannesburg neighborhood, at prices that respect our community's economic reality. This isn't charity or a discount—it's fair pricing for professional service. We build our business on trust, volume, and long-term relationships, not high margins."
+    },
+    {
+      "question": "Can I get my locs twisted and styled on the same day?",
+      "answer": "Absolutely! We offer a Twist & Style service (R200, 1.5 hours) that combines retwisting with creative styling options like updos, braided designs, or loc jewelry incorporation. This is perfect for Orange Farm clients who have events, photoshoots, or special occasions. The combination service saves you time and money compared to booking separately. Ask about our styling options when you book your appointment."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc retwist",
+    "dreadlock maintenance",
+    "palm rolling",
+    "loc tightening",
+    "root maintenance",
+    "professional retwist",
+    "loc care"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Orange Farm",
+    "loc retwist Orange Farm",
+    "Orange Farm dreadlock maintenance",
+    "retwist Orange Farm township",
+    "Orange Farm loc care",
+    "dreadlocks Orange Farm Johannesburg",
+    "King Tea retwist Orange Farm",
+    "affordable retwist Orange Farm"
+  ],
+
+  "serviceArea": "Orange Farm, Drieziek, Stretford, Golden Gardens, and surrounding southern Johannesburg areas",
+  "nearbyLandmarks": [
+    "Orange Farm Mall",
+    "Stretford Extension",
+    "Drieziek Township",
+    "Golden Gardens",
+    "Orange Farm Clinic"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Retwist - R150",
+  "ctaSecondary": "WhatsApp for Appointment",
+
+  "testimonials": [
+    {
+      "name": "Lerato N.",
+      "location": "Orange Farm",
+      "text": "King Tea's retwist is the best! My locs stay tight for weeks and my hairline is finally recovering from previous damage. Professional, affordable, and caring.",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Mandla S.",
+      "location": "Drieziek, Orange Farm",
+      "text": "Been getting my retwist here for 6 months. My locs have never looked better. The tension is perfect—tight but comfortable. Orange Farm's best loc specialist!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 1-2 weeks before washing to allow twist to set",
+    "Sleep with durag or satin scarf to maintain fresh look",
+    "Avoid excessive manipulation for first few days",
+    "Light oil application to scalp if needed (not heavy products)",
+    "Protect locs from dust in Orange Farm's environment",
+    "Schedule next retwist in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections or severe irritation",
+    "Recent chemical treatments (wait 2 weeks)",
+    "Scalp injuries or open wounds"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Orange Farm's dry winter (May-August) may require more frequent moisturizing between retwists. Summer humidity (November-February) can accelerate frizz, possibly requiring more frequent maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twist Service",
+    "description": "Expert dreadlock retwisting in Orange Farm. Tighten roots, maintain structure, protect hairline. 1-hour professional service.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orange Farm",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orange Farm and Southern Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# robots.txt for King Tea Dreadlocks
+User-agent: *
+Allow: /
+
+# High priority pages
+Allow: /services/
+Allow: /locations/
+
+# Sitemap
+Sitemap: https://kingteadreadlocks.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1

@@ -1,0 +1,271 @@
+{
+  "id": "dreadlock-repair-braamfontein",
+  "service": "Dread Repair",
+  "serviceSlug": "dreadlock-repair",
+  "location": "Braamfontein",
+  "locationSlug": "braamfontein",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Repair Braamfontein - Fix Damaged Locs R300",
+  "metaDescription": "Expert dreadlock repair in Braamfontein from R300. Fix thinning, breaking, or damaged locs. 2-hour professional restoration. Book King Tea Dreadlocks now!",
+  "heroHeadline": "Dreadlock Repair - Save Your Damaged Locs in Braamfontein",
+  "heroSubheadline": "Professional Loc Restoration - R300 for 2-Hour Expert Repair",
+
+  "description": "Don't give up on damaged, thinning, or breaking dreadlocks! At King Tea Dreadlocks in Braamfontein, we specialize in professional loc repair services that restore your precious locs to health and strength. For R300, our expert 2-hour repair service addresses common problems like thinning weak spots, breaking locs, unraveling sections, and damage from neglect or improper maintenance.\n\nDreadlock damage happens for many reasons - excessive tension during maintenance, chemical damage, physical breakage, neglect, or simply wear and tear over time. Students and young professionals in Braamfontein often discover loc problems after improper DIY maintenance or long periods without professional care. Whatever the cause, we have the expertise to repair and restore your locs rather than starting over.\n\nOur repair techniques include reinforcing weak spots, combining broken sections, filling in thin areas, securing unraveling tips, and addressing root problems. We use specialized methods developed over 10+ years of experience, ensuring repairs are strong, natural-looking, and long-lasting. The goal is making the repair invisible while strengthening the damaged area.\n\nYour dreadlocks represent years of growth, patience, and your personal journey. They're worth saving! Whether you're dealing with one problematic loc or multiple areas of concern, our professional repair service gives your locs new life. Students in Braamfontein appreciate our affordable R300 pricing that makes professional loc restoration accessible. Don't let damaged locs force you to cut them off - let us repair and restore them instead.",
+
+  "shortDescription": "Professional dreadlock repair service in Braamfontein for R300. Fix thinning, breaking, or damaged locs. Expert 2-hour restoration saves your precious locs. Reinforcement, combination, and rebuilding techniques. Don't cut them - repair them! Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R450",
+    "currency": "ZAR",
+    "pricingNote": "R300 for standard repairs (1-3 locs). Extensive damage to multiple locs may cost up to R450."
+  },
+
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book appointments for repair consultations.",
+
+  "benefits": [
+    "Save locs instead of cutting them off",
+    "Expert repair techniques",
+    "Reinforces weak and thin spots",
+    "Combines broken sections",
+    "Addresses unraveling and damage",
+    "Natural-looking invisible repairs",
+    "Prevents future breakage",
+    "Affordable loc salvation at R300"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Damage Assessment",
+      "description": "We carefully examine each damaged loc to understand the problem - thinning, breakage, unraveling, or structural issues. This assessment determines the best repair approach."
+    },
+    {
+      "step": 2,
+      "title": "Repair Strategy Planning",
+      "description": "Based on assessment, we develop a customized repair plan. Different damage types require different techniques - we explain what we'll do and the expected results."
+    },
+    {
+      "step": 3,
+      "title": "Loc Reinforcement",
+      "description": "For thin or weak spots, we use specialized techniques to add strength and thickness - crochet hooking, combining neighboring hair, or careful wrapping to build up the weakened area."
+    },
+    {
+      "step": 4,
+      "title": "Breakage Repair",
+      "description": "Broken locs are carefully combined, reattached, or rebuilt depending on the severity. We use techniques that create strong bonds while maintaining natural appearance."
+    },
+    {
+      "step": 5,
+      "title": "Root and Tip Security",
+      "description": "We secure loose roots and unraveling tips using appropriate methods. Proper root and tip maintenance prevents future damage and ensures the repair lasts."
+    },
+    {
+      "step": 6,
+      "title": "Final Strengthening & Care Plan",
+      "description": "Final touches to blend repairs seamlessly. We provide specific aftercare instructions and maintenance recommendations to prevent recurring damage."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Honest assessment of what's repairable and what's not. We'll show you the damage and explain our repair approach.",
+    "preparation": "Come with clean locs if possible. Some repairs require more time than others - we'll estimate accurately during consultation.",
+    "duringService": "You'll feel pulling and manipulation - necessary for effective repair. Some areas may be tender, especially if damage is severe.",
+    "aftercare": "Repaired locs need gentle care for 2-4 weeks. Avoid excessive tension, chemicals, or manipulation during healing period."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in loc damage restoration",
+    "Advanced repair techniques certified",
+    "Serving Braamfontein's loc community"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and repairs",
+  "guarantees": [
+    "Professional repair techniques",
+    "Natural-looking results",
+    "Honest assessment of repairability",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock repair service in Braamfontein",
+      "caption": "Expert Dreadlock Repair - King Tea Braamfontein"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock maintenance and repair",
+        "caption": "Professional loc repair techniques"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Healthy restored dreadlocks",
+        "caption": "Restored locs - strong and healthy"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1520336811552-42878b67d25f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Expert working on dreadlock repair",
+        "caption": "10+ years of repair expertise"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1666622833860-562f3a5caa59?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Repaired dreadlocks result",
+        "caption": "Save your locs - don't cut them"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Common Dreadlock Problems We Repair",
+    "Our Professional Loc Repair Process",
+    "Can Damaged Dreadlocks Be Saved?",
+    "Preventing Future Loc Damage",
+    "Dreadlock Repair FAQs for Braamfontein",
+    "Book Your Loc Repair in Braamfontein"
+  ],
+
+  "faq": [
+    {
+      "question": "What types of dreadlock damage can you repair?",
+      "answer": "We repair thinning weak spots, breaking or broken locs, unraveling sections, loose roots, damaged tips, locs damaged by chemicals or heat, neglected locs that have matted or merged, and locs weakened by over-tightening. The only damage we can't repair is if the loc has completely broken off at the root with no remaining hair. If there's any loc left, we can likely save and strengthen it. Bring your damaged locs in for honest assessment - we'll tell you what's possible."
+    },
+    {
+      "question": "How do you repair a thinning or breaking loc?",
+      "answer": "For thin spots, we use crochet techniques to pull in neighboring hairs and thicken the weak area, or we carefully combine part of an adjacent loc to add bulk and strength. For breaking locs, we use reinforcement wrapping, strategic combining, or reattachment techniques depending on where the break occurred. The goal is invisible, strong repairs that look natural and last. Our 10+ years of experience means we know which technique works best for each situation."
+    },
+    {
+      "question": "Will the repaired loc look different from my others?",
+      "answer": "Our goal is invisible repairs that blend seamlessly with your other locs. In most cases, repaired locs are indistinguishable from healthy ones after healing (2-4 weeks). Very severe repairs might show slight differences initially, but these blend over time as the loc matures. We're honest during consultation about expected results. Most Braamfontein clients are thrilled with how natural their repaired locs look - friends can't tell which ones were damaged!"
+    },
+    {
+      "question": "How long do repairs last?",
+      "answer": "With proper care, professionally repaired locs should last as long as your other locs - years or even decades. The key is following aftercare instructions and addressing the cause of damage (whether it was over-tightening, chemicals, neglect, etc.). Repaired areas are often stronger than before because of the reinforcement work. We provide specific guidance on preventing re-damage. Many of our Braamfontein clients have repairs from years ago that are still solid and strong."
+    },
+    {
+      "question": "Can you repair locs I damaged trying to maintain them myself?",
+      "answer": "Absolutely! DIY maintenance gone wrong is one of the most common repair needs we see from Braamfontein students. Whether you over-twisted, used inappropriate products, crocheted too aggressively, or caused other damage trying to save money, we can usually fix it. No judgment - we understand budget constraints! Better to get professional repair now than let the damage worsen. Bring in your DIY disasters and we'll restore them professionally."
+    },
+    {
+      "question": "Is R300 per loc or for the whole repair session?",
+      "answer": "R300 is for a standard repair session addressing 1-3 problematic locs. If you have extensive damage affecting many locs, the cost may be R350-R450 depending on severity and time required. We'll provide accurate pricing during assessment before starting work. Most students in Braamfontein need repairs for just a few locs (often one weak spot or one broken loc), which falls within the R300 base price."
+    },
+    {
+      "question": "How can I prevent my locs from getting damaged in the future?",
+      "answer": "Common causes of damage: over-tightening during maintenance (use gentler tension), using products with buildup (stick to residue-free options), neglecting maintenance for too long (get professional care every 6-8 weeks), chemical damage (avoid harsh dyes or relaxers near locs), and physical breakage (protect locs at night with satin). During your repair appointment, we'll identify what caused your specific damage and give you personalized prevention strategies. Prevention is always better (and cheaper!) than repair."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock repair",
+    "loc repair",
+    "fix damaged dreadlocks",
+    "thin loc repair",
+    "broken loc fix",
+    "dreadlock restoration",
+    "loc damage repair"
+  ],
+
+  "localKeywords": [
+    "dreadlock repair Braamfontein",
+    "loc repair Braamfontein",
+    "fix damaged locs Johannesburg",
+    "Wits loc repair",
+    "broken dreadlocks Braamfontein",
+    "save damaged locs Braamfontein",
+    "King Tea repair"
+  ],
+
+  "serviceArea": "Braamfontein, Wits University, Parktown, Hillbrow, Newtown, Johannesburg CBD",
+  "nearbyLandmarks": [
+    "Wits University",
+    "Constitution Hill",
+    "Braamfontein Precinct",
+    "Origins Centre",
+    "Johannesburg Art Gallery"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Dreadlock Repair - R300",
+  "ctaSecondary": "WhatsApp Photos of Damage",
+
+  "testimonials": [
+    {
+      "name": "Karabo M.",
+      "location": "Braamfontein",
+      "text": "I had two locs that were so thin I thought I'd have to cut them. King Tea saved them! Can't even tell which ones were repaired now. Absolutely incredible work!",
+      "rating": 5,
+      "service": "Dread Repair"
+    },
+    {
+      "name": "Michelle L.",
+      "location": "Wits Student",
+      "text": "Damaged my locs trying to maintain them myself during lockdown. King Tea repaired the damage professionally and taught me how to prevent it. My locs are healthy again!",
+      "rating": 5,
+      "service": "Dread Repair"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "crotchet-dreadlocks",
+    "dreadlock-wash"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing for 1-2 weeks after repair to allow healing",
+    "No twisting or manipulation of repaired areas for 2 weeks",
+    "Sleep with satin/silk protection",
+    "Avoid excessive tension on repaired locs",
+    "Don't apply heavy products to repair areas",
+    "Schedule gentle maintenance in 6-8 weeks",
+    "Follow prevention guidance to avoid re-damage"
+  ],
+
+  "contraindications": [
+    "Locs completely broken off at root (cannot repair)",
+    "Active scalp infections (treat medically first)",
+    "Locs scheduled for removal (repair not worthwhile)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please call if you can't make your appointment",
+    "reschedulingPolicy": "Flexible rescheduling available"
+  },
+
+  "seasonalNotes": "Peak repair season after summer (January-February) when locs may be sun-damaged or neglected during holidays.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Dreadlock Repair Service",
+    "description": "Professional dreadlock repair and restoration in Braamfontein. Fix thinning, breaking, or damaged locs from R300.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braamfontein",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Braamfontein and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "id": "crotchet-and-style-houghton",
+  "service": "Crotchet & Style",
+  "serviceSlug": "crotchet-and-style",
+  "location": "Houghton",
+  "locationSlug": "houghton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Crochet & Style Houghton - Premium Loc Service R300 | King Tea",
+  "metaDescription": "Professional crochet and styling in Houghton from R300. Expert crochet technique plus creative styling in 2.5 hours. Instant beautiful locs. Book now!",
+  "heroHeadline": "Crochet & Style Service in Houghton",
+  "heroSubheadline": "Instant Locs + Professional Styling - Complete Transformation R300",
+
+  "description": "Experience the ultimate dreadlock transformation with our Crochet & Style service at King Tea Dreadlocks in Houghton. This comprehensive 2.5-hour service combines expert crochet installation or maintenance with creative professional styling, perfect for Houghton's discerning clients who demand excellence. Whether you're getting brand new crochet locs or maintaining existing ones, we finish with beautiful styling that makes you feel confident and stunning.\n\nOur service begins with the crochet technique - using specialized hooks to create tight, mature-looking locs or tighten existing ones. The crochet method provides immediate results, creating the rope-like texture characteristic of well-maintained dreadlocks. But we don't stop at maintenance - our skilled stylists then create sophisticated styles tailored to your preferences, occasion, and facial features. From elegant updos perfect for Houghton's social events to professional styles for corporate settings, we customize each look.\n\nServing Houghton's affluent community for over 10 years, we understand that presentation matters. This service is ideal for special occasions, important meetings, or when you simply want to look your absolute best. The crochet technique ensures neat, tight locs while the styling component showcases your locs in their best light. We work with all loc lengths and can create everything from simple elegant ponytails to intricate braided updos.\n\nFor R300, you receive complete transformation - from freshly crocheted, tight locs to a stunning finished style. The investment reflects the time, expertise, and premium results. Perfect for busy Houghton professionals who want both maintenance and styling in one efficient appointment. Walk in needing loc care, walk out ready for any occasion.",
+
+  "shortDescription": "Premium crochet and style service in Houghton for R300. Professional crochet technique plus creative styling in 2.5 hours. Perfect for special events, professional settings, or complete transformation. Expert service with 10+ years experience serving Houghton's elite.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R450",
+    "currency": "ZAR",
+    "pricingNote": "R300 for standard service. Very long/thick locs or complex styles may cost extra. Full consultation provided."
+  },
+
+  "duration": "2.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Advanced booking strongly recommended.",
+
+  "benefits": [
+    "Complete crochet maintenance and styling in one appointment",
+    "Instant tight, mature-looking locs",
+    "Professional creative styling",
+    "Perfect for special occasions and events",
+    "Time-efficient comprehensive service",
+    "Expert crochet hook technique",
+    "Premium styling expertise",
+    "Customized to your preferences",
+    "Long-lasting beautiful results",
+    "Confidence-boosting transformation"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Comprehensive Consultation",
+      "description": "We discuss your loc maintenance needs and desired final style. We assess your hair/locs, understand the occasion or purpose, and plan both the crochet work and styling approach."
+    },
+    {
+      "step": 2,
+      "title": "Crochet Work - Installation or Maintenance",
+      "description": "Using specialized crochet hooks, we either install new locs or perform thorough maintenance on existing locs. This includes tightening roots, incorporating loose hairs, and creating uniform, tight locs throughout your head."
+    },
+    {
+      "step": 3,
+      "title": "Quality Check & Refinement",
+      "description": "We review all crochet work to ensure every loc is properly tightened, uniformly shaped, and ready for styling. Any necessary adjustments are made for perfection."
+    },
+    {
+      "step": 4,
+      "title": "Style Creation",
+      "description": "Using your freshly crocheted locs, we create your chosen style. This may include updos, braided patterns, buns, ponytails, or other creative arrangements using professional techniques for lasting results."
+    },
+    {
+      "step": 5,
+      "title": "Finishing Touches",
+      "description": "We perfect every detail, secure the style properly, and can add accessories if desired. Your look is refined to polished perfection."
+    },
+    {
+      "step": 6,
+      "title": "Aftercare & Style Coaching",
+      "description": "We provide comprehensive guidance on maintaining both your crocheted locs and your style, including sleeping techniques, refresh tips, and when to schedule your next appointment."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "10-15 minute comprehensive consultation. Bring reference photos for your desired style. We'll discuss what's achievable with your loc length and condition.",
+    "preparation": "Come with clean hair/locs. Wear button-up clothing. Plan for 2.5 hours. Bring water and snacks if needed.",
+    "duringService": "Crochet phase involves some pulling sensation. Styling phase is more relaxing. Overall comfortable process with impressive results. Communicate any discomfort.",
+    "aftercare": "Your locs will look immediately polished and your style stunning. Avoid water for 24-48 hours. Sleep with satin scarf. Style should last 1-2 weeks depending on complexity."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in crochet hook technique",
+    "Professional styling certification",
+    "Trained in all hair textures and loc types"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional crochet and styling",
+    "Secure, long-lasting styles",
+    "Premium techniques and products",
+    "Satisfaction guaranteed or we'll restyle"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1711637819201-1f2671641b4e?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional crochet and styling service in Houghton",
+      "caption": "Expert Crochet & Style - King Tea Dreadlocks Houghton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1763347120836-5afd4a60fc01?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Beautiful crochet loc styling",
+        "caption": "Stunning styled crochet locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1701796068999-c27721e036a2?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional loc updo styling",
+        "caption": "Elegant crochet loc updos for special occasions"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1760808573849-040782b429cd?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Crochet dreadlock maintenance",
+        "caption": "Expert crochet technique for tight locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1718502880900-76a0913c23ed?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Complete loc transformation",
+        "caption": "Complete transformation with crochet and style"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Crochet & Style for Your Locs?",
+    "The Complete Crochet & Style Experience",
+    "Perfect Occasions for Crochet & Style Service",
+    "What to Expect from Your Transformation",
+    "Maintaining Your Crocheted and Styled Locs",
+    "Crochet & Style FAQs for Houghton Clients"
+  ],
+
+  "faq": [
+    {
+      "question": "What's included in the Crochet & Style service?",
+      "answer": "This comprehensive service includes thorough crochet work (either installation for new locs or maintenance for existing locs) PLUS professional styling. We use the crochet hook to tighten your entire head, creating neat, tight, mature-looking locs, then create a beautiful style such as an updo, bun, braided arrangement, or other creative look. It's complete transformation - both maintenance and artistry in one 2.5-hour appointment. Perfect for special events or when you want to look your absolute best."
+    },
+    {
+      "question": "How long will my style last after Crochet & Style?",
+      "answer": "The crochet maintenance itself lasts 4-6 weeks before new growth requires attention. The styling component typically lasts 1-2 weeks depending on complexity. Simple styles like ponytails can last longer, while intricate updos with pins may last 3-7 days. The beauty is that your locs themselves look freshly maintained for weeks, and you can restyle them yourself or return for another Crochet & Style session when desired."
+    },
+    {
+      "question": "Can I get Crochet & Style if I'm just starting my loc journey?",
+      "answer": "Absolutely! Crochet & Style is perfect for new loc installations. We'll create your locs using the crochet method (giving you instant, mature-looking locs) then immediately style them beautifully. You walk out with brand new locs that already look polished and professional - no awkward growing-out phase. For R300, you get both installation and styling, making it excellent value for first-time loc wearers who want immediate impressive results."
+    },
+    {
+      "question": "Is this service good for weddings or formal events?",
+      "answer": "Yes, Crochet & Style is excellent for formal occasions! Many Houghton clients book this for weddings, corporate galas, awards ceremonies, and important social events. The crochet ensures your locs are perfectly tight and neat, while the styling creates elegant, sophisticated looks appropriate for formal settings. We recommend booking 1-2 weeks before major events and bringing reference photos of your desired style."
+    },
+    {
+      "question": "Why does this cost R300 when basic crochet is R250?",
+      "answer": "The additional R50 covers the professional styling component. While basic Crochet (R250) focuses solely on tightening and maintaining your locs, Crochet & Style (R300) adds creative styling that takes additional time, skill, and artistry. You're paying for both technical maintenance and aesthetic transformation. Given that a separate Twist & Style service is R200, getting both crochet maintenance and styling for R300 is actually excellent value."
+    },
+    {
+      "question": "Can you create any style with crochet locs?",
+      "answer": "Styling options depend on your loc length and condition. Short to medium locs can be styled into ponytails, small buns, and strategic part-based looks. Medium to long locs open up full updo possibilities, braided styles, and elaborate arrangements. During consultation, we'll discuss what's achievable with your specific locs and show you options. Our Houghton stylists are experts at maximizing the potential of every loc length."
+    },
+    {
+      "question": "How often should I get the Crochet & Style service?",
+      "answer": "For maintenance purposes, crochet work should be done every 4-6 weeks. Whether you add styling each time is personal preference and budget. Some Houghton clients do full Crochet & Style monthly for consistent polished appearance. Others alternate between basic Crochet (R250) and splurge on Crochet & Style (R300) before special occasions. We can help you develop a maintenance schedule that fits your lifestyle and appearance goals."
+    }
+  ],
+
+  "keywords": [
+    "crochet and style",
+    "crochet loc styling",
+    "dreadlock crochet styling",
+    "instant locs with styling",
+    "professional loc styling",
+    "crochet updo",
+    "styled dreadlocks"
+  ],
+
+  "localKeywords": [
+    "crochet and style Houghton",
+    "loc styling Houghton",
+    "crochet locs Houghton Johannesburg",
+    "professional loc service Houghton",
+    "dreadlock styling Houghton",
+    "King Tea Dreadlocks Houghton",
+    "special event locs Houghton"
+  ],
+
+  "serviceArea": "Houghton, Killarney, Norwood, Orange Grove, Oaklands, Highlands North, Waverley, Parktown, Westcliff",
+  "nearbyLandmarks": [
+    "Nelson Mandela's Houghton Residence",
+    "Houghton Golf Club",
+    "Houghton Estate",
+    "Killarney Mall",
+    "The Residence"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet & Style - R300",
+  "ctaSecondary": "WhatsApp for Style Consultation",
+
+  "testimonials": [
+    {
+      "name": "Precious K.",
+      "location": "Houghton",
+      "text": "Got Crochet & Style for my sister's wedding - absolutely stunning! King Tea's crochet technique made my locs so tight and neat, and the updo was perfection. Received endless compliments!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    },
+    {
+      "name": "James M.",
+      "location": "Norwood",
+      "text": "I get this service monthly before important board meetings. My locs always look impeccable - tight, professional, perfectly styled. Worth every cent. King Tea is the best in Johannesburg!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "twist-and-style",
+    "invisible-locks"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin or silk scarf to preserve style and minimize frizz",
+    "Avoid getting styled locs wet - use shower cap",
+    "Don't manipulate or excessively touch the style",
+    "Wait 24-48 hours before any water contact",
+    "If pins are used, remove carefully after 3-7 days",
+    "Schedule next crochet maintenance in 4-6 weeks",
+    "You can refresh simple styles yourself between appointments"
+  ],
+
+  "contraindications": [
+    "Severely damaged or fragile locs",
+    "Active scalp infections or conditions",
+    "Hair shorter than 3 inches (for new installations)",
+    "Extreme scalp sensitivity"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R100 (non-refundable, applied to service)",
+    "cancellationPolicy": "48 hours notice required or deposit forfeited",
+    "reschedulingPolicy": "Reschedule once without penalty with 48 hours notice"
+  },
+
+  "seasonalNotes": "Book early for December holidays and wedding season (September-April). Johannesburg's dry winter provides ideal conditions for long-lasting styles.",
+  "specialOffers": "Package deal: Book 3 Crochet & Style appointments in advance, get 10% discount!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Crochet and Style Service",
+    "description": "Expert crochet dreadlock maintenance and professional styling in Houghton. Complete transformation with tight locs and beautiful styles.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houghton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Houghton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

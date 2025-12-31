@@ -1,0 +1,264 @@
+{
+  "id": "dreadlock-twist-boksburg",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Boksburg",
+  "locationSlug": "boksburg",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Boksburg - Expert Loc Twisting R150 | King Tea",
+  "metaDescription": "Professional dreadlock twisting in Boksburg from R150. Expert maintenance to tighten and maintain your locs in 1 hour. Call King Tea 074 790 3768 today!",
+  "heroHeadline": "Expert Dreadlock Twist Service in Boksburg",
+  "heroSubheadline": "Maintain & Tighten Your Locs Professionally - R150 for 1 Hour Service",
+
+  "description": "Regular twisting is the foundation of healthy, well-maintained dreadlocks. At King Tea Dreadlocks, we provide expert loc twisting services to Boksburg residents who want their dreadlocks to look neat, tight, and professional. Our specialized twisting technique maintains your loc structure while promoting healthy growth and preventing loosening.\n\nBoksburg professionals and loc enthusiasts trust King Tea for consistent, quality maintenance. Whether you're preparing for an important meeting at East Rand Mall businesses or simply maintaining your signature look, our twisting service ensures your locs always represent you well. We understand that dreadlocks require regular maintenance to look their best, and our 1-hour service fits seamlessly into your Boksburg lifestyle.\n\nOur expert twist technique addresses new growth at the roots, tightens loose sections, and maintains the cylindrical shape of mature locs. Unlike amateur twisting that can cause breakage or thinning, we use controlled tension and proper technique to strengthen your locs while encouraging healthy growth. Each session includes assessment of your loc health, identification of any problem areas, and professional advice on maintaining your locs between appointments.\n\nServing the East Rand community for over 10 years, King Tea Dreadlocks has perfected the art of loc maintenance. We work with all loc types - from traditional twists to sisterlocks, from new starter locs to decade-old mature locs. Our twisting service is suitable for all hair textures and can be customized to your specific needs. Regular twisting every 4-8 weeks keeps your Boksburg locs looking fresh, neat, and professionally maintained.",
+
+  "shortDescription": "Professional dreadlock twisting in Boksburg for R150. Expert 1-hour service to tighten and maintain your locs. All hair types welcome. 10+ years experience. Prevents loosening and promotes healthy growth. Call 074 790 3768 to book!",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R200",
+    "currency": "ZAR",
+    "pricingNote": "Price may vary slightly based on loc length and density. Very long or thick locs may incur small additional charge."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, flexible scheduling. Call 074 790 3768 for appointments.",
+
+  "benefits": [
+    "Maintains neat, professional appearance",
+    "Tightens loose sections and new growth",
+    "Prevents loc thinning and breakage",
+    "Promotes healthy loc development",
+    "Works with all hair types and textures",
+    "Expert technique prevents damage",
+    "Strengthens loc structure",
+    "Affordable R150 pricing",
+    "Convenient 1-hour service for busy Boksburg schedules",
+    "10+ years professional expertise"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Loc Health Assessment",
+      "description": "We examine your locs to assess their condition, identify areas needing attention, and determine the best twisting approach for your specific loc type and hair texture."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning & Preparation",
+      "description": "Your locs are carefully sectioned to ensure systematic coverage. We identify locs that need extra attention and prepare your hair for the twisting process."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting",
+      "description": "Using expert palm-rolling or interlocking techniques (depending on your loc type), we address new growth at the roots, incorporating loose hair into the loc structure."
+    },
+    {
+      "step": 4,
+      "title": "Loc Tightening",
+      "description": "We work through each loc, applying controlled twisting motions to tighten loose sections while maintaining healthy tension. This strengthens the loc without causing stress or breakage."
+    },
+    {
+      "step": 5,
+      "title": "Problem Area Treatment",
+      "description": "Any thin spots, weak areas, or loose sections receive special attention. We use techniques to reinforce these areas and prevent future problems."
+    },
+    {
+      "step": 6,
+      "title": "Final Styling & Advice",
+      "description": "Your locs are styled and we provide personalized advice on maintenance, scheduling your next twist, and caring for your locs between Boksburg appointments."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief discussion about your loc maintenance routine and any concerns you have about specific locs or areas.",
+    "preparation": "Come with dry, clean locs if possible. Wear comfortable clothing for the 1-hour service.",
+    "duringService": "You'll feel gentle pulling and tension as we twist - this is normal and should not be painful. Communicate if you experience discomfort.",
+    "aftercare": "Your locs will feel tighter and look neater. Some slight scalp tenderness for 24 hours is normal. Avoid washing for 2-3 days to allow locs to set."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock maintenance expertise",
+    "Trained in multiple twisting techniques",
+    "Expert in all hair types and textures",
+    "Specialist in loc health and repair"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional, controlled tension",
+    "No damage or excessive thinning",
+    "Neat, uniform results",
+    "Expert advice on loc care",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock twisting service in Boksburg",
+      "caption": "Expert Loc Twisting - King Tea Dreadlocks Boksburg"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Neat twisted dreadlocks after professional maintenance",
+        "caption": "Perfectly maintained locs after twisting"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock root twisting technique",
+        "caption": "Expert root twisting technique"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Well-maintained mature dreadlocks",
+        "caption": "Healthy, well-maintained locs"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Loc Twisting is Essential in Boksburg",
+    "Our Professional Dreadlock Twist Process",
+    "Benefits of Expert Loc Maintenance",
+    "Twisting vs Other Maintenance Methods",
+    "How Often Should Boksburg Residents Get Locs Twisted?",
+    "Book Your Professional Twist in Boksburg"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my locs twisted in Boksburg?",
+      "answer": "Most people need twisting every 4-8 weeks depending on hair growth rate and desired neatness level. Fast-growing hair may require monthly maintenance, while slower growth can extend to 6-8 weeks. Boksburg's climate and your lifestyle also factor in - if you're very active or wash frequently, you might need more frequent twisting. We'll assess your specific needs and recommend an optimal schedule."
+    },
+    {
+      "question": "Will twisting damage my dreadlocks or cause thinning?",
+      "answer": "Not when done professionally by King Tea Dreadlocks. Our expert technique uses controlled, appropriate tension that maintains locs without causing damage. Damage typically occurs from excessive tension, DIY attempts, or inexperienced stylists. We've been maintaining Boksburg locs for 10+ years and understand exactly how much tension is healthy for different hair types and loc stages."
+    },
+    {
+      "question": "Can you twist new starter locs or only mature dreadlocks?",
+      "answer": "We twist locs at all stages! New starter locs (0-6 months) require gentle twisting to establish their structure without loosening. Mature locs need maintenance twisting to address new growth and keep them neat. We adjust our technique based on your loc age, ensuring optimal results whether your locs are brand new or decades old."
+    },
+    {
+      "question": "What's the difference between palm rolling and interlocking?",
+      "answer": "Palm rolling involves rolling the loc between your palms to tighten it and train the hair to stay cylindrical. It's gentler and works well for most loc types. Interlocking uses a tool to pull the loc end through the root, creating a tighter, more permanent lock. We use the method best suited to your loc type, hair texture, and maintenance goals, and we'll explain which we recommend for your Boksburg locs."
+    },
+    {
+      "question": "Should I wash my locs before or after twisting?",
+      "answer": "Ideally, wash your locs 1-2 days before twisting so they're clean but not freshly washed. Freshly washed locs can be more difficult to grip and twist effectively. After twisting, wait 2-3 days before washing to allow the new twist to set properly. This timing ensures the best results and longest-lasting maintenance for your Boksburg locs."
+    },
+    {
+      "question": "Do you offer twisting for all loc types and hair textures?",
+      "answer": "Absolutely! We work with traditional locs, sisterlocks, microlocs, freeform locs, and everything in between. We also maintain locs on all hair textures - African, Caucasian, Asian, and mixed. Each hair type and loc style requires specific expertise, which we've developed over 10+ years serving Boksburg's diverse community. All hair types and loc styles are welcome at King Tea Dreadlocks."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc twisting",
+    "dreadlock maintenance",
+    "loc retwist",
+    "palm rolling",
+    "dreadlock tightening",
+    "loc root maintenance"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Boksburg",
+    "loc maintenance Boksburg",
+    "Boksburg dreadlock service",
+    "East Rand loc twisting",
+    "retwist Boksburg",
+    "Boksburg loctician",
+    "King Tea Boksburg"
+  ],
+
+  "serviceArea": "Boksburg, Benoni, Brakpan, Germiston, Kempton Park, East Rand",
+  "nearbyLandmarks": [
+    "East Rand Mall",
+    "Boksburg Lake",
+    "Carnival City",
+    "Boksburg Stadium",
+    "OR Tambo Airport area"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Loc Twist - R150",
+  "ctaSecondary": "WhatsApp for Appointment",
+
+  "testimonials": [
+    {
+      "name": "Mandla S.",
+      "location": "Boksburg",
+      "text": "King Tea has been twisting my locs for 2 years. Always neat, professional results. My locs have never looked better! Best loctician in the East Rand.",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Zanele N.",
+      "location": "Germiston",
+      "text": "Finally found a loctician who doesn't damage my locs! King Tea's twisting technique is perfect - tight roots but no thinning. Worth the drive from Germiston!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing locs for 2-3 days after twisting to allow them to set",
+    "Sleep with a satin or silk scarf/bonnet to protect fresh twists",
+    "Avoid heavy manipulation for 48 hours",
+    "Light oil on scalp is fine, but avoid heavy products on locs",
+    "Some scalp tenderness for 24 hours is normal",
+    "Schedule next twist in 4-8 weeks depending on growth rate"
+  ],
+
+  "contraindications": [
+    "Severe scalp inflammation or infection",
+    "Recent scalp injury or surgery",
+    "Extremely fragile or damaged locs (repair service recommended first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "Gauteng's dry winter may require light scalp oil after twisting. Summer sweating may require more frequent maintenance appointments.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twist Service",
+    "description": "Expert dreadlock twisting and maintenance in Boksburg. Tighten roots, maintain structure, promote healthy growth.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Boksburg",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Boksburg and East Rand",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

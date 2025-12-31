@@ -1,0 +1,279 @@
+{
+  "id": "micro-locks-roodepoort",
+  "service": "Micro Locks",
+  "serviceSlug": "micro-locks",
+  "location": "Roodepoort",
+  "locationSlug": "roodepoort",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Micro Locks Roodepoort - King Tea | Premium Sisterlocks R2500",
+  "metaDescription": "Professional micro locs installation in Roodepoort from R2500. King Tea at Cosmo City - precision sisterlocks-style in 8 hours. Ultimate styling freedom. Book consultation!",
+  "heroHeadline": "Expert Micro Locks Installation in Roodepoort",
+  "heroSubheadline": "King Tea Dreadlocks - Precision Micro Locs from R2500",
+
+  "description": "Experience the ultimate in dreadlock artistry with King Tea Dreadlocks' Micro Locks service in Roodepoort! Located at 2 Chisnau Crescent, Cosmo City, we specialize in creating tiny, versatile micro locs (sisterlocks-style) that offer unmatched styling freedom and a refined, professional appearance. With over 10 years of experience serving the Roodepoort community, we deliver precision micro loc installations that transform your hair journey.\n\nMicro locs are significantly smaller than traditional dreadlocks - typically pencil-width or thinner - creating hundreds of individual locs across your head. This small size allows for extraordinary versatility: you can wear them in elegant buns, flowing down, in intricate braided styles, ponytails, updos, and countless other options. The thinner locs move more like natural hair, making them perfect for professional environments where a polished appearance is essential.\n\nDuring your comprehensive 8-hour installation session at our Cosmo City location, we create hundreds of precisely sectioned, uniformly sized micro locs using professional interlocking or two-strand twist techniques. Every loc is carefully crafted to ensure even distribution, consistent size, and a natural, balanced appearance. This intensive process requires patience, precision, and expertise - qualities we've honed over a decade of specialization.\n\nServing Roodepoort, Cosmo City, Honeydew, Florida, and surrounding western Johannesburg areas, we understand that micro locs are a significant commitment and investment. At R2500 for professional micro loc installation, you're investing in years of versatile, low-maintenance beauty. This premium service reflects the extensive time (8 hours), advanced skill required, and the hundreds of individual locs we create - all contributing to a transformation that will serve you beautifully for years to come.",
+
+  "shortDescription": "Professional micro locs installation in Roodepoort from R2500. King Tea Dreadlocks at Cosmo City creates precision sisterlocks-style locs in 8 hours. Ultimate styling freedom with tiny, versatile locs. Over 10 years micro loc expertise!",
+
+  "pricing": {
+    "basePrice": "R2500",
+    "priceRange": "R2500 - R3500",
+    "currency": "ZAR",
+    "pricingNote": "R2500 for standard length and thickness. Very long, thick, or dense hair may cost more. Free consultation to assess and provide accurate pricing."
+  },
+
+  "duration": "8 hours (full day with breaks)",
+  "availability": "By appointment only - book at least 2 weeks in advance. Saturday full-day appointments available.",
+
+  "benefits": [
+    "Maximum styling versatility - updos, braids, ponytails, and more",
+    "Professional, refined appearance perfect for corporate settings",
+    "Suitable for all hair textures and types",
+    "Low maintenance once established (retighten every 4-8 weeks)",
+    "Natural, elegant aesthetic",
+    "Less weight on scalp than traditional locs",
+    "Can be colored, styled, and accessorized",
+    "Long-lasting results with proper care",
+    "Expert precision installation technique",
+    "Comprehensive aftercare and maintenance guidance"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Detailed Consultation and Planning",
+      "description": "We discuss your vision, assess your hair texture, density, and length, and plan the optimal grid pattern and loc size for your desired outcome. We explain the micro loc journey, maintenance expectations, and answer all questions."
+    },
+    {
+      "step": 2,
+      "title": "Hair Preparation and Cleansing",
+      "description": "Your hair is thoroughly washed, conditioned, and prepared for installation. We section and detangle completely, ensuring hair is in optimal condition for the locking process. This foundation work is crucial for beautiful results."
+    },
+    {
+      "step": 3,
+      "title": "Precision Grid Pattern Creation",
+      "description": "We create a systematic grid pattern across your entire scalp, marking where each micro loc will be placed. This ensures even distribution, consistent size, and a natural-looking result. Proper sectioning is essential for long-term appearance."
+    },
+    {
+      "step": 4,
+      "title": "Intensive Micro Loc Installation",
+      "description": "Using professional interlocking or two-strand twist techniques, we create each individual micro loc. This phase takes 6-7 hours of focused, meticulous work. We work systematically to ensure every loc is uniform and properly secured."
+    },
+    {
+      "step": 5,
+      "title": "Quality Inspection and Refinement",
+      "description": "After installation, we inspect every micro loc for consistency in size, tension, and formation. Any necessary adjustments are made to guarantee flawless results that will mature beautifully over time."
+    },
+    {
+      "step": 6,
+      "title": "Styling and Comprehensive Aftercare Education",
+      "description": "We style your new micro locs and provide detailed aftercare instructions including washing schedules, maintenance techniques, and what to expect during maturation. You'll leave fully prepared for your micro loc journey."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "In-depth discussion about your goals, hair assessment, and installation planning. Bring reference photos if you have specific styling goals. Free consultation before booking.",
+    "preparation": "Come with clean, detangled hair. Wear very comfortable clothing for the 8-hour session. Bring snacks, water, entertainment (phone, tablet, book, headphones). Plan for breaks every 2 hours.",
+    "duringService": "Long but rewarding process. We take regular breaks for stretching, eating, and restroom. Some scalp tenderness is normal but should not be painful. Communicate immediately if uncomfortable.",
+    "aftercare": "Your scalp may feel tight for 2-3 days. Locs will appear fuzzy and may shrink 30-50% during first 6 months. Full maturation takes 12-18 months. First retightening needed in 4-6 weeks."
+  },
+
+  "qualifications": [
+    "10+ years micro loc specialization",
+    "Certified in micro loc/sisterlocks-style techniques",
+    "Expert in precision grid patterns and installation",
+    "Trained in all hair textures and types",
+    "Hundreds of successful micro loc installations in Roodepoort"
+  ],
+
+  "yearsExperience": "10+ years specializing in micro locs and precision loc techniques",
+  "guarantees": [
+    "Professional, uniform installation throughout",
+    "Precise grid pattern and consistent sizing",
+    "Comprehensive aftercare support and education",
+    "Free consultation for maintenance questions (first 30 days)",
+    "Complete customer satisfaction commitment"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful micro locs installation at King Tea Roodepoort",
+      "caption": "Expert Micro Locks Installation - King Tea, Cosmo City"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Versatile micro locs styling options",
+        "caption": "Endless styling possibilities with micro locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Precision micro loc grid pattern",
+        "caption": "Professional grid pattern for uniform locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Micro loc installation process",
+        "caption": "Expert installation technique at King Tea"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautiful mature micro locs",
+        "caption": "Stunning results - Roodepoort's micro loc specialists"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "What Are Micro Locs? Understanding This Premium Style",
+    "Benefits of Micro Locs vs Traditional Dreadlocks",
+    "Our Professional Micro Loc Installation Process",
+    "Micro Locs Styling Versatility",
+    "Maintenance and Long-Term Care for Micro Locs",
+    "Why Choose King Tea for Micro Locs in Roodepoort",
+    "Micro Locs FAQs - Everything You Need to Know"
+  ],
+
+  "faq": [
+    {
+      "question": "What's the difference between micro locs and traditional dreadlocks?",
+      "answer": "Micro locs are significantly smaller (pencil-width or thinner) versus traditional locs which are typically thumb-width or larger. This size difference creates major advantages: micro locs offer far more styling versatility (updos, braids, ponytails easily achievable), look more refined and professional, move more like natural hair, and are lighter on the scalp. At King Tea in Roodepoort, we create hundreds of tiny locs versus dozens of traditional locs, requiring much more time and precision but delivering unmatched versatility and elegance."
+    },
+    {
+      "question": "How long does micro loc installation actually take?",
+      "answer": "Micro loc installation at our Cosmo City location typically takes 7-10 hours, with most clients needing a full 8-hour day. This extended time is because we're creating 200-400+ individual micro locs, each requiring precise sectioning and installation. Hair length, density, and texture affect timing. We schedule full-day appointments with breaks every 2 hours for comfort. The time investment results in a superior product - hundreds of beautifully uniform micro locs that will serve you for years."
+    },
+    {
+      "question": "Can I get micro locs if I have relaxed or chemically treated hair?",
+      "answer": "Yes, but your hair should be in reasonably healthy condition. We can install micro locs on relaxed or colored hair, though severely damaged or over-processed hair may not hold locs well long-term. If you're transitioning from relaxed to natural hair, micro locs are excellent - they allow gradual growth of relaxed ends while maintaining a polished look. During your free consultation at King Tea, we'll assess your hair's condition and advise on the best approach for your specific situation."
+    },
+    {
+      "question": "How often do micro locs need retightening and how much does it cost?",
+      "answer": "Micro locs need retightening every 4-8 weeks depending on your hair growth rate and desired neatness. Retightening (addressing new growth at roots) typically takes 2-4 hours and costs R400-600 at King Tea, depending on how many locs you have and time since last maintenance. This is separate from the initial R2500 installation. Between retightenings, you can wash locs every 1-2 weeks using residue-free shampoo. While maintenance has a cost, it's minimal compared to the daily time saved not styling loose natural hair."
+    },
+    {
+      "question": "Will micro locs damage my hair or hairline?",
+      "answer": "When professionally installed and properly maintained, micro locs should not cause damage. The key is avoiding excessive tension during installation and maintenance. At King Tea, we ensure comfortable tension that secures locs without stressing your scalp or hairline. Problems typically arise from DIY attempts, over-tightening, or neglect. With our professional installation and proper maintenance following our guidance, micro locs actually protect your hair by minimizing daily manipulation. Many clients experience improved hair health and growth."
+    },
+    {
+      "question": "Can I style micro locs like regular hair?",
+      "answer": "Absolutely - this is one of micro locs' biggest advantages! Once established, you can wear them in ponytails, buns, braids, twists, updos, half-up styles, and more. You can use accessories, add colors, and even do perm rod or flexi rod curls. The small size means they behave more like individual strands than chunky locs, giving you exceptional versatility. Many professionals in Roodepoort choose micro locs specifically for this styling freedom in corporate environments where they can wear elegant updos for meetings and flowing styles for weekends."
+    },
+    {
+      "question": "Why do micro locs cost R2500 when traditional locs cost less?",
+      "answer": "The R2500 cost reflects several factors: intensive time investment (8 hours versus 2-4 hours for traditional locs), advanced skill and precision required, and the sheer number of locs being created (we're making 3-5 times more locs than traditional installation). Each of hundreds of locs requires precise sectioning and installation. You're also investing in years of styling versatility and professional appearance that traditional locs can't match. Consider it an investment in low-maintenance beauty and styling freedom that will serve you daily for years - excellent value when viewed long-term."
+  },
+
+  "keywords": [
+    "micro locs",
+    "micro locks",
+    "sisterlocks",
+    "tiny locs",
+    "small dreadlocks",
+    "precision locs",
+    "versatile dreadlocks",
+    "professional locs"
+  ],
+
+  "localKeywords": [
+    "micro locs Roodepoort",
+    "micro locks Roodepoort",
+    "sisterlocks Roodepoort",
+    "Cosmo City micro locs",
+    "micro locs Johannesburg",
+    "professional loctician Roodepoort",
+    "King Tea Dreadlocks Roodepoort"
+  ],
+
+  "serviceArea": "Roodepoort, Cosmo City, Honeydew, Florida, Northgate, Randburg, Constantia Kloof",
+  "nearbyLandmarks": [
+    "Cosmo City Shopping Centre",
+    "Clearwater Mall",
+    "Northgate Shopping Centre",
+    "Johannesburg Botanical Garden",
+    "Florida Lake"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Micro Locs Consultation",
+  "ctaSecondary": "WhatsApp for Free Assessment",
+
+  "testimonials": [
+    {
+      "name": "Palesa K.",
+      "location": "Cosmo City, Roodepoort",
+      "text": "King Tea's micro locs changed my life! I work in corporate and needed something professional but still authentically me. The precision and care they took during the 8-hour installation was incredible. Worth every cent of R2500!",
+      "rating": 5,
+      "service": "Micro Locks"
+    },
+    {
+      "name": "Thato M.",
+      "location": "Honeydew",
+      "text": "After researching for months, I chose King Tea for my micro locs and I'm so glad I did. The grid pattern is perfect, every loc is uniform, and I can style them any way I want. Best hair decision ever!",
+      "rating": 5,
+      "service": "Micro Locks"
+    }
+  ],
+
+  "relatedServices": [
+    "invisible-locks",
+    "dreadlock-twist",
+    "dreadlock-wash"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 2-4 weeks before first wash (new locs need time to settle)",
+    "Use only residue-free, loc-safe shampoo when washing",
+    "Sleep with satin or silk scarf/bonnet to minimize frizz",
+    "Avoid heavy oils and products that cause buildup",
+    "Don't pick at or manipulate locs excessively during budding phase",
+    "Schedule first retightening in 4-6 weeks",
+    "Expect significant shrinkage (30-50%) in first 6 months - this is normal",
+    "Be patient - full maturation takes 12-18 months but locs are beautiful at every stage"
+  ],
+
+  "contraindications": [
+    "Severe scalp conditions requiring medical treatment",
+    "Hair shorter than 7cm (3 inches)",
+    "Extremely damaged or brittle hair throughout",
+    "Active hair loss or alopecia (consult your doctor first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R500 (non-refundable, applied to service cost)",
+    "cancellationPolicy": "72 hours notice required for cancellations or deposit is forfeited",
+    "reschedulingPolicy": "Reschedule once without penalty with 72 hours notice"
+  },
+
+  "seasonalNotes": "Micro locs can be installed year-round. Winter (May-August) is ideal as cooler, drier weather in Johannesburg aids initial locking. Summer heat can make the long installation day less comfortable, but we have fans and AC at our Cosmo City location.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Micro Locks Installation",
+    "description": "Expert micro locs installation in Roodepoort, Cosmo City. Precision sisterlocks-style micro locs from R2500 in 8 hours. Ultimate styling versatility.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Chisnau Crescent, Cosmo City",
+        "addressLocality": "Roodepoort",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "+27747903768"
+    },
+    "areaServed": "Roodepoort, Cosmo City, Honeydew, Florida, and Western Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "2500",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

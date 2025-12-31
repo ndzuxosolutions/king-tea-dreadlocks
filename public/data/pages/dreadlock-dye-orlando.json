@@ -1,0 +1,280 @@
+{
+  "id": "dreadlock-dye-orlando",
+  "service": "Dye",
+  "serviceSlug": "dreadlock-dye",
+  "location": "Orlando",
+  "locationSlug": "orlando",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Dye & Color Orlando - Transform Your Locs R150 | King Tea",
+  "metaDescription": "Professional dreadlock coloring in Orlando, Soweto from R150. Expert dyeing for vibrant, beautiful locs. 1-hour service. Call King Tea 074 790 3768!",
+  "heroHeadline": "Professional Dreadlock Dyeing & Color Service in Orlando, Soweto",
+  "heroSubheadline": "Transform Your Locs with Vibrant Color - Expert Dyeing from R150 in 1 Hour",
+
+  "description": "Add dimension, vibrancy, and personal expression to your dreadlocks with King Tea's professional dyeing service. Serving Orlando and the greater Soweto community, we specialize in coloring dreadlocks using techniques that deliver beautiful results while maintaining loc health and integrity.\n\nColoring dreadlocks requires different approaches than coloring loose hair. The locked structure means color must penetrate properly without leaving residue or buildup inside your locs. At King Tea, our experienced stylists understand these unique challenges and use professional-grade products specifically suited for dreadlocks. Whether you want all-over color, highlights, ombre effects, fashion colors, or just covering grey, we customize our approach to your vision and hair type.\n\nWe work with all color types: permanent dyes for lasting transformation, semi-permanent colors for temporary change, natural henna for chemical-free options, and vibrant fashion colors for bold statements. Our Orlando clients love experimenting with everything from subtle honey highlights to dramatic platinum blonde, from rich burgundy to electric blue. Whatever your color dreams, we have the expertise to make them reality while keeping your locs healthy.\n\nThe process typically takes 1 hour for standard all-over color (longer for complex techniques like highlights or bleaching). We carefully apply color throughout your locs, ensuring even saturation and proper processing time. After rinsing and conditioning, you'll leave with vibrant, beautifully colored dreadlocks that express your unique style.\n\nWith over 10 years serving Soweto's loc community, we've colored thousands of heads of dreadlocks. Our expertise means we can advise on realistic color outcomes for your base color, maintain loc health during chemical processes, and help you choose shades that complement your skin tone. At R150, professional loc dyeing in Orlando has never been more accessible or expertly done.",
+
+  "shortDescription": "Expert dreadlock dyeing service in Orlando, Soweto for R150. Professional coloring for vibrant, beautiful locs - all-over color, highlights, fashion shades. 1-hour service. Transform your look. King Tea Dreadlocks - 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R400",
+    "currency": "ZAR",
+    "pricingNote": "Base R150 for single-process color. Highlights, bleaching, or multiple colors R250-400. Consultation determines exact pricing."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book ahead for color services - we need time to prepare products.",
+
+  "benefits": [
+    "Express your personal style with color",
+    "Professional-grade loc-safe dyes",
+    "Expert color consultation included",
+    "Works on all loc types and hair textures",
+    "Options from natural to bold fashion colors",
+    "Maintains loc health and integrity",
+    "Affordable from R150 in Soweto",
+    "Quick 1-hour standard service",
+    "10+ years color expertise in Orlando"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Color Consultation",
+      "description": "We discuss your color goals, assess your current hair color and condition, and recommend realistic outcomes. We show color swatches and examples of what's achievable."
+    },
+    {
+      "step": 2,
+      "title": "Product Preparation",
+      "description": "Professional color is mixed according to your chosen shade. We use loc-safe formulations that won't leave residue or damage your dreadlocks."
+    },
+    {
+      "step": 3,
+      "title": "Color Application",
+      "description": "Color is carefully applied throughout your locs using techniques that ensure even saturation. For highlights or ombre, we section and apply strategically for beautiful dimension."
+    },
+    {
+      "step": 4,
+      "title": "Processing Time",
+      "description": "Color is left to process for the appropriate time (15-45 minutes depending on type and desired intensity). We monitor development to achieve perfect results."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Locs are rinsed completely to remove all color and prevent buildup. This step is crucial for loc health and ensuring color doesn't continue processing."
+    },
+    {
+      "step": 6,
+      "title": "Conditioning & Styling",
+      "description": "We apply loc-safe conditioning treatment to restore moisture and seal color. Your locs are styled and you receive aftercare guidance for color maintenance."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring photos of desired colors. We'll be honest about what's achievable with your base color - dark hair may need bleaching for vibrant colors.",
+    "preparation": "Come with clean, dry locs. Wear old clothing as color can stain. If getting bright colors on dark hair, expect longer processing time.",
+    "duringService": "Comfortable process though you may feel some warmth during processing. Bleaching can cause tingling - communicate any burning sensation immediately.",
+    "aftercare": "Colored locs need special care - use sulfate-free shampoos, rinse with cool water, and avoid excessive sun exposure initially. We'll provide detailed guidance."
+  },
+
+  "qualifications": [
+    "10+ years loc coloring expertise",
+    "Trained in professional color theory",
+    "Expert in bleaching and fashion colors",
+    "Specialist in maintaining loc health during chemical processes"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlock coloring",
+  "guarantees": [
+    "Professional-grade color products only",
+    "Expert consultation for realistic expectations",
+    "Proper technique to maintain loc health",
+    "Beautiful, even color results"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock dyeing service in Orlando Soweto",
+      "caption": "Expert Loc Coloring in Orlando, Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautiful colored dreadlocks",
+        "caption": "Vibrant professionally colored locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fashion color dreadlocks",
+        "caption": "Bold fashion colors for dreadlocks"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Highlighted dreadlocks with dimension",
+        "caption": "Beautiful highlights and dimension"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Healthy colored locs",
+        "caption": "Healthy, vibrant colored dreadlocks"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Color Your Dreadlocks in Orlando?",
+    "Popular Loc Color Options at King Tea",
+    "Our Professional Dyeing Process",
+    "Maintaining Your Colored Locs",
+    "Color Consultation - What to Expect",
+    "Bleaching vs Direct Color - Which is Right for You?",
+    "Book Your Loc Dyeing Service in Orlando Today"
+  ],
+
+  "faq": [
+    {
+      "question": "Can I color my dreadlocks any color I want?",
+      "answer": "The answer depends on your starting hair color. If you have dark brown or black hair (common among Orlando's Soweto residents), you can easily achieve darker colors, reds, burgundy, or subtle dimension without bleaching. For vibrant colors like blue, purple, green, or pastel shades, you'll first need bleaching (additional R150-200) to lift your base color. Blonde or already lightened hair can achieve almost any color directly. During consultation, we'll show you what's realistically achievable and recommend the best approach for your desired outcome."
+    },
+    {
+      "question": "Will dyeing damage my dreadlocks?",
+      "answer": "Professional coloring with proper technique and products should not severely damage locs. All chemical processes cause some dryness, which we address with conditioning treatments. Bleaching is harsher than direct dye application but still safe when done correctly - King Tea has bleached thousands of locs in Orlando without causing major damage. The keys are: using quality products, not over-processing, proper rinsing, and following aftercare. DIY coloring often causes more damage than professional services because of inexperience and improper products."
+    },
+    {
+      "question": "How long does dreadlock color last?",
+      "answer": "Permanent color lasts until your hair grows out - the colored portions stay colored. You'll need root touch-ups every 6-12 weeks as new growth appears. Semi-permanent colors fade gradually over 4-8 weeks with washing. Fashion colors (blues, pinks, purples) fade fastest, typically 2-6 weeks depending on the brand and your washing frequency. To extend color life, Orlando clients should wash less frequently, use sulfate-free shampoos, rinse with cool water, and avoid excessive sun exposure initially."
+    },
+    {
+      "question": "Can you color locs at any stage of maturity?",
+      "answer": "Yes, but we recommend waiting until locs are at least 2-3 months old and have some firmness. Brand new starter locs (under 1 month) may loosen during the coloring and rinsing process. Very mature locs color beautifully and are stable through the entire process. During consultation at our Orlando studio, we'll assess whether your locs are ready for coloring or if you should wait a bit longer. Patience pays off with better results and loc stability."
+    },
+    {
+      "question": "Do you offer grey coverage for mature clients?",
+      "answer": "Absolutely! Many of our Orlando clients are mature adults wanting to cover grey while maintaining their locs. We offer excellent grey coverage using permanent dyes in natural shades (black, dark brown, medium brown) that blend seamlessly with your natural color. Grey coverage typically costs R150-200 and lasts until new growth appears. Some clients prefer blending techniques that incorporate the grey for a salt-and-pepper look. We'll discuss your preference during consultation."
+    },
+    {
+      "question": "Can I bring my own color or do you only use your products?",
+      "answer": "We prefer to use our professional products because we know their quality, how they behave on locs, and can guarantee results. However, if you have a specific brand preference or sensitivity to certain ingredients, discuss it during booking. We may accommodate in some cases. Be aware that DIY box dyes from grocery stores are not recommended for locs - they often contain waxes and leave residue. Our professional products are formulated for cleaner application and better results on dreadlocks."
+    },
+    {
+      "question": "How much does it cost to bleach and color dreadlocks in Orlando?",
+      "answer": "Bleaching dark locs to lighter shades costs R250-300 depending on hair length and density. If you then want to add vibrant fashion color on top of bleached hair, that's an additional R150. So for a complete transformation from dark brown to, say, blue dreadlocks, expect R400-450 total. This includes bleaching, color application, conditioning treatments, and professional guidance. Many Orlando clients save up for this transformation service and feel it's absolutely worth the investment. Payment plans available for services over R300."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock dye",
+    "loc coloring",
+    "colored dreadlocks",
+    "fashion color locs",
+    "bleached locs",
+    "dreadlock highlights",
+    "professional hair color",
+    "African hair dye"
+  ],
+
+  "localKeywords": [
+    "dreadlock dye Orlando",
+    "loc coloring Orlando Soweto",
+    "colored locs Soweto",
+    "Orlando hair color",
+    "fashion color locs Soweto",
+    "bleached dreadlocks Orlando",
+    "King Tea color Orlando",
+    "Soweto loc dyeing"
+  ],
+
+  "serviceArea": "Orlando, Dobsonville, Meadowlands, Diepkloof, Tladi, Moletsane, and greater Soweto townships",
+  "nearbyLandmarks": [
+    "Orlando Stadium",
+    "Orlando Towers",
+    "Vilakazi Street",
+    "Orlando West",
+    "Orlando East",
+    "Dobsonville Mall",
+    "Bara Taxi Rank"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Dyeing Service - From R150",
+  "ctaSecondary": "WhatsApp for Color Consultation",
+
+  "testimonials": [
+    {
+      "name": "Bontle S.",
+      "location": "Orlando West",
+      "text": "King Tea dyed my locs burgundy and they're GORGEOUS! Color is so even and vibrant. Everyone in Orlando asks where I got them done. R150 was a steal!",
+      "rating": 5,
+      "service": "Dye"
+    },
+    {
+      "name": "Tebogo N.",
+      "location": "Orlando East",
+      "text": "Got my locs bleached and colored blue. The process was professional, they didn't damage my dreads, and the color is fire! Best loctician in Soweto for color!",
+      "rating": 5,
+      "service": "Dye"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "dreadlock-twist",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 1-2 weeks before washing colored locs to let color set",
+    "Use sulfate-free, color-safe shampoos only",
+    "Rinse with cool water to prevent color fading",
+    "Avoid excessive sun exposure for first 2 weeks",
+    "Deep condition monthly to maintain moisture",
+    "Expect some color bleeding in first 2-3 washes (normal)",
+    "Schedule root touch-ups every 8-12 weeks for permanent color",
+    "Contact us if you experience unusual dryness or damage"
+  ],
+
+  "contraindications": [
+    "Scalp sensitivity or allergies to hair dye",
+    "Very damaged or chemically over-processed locs",
+    "Brand new locs under 1 month old",
+    "Active scalp conditions or infections",
+    "Pregnant or breastfeeding (consult doctor first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R50 for color services (applied to total cost)",
+    "cancellationPolicy": "48-hour notice required or deposit forfeited",
+    "reschedulingPolicy": "Reschedule once without penalty with 24-hour notice"
+  },
+
+  "seasonalNotes": "Winter is ideal for color services as there's less sun exposure. Summer requires extra UV protection for colored locs. Fashion colors may fade faster in hot Johannesburg summers.",
+  "specialOffers": "First-time color clients get free color-safe conditioning treatment (R50 value)!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Dyeing & Color Service in Orlando, Soweto",
+    "description": "Expert dreadlock coloring and dyeing services in Orlando. All-over color, highlights, fashion colors, and bleaching. 1-hour service from R150.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orlando, Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orlando and Greater Soweto Townships",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

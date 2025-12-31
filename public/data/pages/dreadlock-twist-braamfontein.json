@@ -1,0 +1,270 @@
+{
+  "id": "dreadlock-twist-braamfontein",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Braamfontein",
+  "locationSlug": "braamfontein",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Braamfontein - Professional Maintenance R150",
+  "metaDescription": "Expert dreadlock twisting in Braamfontein from R150. 1-hour professional service for tight, neat locs. Perfect for students & professionals. Book King Tea now!",
+  "heroHeadline": "Professional Dreadlock Twist Service in Braamfontein",
+  "heroSubheadline": "Keep Your Locs Tight & Neat - R150 for Expert Twisting",
+
+  "description": "Maintaining well-formed, tight dreadlocks requires regular professional twisting - and in Braamfontein's vibrant student and creative community, looking sharp matters. At King Tea Dreadlocks, we offer expert twisting services for just R150, providing the professional maintenance your locs need to stay healthy, neat, and stylish.\n\nOur twisting technique addresses new growth at the roots, tightening loose areas, and maintaining the cylindrical shape that defines beautiful, mature dreadlocks. Whether you're preparing for job interviews, presentations at Wits University, creative showcases in the area, or just want to keep your locs looking their best around Braamfontein, our one-hour service delivers professional results.\n\nWe understand the diverse loc styles in Braamfontein - from traditional palm-rolled locs to interlocked styles, freeform maintenance to precision grooming. Our 10+ years of experience means we can work with any loc type, thickness, or texture. We use appropriate techniques for your specific locs, ensuring they continue to mature beautifully without excessive tension or damage.\n\nRegular twisting (every 4-8 weeks) keeps your locs looking fresh and prevents them from growing wild or merging together. For students and young professionals in Braamfontein who balance busy schedules with the desire to look polished and professional, our efficient one-hour service is the perfect solution. Your dreadlocks are a statement of your identity and culture - let us help you maintain them with pride and professionalism.",
+
+  "shortDescription": "Professional dreadlock twisting in Braamfontein for R150. Expert 1-hour maintenance service to keep locs tight, neat, and healthy. Perfect for students and young professionals near Wits University. 10+ years experience with all loc types. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R200",
+    "currency": "ZAR",
+    "pricingNote": "Base price R150. Very long or extremely thick locs may require additional time and cost."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book appointments to secure your time slot.",
+
+  "benefits": [
+    "Professional twisting technique for neat locs",
+    "Addresses new growth and loose roots",
+    "Maintains cylindrical loc shape",
+    "Prevents loc merging and wildness",
+    "Suitable for all loc types and textures",
+    "One-hour service fits student schedules",
+    "Affordable R150 pricing",
+    "Expert with 10+ years experience"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Loc Assessment",
+      "description": "We examine your locs to understand their current condition, maturity level, and any areas needing special attention. This helps us customize the twisting approach for your specific needs."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning & Preparation",
+      "description": "Your locs are systematically sectioned to ensure we address every loc with equal care and attention. Proper sectioning is essential for thorough, even maintenance."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting",
+      "description": "We address new growth at the roots using appropriate techniques - palm rolling, finger twisting, or interlocking depending on your loc type. This tightens loose areas and incorporates new growth into the loc structure."
+    },
+    {
+      "step": 4,
+      "title": "Full Loc Maintenance",
+      "description": "Each loc is checked for loose areas, weak spots, or sections needing extra attention. We ensure consistent tightness and shape throughout the length of each dreadlock."
+    },
+    {
+      "step": 5,
+      "title": "Separation & Finishing",
+      "description": "We carefully separate any locs that are trying to merge, ensuring each dreadlock remains individual and well-defined. This prevents matting and maintains your desired loc pattern."
+    },
+    {
+      "step": 6,
+      "title": "Final Check & Styling",
+      "description": "We inspect all locs to ensure even maintenance, then style as desired. You'll leave with tight, neat, professionally maintained dreadlocks ready for whatever Braamfontein has in store."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief discussion about your loc maintenance routine and goals. Great for students learning about proper loc care.",
+    "preparation": "Come with clean, dry locs if possible. Wear comfortable clothing for the one-hour session.",
+    "duringService": "You'll feel pulling and tugging - this is normal and necessary for effective twisting. Some scalp tenderness is expected but should not be painful.",
+    "aftercare": "Locs will feel tight and look neater immediately. Avoid washing for 3-7 days to allow the twisting to set properly."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all loc techniques (palm rolling, interlocking, freeform)",
+    "Trained in all hair types and textures",
+    "Serving Braamfontein's diverse community"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional twisting technique",
+    "Even, consistent maintenance",
+    "Appropriate tension to prevent damage",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1625536658679-42d76fd167c0?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock twisting service in Braamfontein",
+      "caption": "Expert Dreadlock Twisting - King Tea Braamfontein"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Well-maintained twisted dreadlocks",
+        "caption": "Tight, professional locs after twisting"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dreadlock root maintenance",
+        "caption": "Expert root twisting technique"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551386234-48770e28e791?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loc specialist working",
+        "caption": "10+ years of expertise"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Neat maintained dreadlocks",
+        "caption": "Professional results for Braamfontein clients"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Twisting is Essential for Healthy Locs",
+    "Our Professional Dreadlock Twisting Process",
+    "Twisting vs Other Maintenance Methods",
+    "Best Loc Maintenance for Braamfontein Students",
+    "Dreadlock Twisting FAQs",
+    "Book Your Twist Service in Braamfontein"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks twisted?",
+      "answer": "Most people need twisting every 4-8 weeks depending on hair growth rate and desired neatness level. Students and professionals in Braamfontein who want consistently neat locs typically come every 4-6 weeks. If you prefer a more natural, less maintained look, every 8-12 weeks works. Fast hair growth requires more frequent maintenance. We can assess your specific needs and recommend an ideal schedule during your appointment."
+    },
+    {
+      "question": "What's the difference between palm rolling and interlocking?",
+      "answer": "Palm rolling involves rolling each loc between your palms to encourage tightening and cylindrical shape. It's traditional, gentle, and works well for looser, more natural-looking locs. Interlocking uses a tool to pull the loc end through the root, creating a very tight, neat result that lasts longer. We use the method that best suits your loc type and preferences. Many Braamfontein clients prefer interlocking for its long-lasting neatness, while others love the softer look of palm rolling."
+    },
+    {
+      "question": "Will twisting damage my hair or cause thinning?",
+      "answer": "When done professionally with appropriate tension, twisting does not damage hair or cause thinning. Problems arise from excessive tension, overly frequent maintenance, or improper technique. At King Tea, we use appropriate pressure that maintains locs without stressing your scalp or hair follicles. If we notice any thinning areas, we'll adjust our technique and advise you on proper care. With 10+ years experience, we know exactly how to maintain healthy locs without damage."
+    },
+    {
+      "question": "Can you twist locs of any age or maturity?",
+      "answer": "Yes! We twist dreadlocks at all stages - from brand new starter locs just a few weeks old to decade-old mature locs. The technique varies based on loc age. New locs need gentler handling and more frequent twisting to encourage locking. Mature locs require less frequent maintenance but still benefit from root twisting to address new growth. Whether you're just starting your loc journey in Braamfontein or you're a loc veteran, we have the expertise to maintain them properly."
+    },
+    {
+      "question": "Should I wash before or after getting locs twisted?",
+      "answer": "Ideally, wash your locs 1-2 days before your twisting appointment. Clean locs are easier to work with and the service is more pleasant for everyone. However, avoid washing immediately before (same day) as slightly dirty hair actually grips better during twisting. After twisting, wait 3-7 days before washing to allow the twisted roots to set properly. This timing ensures the best results and longest-lasting maintenance."
+    },
+    {
+      "question": "Is R150 the total price for any length locs?",
+      "answer": "R150 is our base price for standard-length locs (shoulder-length or shorter to mid-back length). This covers the majority of our Braamfontein clients. If you have very long locs (below mid-back) or extremely thick/dense locs requiring significantly more time, we may charge R170-R200. We'll always discuss pricing before starting service - no surprises. Most students and young professionals in the area fall within the standard R150 pricing."
+    },
+    {
+      "question": "Can I get my locs twisted and washed in the same appointment?",
+      "answer": "Absolutely! Many clients combine services for convenience. We recommend washing first, then twisting. The combined appointment takes about 1.5 hours and costs R200 total (R50 + R150), saving you time and a separate trip. This is popular with busy Braamfontein students who want complete loc maintenance in one session. Just mention when booking that you want both services so we can allocate enough time."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc maintenance",
+    "dreadlock root maintenance",
+    "palm rolling",
+    "loc twisting service",
+    "professional loc care",
+    "dreadlock tightening"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Braamfontein",
+    "loc maintenance Braamfontein",
+    "Braamfontein loc specialist",
+    "Wits University loc twisting",
+    "dreadlock care Johannesburg",
+    "professional locs Braamfontein",
+    "King Tea twist service"
+  ],
+
+  "serviceArea": "Braamfontein, Wits University, Parktown, Hillbrow, Newtown, Johannesburg CBD",
+  "nearbyLandmarks": [
+    "Wits University Great Hall",
+    "Braamfontein Precinct",
+    "Constitution Hill",
+    "Origins Centre Museum",
+    "Wits Art Museum"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Dreadlock Twist - R150",
+  "ctaSecondary": "WhatsApp for Appointment",
+
+  "testimonials": [
+    {
+      "name": "Sipho D.",
+      "location": "Braamfontein",
+      "text": "My locs have never looked better! King Tea's twisting technique is perfect - tight but not painful. Been coming for 6 months and my locs are maturing beautifully.",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Lerato M.",
+      "location": "Wits Student",
+      "text": "As a student, I need my locs to look professional for presentations. R150 is affordable and the results last for weeks. Highly recommend to fellow students!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing locs for 3-7 days after twisting",
+    "Sleep with a satin or silk scarf/bonnet to protect twisted roots",
+    "Avoid excessive manipulation for the first few days",
+    "Don't apply heavy oils or products to freshly twisted roots",
+    "If scalp feels tight, gently massage (without untwisting)",
+    "Schedule next maintenance in 4-8 weeks depending on hair growth"
+  ],
+
+  "contraindications": [
+    "Active scalp conditions or infections (treat medically first)",
+    "Severe hair breakage or thinning (consult before twisting)",
+    "Extremely tender scalp (we can adjust technique)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide notice if you can't make your appointment",
+    "reschedulingPolicy": "Flexible rescheduling available - call or WhatsApp"
+  },
+
+  "seasonalNotes": "Johannesburg's dry winter air (May-August) can make scalp more sensitive - let us know if you need gentler handling.",
+  "specialOffers": "Combine with wash service for R200 total (save time and a trip)!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twist Service",
+    "description": "Expert dreadlock twisting and maintenance in Braamfontein. R150 for professional root work and loc tightening.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braamfontein",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Braamfontein and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

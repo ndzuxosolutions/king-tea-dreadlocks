@@ -1,0 +1,66 @@
+{
+  "id": "crotchet-dreadlocks-fourways",
+  "service": "Crotchet",
+  "serviceSlug": "crotchet-dreadlocks",
+  "location": "Fourways",
+  "locationSlug": "fourways",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Crotchet Dreadlocks Fourways - Instant Locs R250 | King Tea",
+  "metaDescription": "Professional crochet loc method in Fourways from R250. Instant locs and maintenance in 2 hours. Serving Fourways, Dainfern & Lonehill. Book King Tea today!",
+  "heroHeadline": "Crochet Dreadlocks Method in Fourways",
+  "heroSubheadline": "Instant Locs & Expert Maintenance - Only R250",
+  "description": "The crochet method is one of the most effective techniques for creating and maintaining dreadlocks. At King Tea Dreadlocks in Fourways, we offer expert crochet services that create tight, well-formed locs or maintain existing dreadlocks with precision and care.\n\nFor new locs, the crochet method creates instant dreadlocks by using a specialized crochet hook to interlock and tighten the hair. This technique produces neat, mature-looking locs from day one, unlike other methods that require months of maturation. For existing locs, crochet maintenance tightens loose sections, incorporates new growth, and addresses frizz or loose hairs.\n\nFourways residents choose our crochet service for its immediate results and long-lasting effects. In just 2 hours, we transform loose hair into tight, well-formed locs or refresh existing dreadlocks to look freshly installed. The crochet method works exceptionally well for all hair types and creates durable, long-lasting results.",
+  "shortDescription": "Expert crochet dreadlocks in Fourways for R250. Instant locs or professional maintenance in 2 hours. Precision technique for tight, well-formed locs. Serving Fourways, Dainfern & Lonehill.",
+  "pricing": {"basePrice": "R250", "priceRange": "R250-R400", "currency": "ZAR", "pricingNote": "R250 for maintenance. Full head new installation may vary based on hair length and density."},
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book in advance.",
+  "benefits": ["Instant loc formation", "Works on all hair types", "Tightens loose sections", "Reduces frizz", "Long-lasting results", "Professional technique", "2-hour service", "Creates mature-looking locs immediately"],
+  "process": [
+    {"step": 1, "title": "Assessment", "description": "Evaluate hair or existing locs to determine approach."},
+    {"step": 2, "title": "Sectioning", "description": "Precise sectioning for uniform locs."},
+    {"step": 3, "title": "Crochet Technique", "description": "Use specialized hook to interlock and tighten hair."},
+    {"step": 4, "title": "Detail Work", "description": "Address loose hairs, frizz, and imperfections."},
+    {"step": 5, "title": "Quality Check", "description": "Ensure consistency and neatness throughout."},
+    {"step": 6, "title": "Aftercare", "description": "Guidance for maintaining crochet locs."}
+  ],
+  "whatToExpect": {"consultation": "Discuss whether for new locs or maintenance.", "preparation": "Clean, dry hair. Allow 2 hours.", "duringService": "May feel pulling - normal for technique.", "aftercare": "Locs are immediately tight and neat."},
+  "qualifications": ["10+ years experience", "Crochet method expert", "All hair types", "Precision technique"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Professional technique", "Tight, neat locs", "Long-lasting results", "Satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Crochet dreadlocks Fourways", "caption": "Crochet Locs - King Tea Fourways"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Crochet method", "caption": "Professional crochet technique"},
+      {"url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Tight locs", "caption": "Tight, neat locs"},
+      {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Maintained locs", "caption": "Well-maintained crochet locs"}
+    ]
+  },
+  "h2Headings": ["What is Crochet Method", "Benefits of Crochet Locs", "New Locs vs Maintenance", "Serving Fourways", "Crochet FAQs", "Book Crochet Service"],
+  "faq": [
+    {"question": "What is crochet method?", "answer": "Crochet uses a specialized hook to interlock hair strands, creating tight locs instantly or maintaining existing ones. It's effective for all hair types and produces immediate results."},
+    {"question": "Crochet for new locs or maintenance?", "answer": "Both! Crochet creates instant new locs that look mature from day one. It's also excellent for maintaining existing locs - tightening loose sections and reducing frizz."},
+    {"question": "Does crochet damage hair?", "answer": "Not when done properly. Our expert technique uses appropriate tension and precision to create/maintain locs without causing damage. Experience matters!"},
+    {"question": "How often need crochet maintenance?", "answer": "Every 6-8 weeks for most locs. New locs may need more frequent maintenance (4-6 weeks) in the first year."},
+    {"question": "Price for full head new locs?", "answer": "Varies based on hair length, density, and desired loc size. R250 is our maintenance price. Contact us for new installation quote."}
+  ],
+  "keywords": ["crochet locs", "crochet method", "instant locs", "dreadlock crochet"],
+  "localKeywords": ["crochet locs Fourways", "crochet method Fourways", "instant locs Fourways", "Dainfern crochet dreadlocks"],
+  "serviceArea": "Fourways, Dainfern, Lonehill, Broadacres",
+  "nearbyLandmarks": ["Fourways Mall", "Montecasino", "Dainfern Square"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet Service - R250",
+  "ctaSecondary": "WhatsApp to Book",
+  "testimonials": [
+    {"name": "Bongani T.", "location": "Fourways", "text": "Amazing crochet work! My locs are so tight and neat. Best loctician in Fourways!", "rating": 5, "service": "Crotchet"},
+    {"name": "Lisa M.", "location": "Dainfern", "text": "Professional crochet maintenance. My locs have never looked better. R250 is great value!", "rating": 5, "service": "Crotchet"}
+  ],
+  "relatedServices": ["dreadlock-twist", "crotchet-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["Avoid washing 1 week after new crochet", "Gentle washing for maintenance", "Minimal manipulation", "Sleep with satin bonnet", "Schedule maintenance in 6-8 weeks"],
+  "contraindications": ["Severe scalp conditions", "Extreme breakage"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours", "reschedulingPolicy": "4 hours"},
+  "seasonalNotes": "",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Crochet Dreadlocks", "description": "Professional crochet loc service in Fourways.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Fourways", "addressRegion": "Gauteng", "addressCountry": "ZA"}}, "areaServed": "Fourways, Dainfern, Lonehill", "offers": {"@type": "Offer", "price": "250", "priceCurrency": "ZAR"}}
+}

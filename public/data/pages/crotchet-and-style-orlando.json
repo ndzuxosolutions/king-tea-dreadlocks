@@ -1,0 +1,278 @@
+{
+  "id": "crotchet-and-style-orlando",
+  "service": "Crotchet & Style",
+  "serviceSlug": "crotchet-and-style",
+  "location": "Orlando",
+  "locationSlug": "orlando",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Crochet & Style Orlando - Premium Loc Service R300 | King Tea",
+  "metaDescription": "Professional crochet + styling in Orlando, Soweto from R300. Expert loc maintenance with creative styling. 2.5-hour service. Call 074 790 3768!",
+  "heroHeadline": "Crochet Dreadlock & Style Service in Orlando, Soweto",
+  "heroSubheadline": "Complete Crochet Maintenance + Creative Styling - R300 for 2.5 Hours",
+
+  "description": "Experience the ultimate in dreadlock care with King Tea's Crochet & Style service - combining our expert crochet maintenance technique with creative styling for a complete transformation. Serving Orlando and the greater Soweto community, this premium service delivers incredibly tight, neat locs styled beautifully for any occasion.\n\nWe begin with comprehensive crochet maintenance using professional hooks to pull every loose hair back into your locs, tighten new growth at the roots, and restore that fresh, just-done appearance. The crochet method creates superior tightness compared to palm rolling alone, and the results last significantly longer - typically 6-10 weeks. This intensive maintenance addresses frizz, loose hairs, and any thinning areas, leaving your locs looking healthier and more defined.\n\nOnce your locs are expertly maintained and looking their absolute best, we move into the creative styling phase. Whether you want an elegant updo for a wedding, a professional style for work, trendy designs for your everyday look, or artistic arrangements for special occasions, our skilled stylists bring your vision to life. We work with all loc lengths and can create everything from simple ponytails to complex braided updos using your own locs.\n\nThis 2.5-hour service is our most comprehensive offering, perfect for Orlando residents who want both maintenance and style in one appointment. It's ideal before special events, when you want to look your absolute best, or simply when you deserve to treat yourself to premium loc care. The combination of crochet's long-lasting tightness with professional styling means you'll enjoy beautiful, well-maintained locs for weeks.\n\nAt R300, this service offers exceptional value - you're getting both our R250 crochet maintenance plus custom styling, all from experienced locticians who've been serving Soweto for over 10 years. Join countless satisfied Orlando clients who trust King Tea for their complete loc care needs.",
+
+  "shortDescription": "Premium crochet + styling service in Orlando, Soweto for R300. Professional crochet maintenance combined with creative loc styling. Complete transformation in 2.5 hours. Perfect for special occasions. King Tea Dreadlocks - 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R350",
+    "currency": "ZAR",
+    "pricingNote": "Base R300 for crochet maintenance + standard styling. Complex styles or extra-long locs may add R50."
+  },
+
+  "duration": "2.5 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Advance booking required for this premium service.",
+
+  "benefits": [
+    "Complete loc care in one appointment",
+    "Superior crochet tightening lasts 6-10 weeks",
+    "Professional creative styling included",
+    "Perfect for special occasions or events",
+    "Controls all frizz and loose hairs",
+    "Customized to your loc type and style goals",
+    "Excellent value at R300 for both services",
+    "Comprehensive 2.5-hour transformation",
+    "10+ years expertise serving Orlando, Soweto"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Full Consultation",
+      "description": "We discuss both maintenance needs and styling goals. Bring reference photos for your desired style! We assess loc condition and plan the complete service."
+    },
+    {
+      "step": 2,
+      "title": "Crochet Hook Maintenance",
+      "description": "Comprehensive crochet work through every loc, pulling loose hairs inward, tightening structure, and addressing all new growth. This creates the tight, neat foundation."
+    },
+    {
+      "step": 3,
+      "title": "Root Tightening & Frizz Control",
+      "description": "Special focus on roots and managing all frizz throughout your locs. The crochet method delivers superior tightness that lasts longer than traditional methods."
+    },
+    {
+      "step": 4,
+      "title": "Quality Check",
+      "description": "We inspect all locs to ensure consistent tightness and neat appearance before moving to styling phase. Any needed adjustments are made."
+    },
+    {
+      "step": 5,
+      "title": "Creative Styling",
+      "description": "Using various techniques like pinning, wrapping, braiding with your locs, or artistic designs, we create your desired style. From elegant updos to trendy everyday looks."
+    },
+    {
+      "step": 6,
+      "title": "Finishing & Maintenance Guidance",
+      "description": "Final touches, securing the style properly, and providing guidance on maintaining both your locs and style at home."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Detailed discussion of both maintenance and styling needs. Be clear about the occasion or why you're getting this service so we can customize perfectly.",
+    "preparation": "Come with clean, dry locs. Bring style reference photos and any accessories you'd like incorporated. Wear easy-to-remove top. Plan for 2.5-3 hours.",
+    "duringService": "You'll experience full crochet maintenance (hearing clicking sounds is normal) followed by creative styling. Comfortable process with breaks as needed.",
+    "aftercare": "Your locs will be incredibly tight and beautifully styled. Style typically lasts 1-3 weeks. Crochet maintenance lasts 6-10 weeks before next appointment needed."
+  },
+
+  "qualifications": [
+    "10+ years crochet technique mastery",
+    "Expert in creative loc styling",
+    "Specialized in combining maintenance + styling",
+    "Certified in premium loc care services"
+  ],
+
+  "yearsExperience": "10+ years specializing in comprehensive dreadlock services",
+  "guarantees": [
+    "Superior crochet tightness guaranteed",
+    "Secure, long-lasting styling",
+    "Gentle techniques prevent damage",
+    "Complete satisfaction with results"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful crochet and styled dreadlocks in Orlando Soweto",
+      "caption": "Premium Crochet & Style Service in Orlando"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant styled dreadlocks after crochet maintenance",
+        "caption": "Crochet maintenance with elegant styling"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional crochet dreadlock service",
+        "caption": "Expert crochet technique for tight locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Creative dreadlock styling options",
+        "caption": "Creative styling after crochet maintenance"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Well-maintained styled locs",
+        "caption": "Complete transformation - crochet + style"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Crochet & Style in Orlando?",
+    "The Complete Crochet & Style Process",
+    "Perfect for Special Occasions in Soweto",
+    "Crochet Maintenance Benefits",
+    "Creative Styling Possibilities",
+    "Long-Lasting Results You'll Love",
+    "Book Your Premium Service in Orlando Today"
+  ],
+
+  "faq": [
+    {
+      "question": "What makes Crochet & Style different from regular Twist & Style?",
+      "answer": "Crochet & Style uses the crochet hook method for maintenance, which creates tighter, longer-lasting results than traditional palm rolling (used in Twist & Style). While Twist & Style lasts 4-6 weeks before needing maintenance, Crochet & Style can last 6-10 weeks due to superior tightness. The crochet method is more intensive and time-consuming (2.5 hours vs 1.5 hours) but delivers premium results. Orlando clients often alternate between both services - crochet for deep maintenance every few months, twist for quick touch-ups in between."
+    },
+    {
+      "question": "Is R300 worth it compared to getting services separately?",
+      "answer": "Absolutely! Getting crochet maintenance alone is R250, and if you added styling as a separate service it would cost extra. At R300 for both, you're getting incredible value plus the convenience of one appointment. You save time and money while achieving comprehensive loc care. This is one of our most popular services for Orlando clients preparing for weddings, parties, job interviews, or special occasions where you want to look your absolute best."
+    },
+    {
+      "question": "Can this service fix really messy or neglected locs?",
+      "answer": "Yes! The crochet method is excellent for rescuing neglected locs. The hook can pull even severely loose and fuzzy areas back into tight, neat dreadlocks. Many Orlando clients come to King Tea after months of neglect or poor maintenance elsewhere, and we transform their locs back to health and beauty. If your locs are very messy, allow extra time (3 hours) and possibly R50 additional charge for extensive work. We'll assess honestly during consultation."
+    },
+    {
+      "question": "How long will my style last after this service?",
+      "answer": "Styling typically lasts 1-3 weeks depending on complexity and your nighttime care. Simple styles like ponytails or buns can last up to 3 weeks with proper satin/silk protection while sleeping. Complex updos typically last 3-7 days. The beautiful part is your locs themselves will stay tight and neat for 6-10 weeks from the crochet maintenance, so you can restyle them yourself or come back just for styling (R80) between full maintenance appointments."
+    },
+    {
+      "question": "Do I need to bring anything to my appointment?",
+      "answer": "Bring reference photos of styles you love (Instagram, Pinterest, etc). If you have specific accessories like decorative pins, beads, or wraps, bring them! Wear a button-down or zip-up top so you don't have to pull clothes over your finished style. Come with clean, dry locs if possible. And bring patience - this is a 2.5-hour pampering session, so maybe bring your phone charger or a book for the maintenance portion!"
+    },
+    {
+      "question": "Can you do this service on locs at any stage of maturity?",
+      "answer": "The crochet maintenance portion works on locs at all stages from 2-month starter locs to decade-old mature locs. However, very new locs (less than 1 month old) might be too soft for complex styling - we can still do simple styles. The more mature your locs, the more styling options available. During consultation at our Orlando studio, we'll honestly discuss what's possible with your current loc length and maturity."
+    },
+    {
+      "question": "How far in advance should Orlando residents book this service?",
+      "answer": "For Crochet & Style, we recommend booking 1-2 weeks in advance, especially for weekends or if you need it for a specific event date. This is our longest service at 2.5 hours, so appointment slots are limited. If you're preparing for a wedding or major event, book even earlier (3-4 weeks) to guarantee your preferred date and time. WhatsApp 074 790 3768 for fastest booking confirmation."
+    }
+  ],
+
+  "keywords": [
+    "crochet and style",
+    "premium loc service",
+    "crochet styling",
+    "dreadlock transformation",
+    "complete loc care",
+    "special occasion locs",
+    "professional loctician",
+    "African hair styling"
+  ],
+
+  "localKeywords": [
+    "crochet and style Orlando",
+    "premium locs Orlando Soweto",
+    "crochet styling Soweto",
+    "Orlando special occasion locs",
+    "complete loc care Soweto",
+    "King Tea premium service",
+    "Orlando dreadlock styling",
+    "Soweto loc specialist"
+  ],
+
+  "serviceArea": "Orlando, Dobsonville, Meadowlands, Diepkloof, Tladi, Moletsane, and greater Soweto townships",
+  "nearbyLandmarks": [
+    "Orlando Stadium",
+    "Orlando Towers",
+    "Vilakazi Street",
+    "Orlando West",
+    "Orlando East",
+    "Dobsonville Mall",
+    "Bara Taxi Rank"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet & Style Service - R300",
+  "ctaSecondary": "WhatsApp for Premium Appointment",
+
+  "testimonials": [
+    {
+      "name": "Palesa R.",
+      "location": "Orlando West",
+      "text": "Got crochet & style for my matric dance and I looked STUNNING! My locs were so tight and the updo was perfection. Everyone asked where I got my hair done. R300 was worth every cent!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    },
+    {
+      "name": "Thabo S.",
+      "location": "Orlando East",
+      "text": "This is my go-to service every 2 months. My locs stay tight forever after crochet, and King Tea always creates fire styles. Best loctician in Soweto, hands down!",
+      "rating": 5,
+      "service": "Crotchet & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with satin/silk scarf or bonnet to maintain style",
+    "Avoid washing for 1-2 weeks to let crochet work set",
+    "Keep style dry - use shower cap",
+    "Don't manipulate locs excessively",
+    "Take down complex styles after 2-3 weeks max",
+    "Next crochet maintenance typically needed in 6-10 weeks",
+    "Can return for styling-only (R80) between full maintenance"
+  ],
+
+  "contraindications": [
+    "Severe scalp inflammation or infection",
+    "Hair shorter than 10cm may limit styling options",
+    "Recent chemical treatments (wait 2-4 weeks)",
+    "Brand new locs under 1 month (styling limited)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R100 deposit required (applied to service cost)",
+    "cancellationPolicy": "48-hour notice required or deposit forfeited",
+    "reschedulingPolicy": "Reschedule once without penalty with 24-hour notice"
+  },
+
+  "seasonalNotes": "Perfect year-round service. Winter styling lasts longer due to less humidity. Summer events in Soweto? Book early as this is our busiest season!",
+  "specialOffers": "Birthday month? Mention it for possible complimentary accessory or R20 discount!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Crochet & Style Dreadlock Service in Orlando, Soweto",
+    "description": "Premium crochet maintenance combined with creative styling. Complete dreadlock transformation for special occasions. 2.5-hour service from R300.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orlando, Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orlando and Greater Soweto Townships",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

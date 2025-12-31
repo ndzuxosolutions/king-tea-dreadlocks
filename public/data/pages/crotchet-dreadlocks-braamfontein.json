@@ -1,0 +1,271 @@
+{
+  "id": "crotchet-dreadlocks-braamfontein",
+  "service": "Crotchet",
+  "serviceSlug": "crotchet-dreadlocks",
+  "location": "Braamfontein",
+  "locationSlug": "braamfontein",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Crochet Dreadlocks Braamfontein - Instant Locs R250",
+  "metaDescription": "Professional crochet dreadlock service in Braamfontein from R250. Instant locs & expert maintenance. 2-hour transformation. Book King Tea Dreadlocks now!",
+  "heroHeadline": "Crochet Dreadlocks - Instant Loc Creation in Braamfontein",
+  "heroSubheadline": "Professional Crochet Method - R250 for 2-Hour Transformation",
+
+  "description": "The crochet method is one of the most effective techniques for creating instant, tight dreadlocks or maintaining existing locs. In Braamfontein's vibrant community where students and young professionals want immediate results, our crochet service delivers professional locs in just 2 hours for R250. Whether you're starting new dreadlocks or maintaining established ones, the crochet hook method provides superior tightness and a polished appearance.\n\nFor new loc creation, the crochet method involves backcombing hair sections, then using a specialized crochet hook to tighten and lock the hair into mature-looking dreadlocks immediately. Unlike traditional methods that require months of maturation, crocheted locs look complete from day one - perfect for students who want the loc aesthetic without the awkward 'starter loc' phase.\n\nFor maintenance, crochet hooking addresses loose hairs, frizz, and weak spots by pulling stray hairs back into the loc body. This creates exceptionally neat, tight dreadlocks that look professionally maintained. Many Braamfontein clients prefer crochet maintenance because the results last longer than simple twisting, requiring less frequent salon visits.\n\nOur 10+ years of crochet experience means we use appropriate hook sizes, proper tension, and expert technique to create or maintain beautiful dreadlocks without causing damage or breakage. We work with all hair textures and types, creating locs that complement Johannesburg's diverse community. For students and young professionals in Braamfontein who value both immediate results and long-term loc health, our crochet service is the ideal choice.",
+
+  "shortDescription": "Expert crochet dreadlock service in Braamfontein for R250. Create instant new locs or maintain existing ones. Professional 2-hour service using specialized crochet hook technique. Tight, neat results from day one. Perfect for students and professionals. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R250",
+    "priceRange": "R250 - R350",
+    "currency": "ZAR",
+    "pricingNote": "R250 for maintenance or small sections. New loc creation for full head may cost R300-R350 depending on hair length and density."
+  },
+
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book appointments for new loc creation.",
+
+  "benefits": [
+    "Instant mature-looking locs (new creation)",
+    "Exceptionally tight and neat results",
+    "Long-lasting maintenance",
+    "Addresses loose hairs and frizz",
+    "Works on all hair types",
+    "Professional crochet hook technique",
+    "Results last 6-8 weeks",
+    "Expert with 10+ years experience"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We discuss whether you're creating new locs or maintaining existing ones, assess your hair texture, and plan the crochet approach that will deliver optimal results."
+    },
+    {
+      "step": 2,
+      "title": "Sectioning (New Locs) or Separation (Maintenance)",
+      "description": "For new locs, we create a precise grid pattern and section your hair. For maintenance, we separate existing locs and identify areas needing attention."
+    },
+    {
+      "step": 3,
+      "title": "Backcombing (New Locs Only)",
+      "description": "Each section is backcombed to create the foundation structure for dreadlocks. This creates the base that we'll then tighten with the crochet hook."
+    },
+    {
+      "step": 4,
+      "title": "Crochet Hooking",
+      "description": "Using specialized crochet hooks, we pull loose hairs into the loc body, creating tight, compact dreadlocks. This is meticulous work that requires expertise and patience."
+    },
+    {
+      "step": 5,
+      "title": "Root and Tip Work",
+      "description": "Special attention to roots (to secure new growth) and tips (to prevent unraveling). This ensures your locs are tight from root to tip."
+    },
+    {
+      "step": 6,
+      "title": "Final Inspection & Styling",
+      "description": "We inspect each loc for consistency, tightness, and appearance. Final touches and styling to ensure you leave looking fantastic."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Discussion about your loc goals. For new locs, we'll show examples and discuss maturation expectations.",
+    "preparation": "Come with clean, detangled hair for new loc creation. For maintenance, clean locs are ideal. 2-hour appointment.",
+    "duringService": "You'll feel pulling and tugging - normal and necessary for effective crochet work. Some discomfort is expected but shouldn't be painful.",
+    "aftercare": "Crocheted locs may feel stiff initially - this softens over days. New locs will have instant appearance but continue tightening internally."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in crochet hook techniques",
+    "Certified in instant loc creation methods",
+    "Serving Braamfontein's diverse hair textures"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks and crochet methods",
+  "guarantees": [
+    "Professional crochet technique",
+    "Appropriate tension to prevent damage",
+    "Even, consistent results",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional crochet dreadlocks in Braamfontein",
+      "caption": "Expert Crochet Dreadlock Service - King Tea Braamfontein"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1730922017956-b5cd14dba480?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Tight crocheted dreadlocks",
+        "caption": "Instant tight locs with crochet method"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1608869776252-33ff061fabf2?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Crochet hook dreadlock maintenance",
+        "caption": "Professional crochet maintenance technique"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1643837833100-8b2ebd7127bc?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Neat crocheted locs results",
+        "caption": "Professional results for Braamfontein clients"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Crocheted dreadlocks styling",
+        "caption": "Neat, tight locs ready to style"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "What is the Crochet Method for Dreadlocks?",
+    "Crochet vs Traditional Loc Methods",
+    "Our Professional Crochet Process",
+    "Instant Locs for Braamfontein Students",
+    "Crochet Dreadlock FAQs",
+    "Book Your Crochet Service in Braamfontein"
+  ],
+
+  "faq": [
+    {
+      "question": "What's the difference between crochet and other loc methods?",
+      "answer": "Traditional methods (twisting, backcombing, interlocking) create loose starter locs that take 6-12 months to mature. The crochet method creates tight, finished-looking locs immediately by using a hook to pull loose hairs into the loc body. It's faster and delivers instant results. However, some prefer traditional methods for a more organic, freeform appearance. Crochet is ideal for Braamfontein students who want the mature loc look without the waiting period."
+    },
+    {
+      "question": "Does crochet damage hair or cause breakage?",
+      "answer": "When done professionally with appropriate technique and tension, crochet does not damage hair. Problems arise from overly aggressive hooking, too-small hooks, or inexperienced practitioners. At King Tea, we use proper hook sizes, appropriate pressure, and expert technique developed over 10+ years. We monitor for any signs of stress and adjust accordingly. Properly crocheted locs are strong, healthy, and long-lasting."
+    },
+    {
+      "question": "Can I get instant locs with the crochet method?",
+      "answer": "Yes! The crochet method is famous for creating 'instant locs' - dreadlocks that look mature and complete from day one. While they'll continue tightening internally over weeks and months, they immediately have the appearance of established locs. This is perfect for students and professionals in Braamfontein who want to avoid the fuzzy, messy 'baby loc' stage. You can style and wear your locs confidently right away."
+    },
+    {
+      "question": "How often do crocheted locs need maintenance?",
+      "answer": "Crocheted locs typically need maintenance every 6-8 weeks, less frequently than palm-rolled or twisted locs. The crochet method creates very tight results that last longer. During maintenance appointments, we address new growth at roots, tighten any loose areas, and pull in stray hairs. Many Braamfontein clients appreciate the longer intervals between appointments - saves time and money over the semester."
+    },
+    {
+      "question": "Can crochet be used on all hair types?",
+      "answer": "Yes! The crochet method works exceptionally well on all hair types - African, Caucasian, Asian, and mixed textures. Different hair types require slightly different techniques and hook sizes, but the method is universally effective. We have extensive experience with Johannesburg's diverse population and know how to adapt the crochet technique for every hair texture. Whether you have kinky, coily, curly, or straight hair, we can create beautiful crocheted locs."
+    },
+    {
+      "question": "Is R250 for creating new locs or just maintenance?",
+      "answer": "R250 is our base price for crochet maintenance on existing locs or small sections. Creating a full head of new dreadlocks using the crochet method is more intensive and costs R300-R350 depending on your hair length, density, and desired number of locs. We'll provide accurate pricing during consultation based on your specific hair. Maintenance visits every 6-8 weeks are R250. Be clear when booking whether you need creation or maintenance."
+    },
+    {
+      "question": "How should I care for newly crocheted locs?",
+      "answer": "Newly crocheted locs should not be washed for 2-4 weeks to allow them to settle and tighten internally. Sleep with a satin/silk scarf to prevent frizz. Avoid heavy manipulation, oils, or products. The locs may feel stiff initially - this is normal and will soften. After the initial settling period, wash every 2-3 weeks with residue-free shampoo. For maintenance-crocheted locs, wait 3-5 days before washing. We provide detailed aftercare instructions specific to your situation."
+    }
+  ],
+
+  "keywords": [
+    "crochet dreadlocks",
+    "crochet locs",
+    "instant locs",
+    "crochet hook method",
+    "dreadlock crochet maintenance",
+    "tight locs",
+    "professional loc creation"
+  ],
+
+  "localKeywords": [
+    "crochet locs Braamfontein",
+    "instant dreadlocks Braamfontein",
+    "crochet method Johannesburg",
+    "tight locs Braamfontein",
+    "Wits dreadlocks crochet",
+    "professional crochet Braamfontein",
+    "King Tea crochet"
+  ],
+
+  "serviceArea": "Braamfontein, Wits University, Parktown, Hillbrow, Newtown, Johannesburg CBD",
+  "nearbyLandmarks": [
+    "Wits Education Campus",
+    "Braamfontein Precinct",
+    "Constitution Hill",
+    "Chancellor College",
+    "Johannesburg Planetarium"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Crochet Dreadlocks - R250",
+  "ctaSecondary": "WhatsApp for Consultation",
+
+  "testimonials": [
+    {
+      "name": "Ayanda M.",
+      "location": "Braamfontein",
+      "text": "Got instant locs with the crochet method and they're PERFECT! Looked mature from day one. No awkward starter phase. Exactly what I wanted as a student with a busy schedule.",
+      "rating": 5,
+      "service": "Crotchet"
+    },
+    {
+      "name": "Jabulani K.",
+      "location": "Wits Student",
+      "text": "Crochet maintenance every 6 weeks keeps my locs super tight and neat. Professional appearance for internships while maintaining my natural hair journey. Highly recommend!",
+      "rating": 5,
+      "service": "Crotchet"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Don't wash new crocheted locs for 2-4 weeks",
+    "Sleep with satin/silk scarf to prevent frizz",
+    "Avoid excessive manipulation during settling period",
+    "Don't apply oils or heavy products initially",
+    "Locs may feel stiff - this is normal and temporary",
+    "After settling, wash every 2-3 weeks with residue-free shampoo",
+    "Schedule maintenance every 6-8 weeks"
+  ],
+
+  "contraindications": [
+    "Severely damaged or chemically over-processed hair",
+    "Active scalp conditions (treat medically first)",
+    "Hair shorter than 10cm may not crochet well"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R100 for new loc creation (applied to service cost)",
+    "cancellationPolicy": "24 hours notice required for new creation appointments",
+    "reschedulingPolicy": "Reschedule with 24 hours notice without penalty"
+  },
+
+  "seasonalNotes": "Popular method for students starting locs before new academic year or internship season.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Crochet Dreadlock Service",
+    "description": "Professional crochet dreadlock creation and maintenance in Braamfontein. Instant locs or expert maintenance from R250.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braamfontein",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Braamfontein and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "250",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

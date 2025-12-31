@@ -1,0 +1,259 @@
+{
+  "id": "dreadlock-wash-midrand",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Midrand",
+  "locationSlug": "midrand",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Midrand - Clean, Healthy Locs R50 | King Tea",
+  "metaDescription": "Professional dreadlock washing in Midrand from R50. Expert loc cleansing in 30 mins. Serving Midrand, Waterfall & Kyalami. Book King Tea Dreadlocks today!",
+  "heroHeadline": "Professional Dreadlock Wash Service in Midrand",
+  "heroSubheadline": "Fresh, Clean Locs Between Joburg & Pretoria - Only R50",
+
+  "description": "Maintaining clean, healthy dreadlocks is essential for their longevity and appearance. At King Tea Dreadlocks serving Midrand, we offer professional dreadlock washing services that thoroughly cleanse your locs without causing damage or loosening. Our expert stylists understand the unique needs of dreadlocks and use specialized techniques to remove buildup, dirt, and product residue while preserving the integrity of your locs.\n\nMidrand residents, positioned between Johannesburg and Pretoria, appreciate our convenient location and expert service. Unlike regular hair washing, dreadlock cleansing requires specific methods to prevent unraveling and maintain the tight, mature structure you've worked hard to achieve. We use gentle, residue-free shampoos specifically formulated for dreadlocks that won't leave behind wax or buildup.\n\nOur washing process includes scalp massage to promote healthy hair growth and circulation, ensuring your scalp remains clean and free from dandruff or itchiness. Serving Midrand, Waterfall Estate, Kyalami, and surrounding areas, we've built a reputation for exceptional loc care. Whether you're maintaining established locs or caring for newer dreadlocks, our washing service is an essential part of your loc care routine. Regular professional washing (recommended monthly to bi-monthly) helps prevent odor, removes environmental pollutants from Midrand's urban environment, and keeps your locs looking and feeling their absolute best.",
+
+  "shortDescription": "Expert dreadlock washing service in Midrand for just R50. Professional cleansing in 30 minutes using residue-free products. Keep your locs fresh, clean, and healthy. Scalp massage included. Perfectly located between Johannesburg and Pretoria.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Additional services may incur extra charges."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Convenient for Midrand commuters.",
+
+  "benefits": [
+    "Removes buildup without damaging locs",
+    "Prevents odor in Gauteng's climate",
+    "Promotes healthy scalp and hair growth",
+    "Uses residue-free, loc-safe shampoo",
+    "Relaxing scalp massage included",
+    "Maintains loc structure and tightness",
+    "Affordable at only R50",
+    "Quick 30-minute service",
+    "Conveniently located for Midrand residents"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We examine your locs to identify specific needs, buildup areas, or scalp concerns, tailoring the washing process to your requirements."
+    },
+    {
+      "step": 2,
+      "title": "Pre-Wash Preparation",
+      "description": "Your locs are carefully sectioned and prepared for washing, ensuring all locs are accessible for thorough cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Gentle Shampooing",
+      "description": "Using residue-free, loc-safe shampoo, we carefully wash each section to remove dirt, oil, and buildup while maintaining structure."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage",
+      "description": "Relaxing scalp massage promotes circulation, stimulates hair growth, and ensures thorough scalp cleansing."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Complete rinsing removes all shampoo and debris, ensuring no residue remains for healthy dreadlocks."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Finishing",
+      "description": "Gentle drying and aftercare advice to maintain cleanliness between professional washes."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of your loc condition and scalp concerns.",
+    "preparation": "Wear comfortable clothing for 30-minute seated service.",
+    "duringService": "Relaxing experience with gentle loc handling.",
+    "aftercare": "Locs feel lighter and fresher. Allow 4-8 hours drying time."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Trained in multiple loc maintenance techniques",
+    "Expert in all hair types and textures",
+    "Knowledge of loc-safe products"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling to prevent loc damage",
+    "Residue-free shampooing",
+    "Satisfaction guaranteed",
+    "Professional service every time"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Midrand",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Midrand"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Dreadlock specialist washing client locs",
+        "caption": "Professional loc washing service"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Clean healthy dreadlocks",
+        "caption": "Fresh, clean locs after service"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Beautiful maintained dreadlocks",
+        "caption": "Healthy, well-maintained locs"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Professional Dreadlock Washing in Midrand",
+    "Our Expert Loc-Safe Washing Process",
+    "Benefits of Regular Loc Maintenance",
+    "Serving Midrand, Waterfall & Kyalami",
+    "What Makes King Tea Different",
+    "Dreadlock Washing FAQs",
+    "Book Your Wash in Midrand Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should Midrand residents get their dreadlocks washed?",
+      "answer": "We recommend professional washing every 4-6 weeks. Midrand's position between Johannesburg and Pretoria means exposure to urban pollution, so monthly washes can be beneficial. Regular professional washing prevents buildup and odor while maintaining loc health. Between washes, you can rinse with water, but avoid over-washing which can weaken new locs."
+    },
+    {
+      "question": "Will washing damage or unravel my dreadlocks?",
+      "answer": "No, not when done professionally. Our expert technique and loc-safe products are designed to cleanse without loosening your dreadlocks. We use gentle squeezing motions and residue-free shampoo that won't create slippage. Mature locs (6+ months) are stable during washing. For newer locs, we take extra care to maintain structure."
+    },
+    {
+      "question": "Do you serve Waterfall Estate and Kyalami?",
+      "answer": "Absolutely! We serve all of Midrand including Waterfall Estate, Waterfall City, Kyalami, Carlswald, Glen Austin, and surrounding areas. Many of our regular clients come from these neighborhoods for our affordable R50 wash service and expert loc care."
+    },
+    {
+      "question": "Can I get my locs washed during my lunch break?",
+      "answer": "Yes! Our 30-minute wash service is perfect for Midrand professionals. Many clients from nearby offices visit during lunch breaks. We recommend booking an appointment to ensure minimal wait time. The quick service means you can return to work feeling refreshed with clean locs."
+    },
+    {
+      "question": "What's the best time to book for Midrand clients?",
+      "answer": "We're open Monday to Saturday, 9 AM to 6 PM. Early morning (9-10 AM) and late afternoon (4-6 PM) are popular with Midrand commuters. Saturday appointments fill quickly, so book in advance. We accommodate your schedule whether you're coming from Johannesburg or Pretoria."
+    },
+    {
+      "question": "Is R50 the total price or just a starting price?",
+      "answer": "R50 is our fixed price for a standard dreadlock wash service (30 minutes). This includes residue-free shampooing, scalp massage, and rinsing. The price doesn't vary based on hair length or thickness. If you combine with other services like twisting, those are priced separately."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional dreadlock care",
+    "loc cleansing",
+    "dreadlock maintenance"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Midrand",
+    "loc care Midrand",
+    "Midrand dreadlock specialist",
+    "Waterfall dreadlock wash",
+    "Kyalami loc care",
+    "King Tea Dreadlocks Midrand"
+  ],
+
+  "serviceArea": "Midrand, Waterfall Estate, Waterfall City, Kyalami, Carlswald, Glen Austin, Halfway House",
+  "nearbyLandmarks": [
+    "Mall of Africa",
+    "Waterfall City",
+    "Kyalami Corner",
+    "Carlswald Lifestyle Centre",
+    "Midrand Gautrain Station"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Loc Wash - R50",
+  "ctaSecondary": "WhatsApp to Book Now",
+
+  "testimonials": [
+    {
+      "name": "Lerato S.",
+      "location": "Midrand",
+      "text": "Perfect location between work and home! My locs are always clean and healthy after King Tea's wash service. R50 is incredible value.",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "David M.",
+      "location": "Waterfall",
+      "text": "Best loc wash in Midrand. Professional, quick, and my locs feel amazing. The scalp massage is a great bonus!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely (4-12 hours)",
+    "Sit in sunlight or use a fan to speed drying",
+    "Avoid heavy products immediately after washing",
+    "Don't re-twist for at least 24 hours",
+    "Keep locs separated while drying",
+    "Schedule next wash in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections",
+    "Severe scalp sensitivity or open wounds",
+    "Brand new locs (less than 1 week old)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "In winter (May-August), dry scalp may need more frequent washing. Summer (November-February) heat may require more regular maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service",
+    "description": "Expert dreadlock washing in Midrand using residue-free products. Includes scalp massage for healthy locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Midrand",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Midrand, Waterfall, Kyalami and Gauteng",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

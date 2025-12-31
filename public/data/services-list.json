@@ -1,0 +1,484 @@
+{
+  "businessName": "King Tea Dreadlocks",
+  "serviceNiche": "Professional Dreadlock Specialist",
+  "location": "Johannesburg, South Africa",
+  "currency": "ZAR",
+  "totalServices": 9,
+  "lastUpdated": "2025-12-31",
+
+  "services": [
+    {
+      "id": 1,
+      "name": "Wash",
+      "slug": "dreadlock-wash",
+      "category": "maintenance",
+      "shortDescription": "Professional dreadlock washing service to cleanse and refresh your locs",
+      "pricing": {
+        "basePrice": 50,
+        "currency": "ZAR",
+        "displayPrice": "R50"
+      },
+      "duration": {
+        "minutes": 30,
+        "displayDuration": "30 min"
+      },
+      "tags": ["maintenance", "cleansing", "scalp care", "quick service", "affordable"],
+      "seoKeywords": [
+        "dreadlock wash",
+        "loc cleaning",
+        "professional dread wash",
+        "scalp cleansing",
+        "residue-free wash"
+      ],
+      "benefits": [
+        "Removes buildup and residue",
+        "Prevents odor",
+        "Promotes healthy scalp",
+        "Quick 30-minute service",
+        "Affordable at R50"
+      ],
+      "targetAudience": "All loc wearers needing regular maintenance",
+      "seasonalDemand": "year-round",
+      "popularWith": "Established loc wearers, monthly maintenance clients"
+    },
+    {
+      "id": 2,
+      "name": "Twist",
+      "slug": "dreadlock-twist",
+      "category": "maintenance",
+      "shortDescription": "Expert twisting technique to maintain and tighten your dreadlocks",
+      "pricing": {
+        "basePrice": 150,
+        "currency": "ZAR",
+        "displayPrice": "R150"
+      },
+      "duration": {
+        "minutes": 60,
+        "displayDuration": "1 hour"
+      },
+      "tags": ["maintenance", "root work", "tightening", "palm rolling"],
+      "seoKeywords": [
+        "dreadlock twist",
+        "loc retwist",
+        "root maintenance",
+        "palm rolling",
+        "loc tightening"
+      ],
+      "benefits": [
+        "Maintains loc shape and structure",
+        "Addresses new growth at roots",
+        "Prevents loosening",
+        "Professional technique",
+        "1-hour service"
+      ],
+      "targetAudience": "Loc wearers with 3-6 months growth, regular maintenance clients",
+      "seasonalDemand": "year-round",
+      "popularWith": "Working professionals, regular clients"
+    },
+    {
+      "id": 3,
+      "name": "Twist & Style",
+      "slug": "twist-and-style",
+      "category": "styling",
+      "shortDescription": "Complete twist service with creative styling options",
+      "pricing": {
+        "basePrice": 200,
+        "currency": "ZAR",
+        "displayPrice": "R200"
+      },
+      "duration": {
+        "minutes": 90,
+        "displayDuration": "1.5 hours"
+      },
+      "tags": ["styling", "special occasions", "creative styling", "twist maintenance"],
+      "seoKeywords": [
+        "dreadlock styling",
+        "loc updos",
+        "twist and style",
+        "creative loc styles",
+        "special occasion locs"
+      ],
+      "benefits": [
+        "Maintenance plus styling in one visit",
+        "Perfect for events and special occasions",
+        "Creative styling options",
+        "Professional finish",
+        "90-minute transformation"
+      ],
+      "targetAudience": "Clients preparing for events, weddings, photo shoots, special occasions",
+      "seasonalDemand": "peak during wedding season (September-April)",
+      "popularWith": "Event attendees, brides, graduation clients"
+    },
+    {
+      "id": 4,
+      "name": "Crotchet",
+      "slug": "crotchet-dreadlocks",
+      "category": "installation",
+      "shortDescription": "Crochet hook method for instant locs and maintenance",
+      "pricing": {
+        "basePrice": 250,
+        "currency": "ZAR",
+        "displayPrice": "R250"
+      },
+      "duration": {
+        "minutes": 120,
+        "displayDuration": "2 hours"
+      },
+      "tags": ["installation", "crochet method", "instant locs", "tight locs"],
+      "seoKeywords": [
+        "crochet dreadlocks",
+        "crochet locs",
+        "instant locs",
+        "crochet hook method",
+        "professional crocheting"
+      ],
+      "benefits": [
+        "Instant locked appearance",
+        "Tight, neat finish",
+        "Works on all hair types",
+        "Fast installation method",
+        "Professional crochet technique"
+      ],
+      "targetAudience": "New loc clients, those wanting instant mature look, all hair textures",
+      "seasonalDemand": "year-round, slight increase in summer",
+      "popularWith": "First-time loc clients, image-conscious professionals"
+    },
+    {
+      "id": 5,
+      "name": "Crotchet & Style",
+      "slug": "crotchet-and-style",
+      "category": "styling",
+      "shortDescription": "Professional crochet service with custom styling",
+      "pricing": {
+        "basePrice": 300,
+        "currency": "ZAR",
+        "displayPrice": "R300"
+      },
+      "duration": {
+        "minutes": 150,
+        "displayDuration": "2.5 hours"
+      },
+      "tags": ["styling", "crochet", "custom styles", "premium service"],
+      "seoKeywords": [
+        "crochet and style",
+        "styled locs",
+        "crochet loc styling",
+        "professional loc styles"
+      ],
+      "benefits": [
+        "Crochet maintenance with styling",
+        "Perfect for special occasions",
+        "Complete transformation",
+        "Custom styling included",
+        "Premium service experience"
+      ],
+      "targetAudience": "Established loc wearers wanting maintenance + styling, event preparation",
+      "seasonalDemand": "peak during wedding and holiday seasons",
+      "popularWith": "Wedding parties, corporate events, social occasions"
+    },
+    {
+      "id": 6,
+      "name": "Dread Repair",
+      "slug": "dreadlock-repair",
+      "category": "repair",
+      "shortDescription": "Expert repair service for damaged, thinning, or breaking dreadlocks",
+      "pricing": {
+        "basePrice": 300,
+        "currency": "ZAR",
+        "displayPrice": "R300"
+      },
+      "duration": {
+        "minutes": 120,
+        "displayDuration": "2 hours"
+      },
+      "tags": ["repair", "restoration", "damage control", "thin locs", "breaking locs"],
+      "seoKeywords": [
+        "dreadlock repair",
+        "loc repair",
+        "thin locs repair",
+        "breaking locs fix",
+        "damaged dreadlock restoration"
+      ],
+      "benefits": [
+        "Saves locs from breakage",
+        "Repairs thin or weak areas",
+        "Combines or separates locs as needed",
+        "Expert problem-solving",
+        "Restores loc health and appearance"
+      ],
+      "targetAudience": "Clients with damaged, thinning, or breaking locs, DIY repairs gone wrong",
+      "seasonalDemand": "year-round, slight increase after summer (sun damage)",
+      "popularWith": "Long-term loc wearers, post-damage clients, rescue services"
+    },
+    {
+      "id": 7,
+      "name": "Dye",
+      "slug": "dreadlock-dye",
+      "category": "coloring",
+      "shortDescription": "Professional dreadlock coloring and dyeing services",
+      "pricing": {
+        "basePrice": 150,
+        "currency": "ZAR",
+        "displayPrice": "R150"
+      },
+      "duration": {
+        "minutes": 60,
+        "displayDuration": "1 hour"
+      },
+      "tags": ["coloring", "dye", "color refresh", "creative color"],
+      "seoKeywords": [
+        "dreadlock dye",
+        "loc coloring",
+        "colored locs",
+        "dreadlock color service",
+        "professional loc dye"
+      ],
+      "benefits": [
+        "Safe loc coloring technique",
+        "Wide color range available",
+        "Professional application",
+        "Minimal damage to locs",
+        "Quick 1-hour service"
+      ],
+      "targetAudience": "Fashion-forward clients, creative individuals, those wanting color refresh",
+      "seasonalDemand": "peak in spring/summer (September-February)",
+      "popularWith": "Young adults, artists, creative professionals, festival-goers"
+    },
+    {
+      "id": 8,
+      "name": "Invisible Locks",
+      "slug": "invisible-locks",
+      "category": "installation",
+      "shortDescription": "Seamless invisible loc extensions for natural-looking length and volume",
+      "pricing": {
+        "basePrice": 500,
+        "currency": "ZAR",
+        "displayPrice": "R500"
+      },
+      "duration": {
+        "minutes": 240,
+        "displayDuration": "4 hours"
+      },
+      "tags": ["extensions", "invisible locs", "seamless", "length", "volume"],
+      "seoKeywords": [
+        "invisible locs",
+        "invisible dreadlock extensions",
+        "seamless loc extensions",
+        "natural loc extensions",
+        "loc length extensions"
+      ],
+      "benefits": [
+        "Seamless, undetectable extensions",
+        "Instant length and volume",
+        "Natural appearance",
+        "Blends with existing locs",
+        "Long-lasting results"
+      ],
+      "targetAudience": "Clients wanting longer locs without waiting, volume enhancement, damaged loc coverage",
+      "seasonalDemand": "year-round with peak before major events",
+      "popularWith": "Short loc wearers wanting length, volume-seeking clients, special occasions"
+    },
+    {
+      "id": 9,
+      "name": "Micro Locks",
+      "slug": "micro-locks",
+      "category": "installation",
+      "shortDescription": "Precision micro locs installation - the ultimate in versatility and styling freedom",
+      "pricing": {
+        "basePrice": 2500,
+        "currency": "ZAR",
+        "displayPrice": "R2500",
+        "priceRange": "R2500 - R3500",
+        "notes": "Price varies based on hair length, thickness, and density"
+      },
+      "duration": {
+        "minutes": 480,
+        "displayDuration": "8 hours",
+        "notes": "Full day service with breaks"
+      },
+      "tags": ["premium service", "micro locs", "sisterlocks style", "versatility", "professional styling"],
+      "seoKeywords": [
+        "micro locs",
+        "micro locks",
+        "sisterlocks",
+        "tiny locs",
+        "small dreadlocks",
+        "professional micro loc installation"
+      ],
+      "benefits": [
+        "Maximum styling versatility",
+        "Professional, refined appearance",
+        "Suitable for all hair types",
+        "Hundreds of individual locs",
+        "Low maintenance once established",
+        "Can be styled like natural hair",
+        "Perfect for corporate environments",
+        "Expert precision installation"
+      ],
+      "targetAudience": "Professionals, first-time loc clients wanting versatility, style-conscious individuals",
+      "seasonalDemand": "year-round, slight peak in spring (new year transformations)",
+      "popularWith": "Corporate professionals, educators, healthcare workers, style enthusiasts",
+      "depositRequired": true,
+      "depositAmount": 500
+    }
+  ],
+
+  "serviceCategories": {
+    "maintenance": {
+      "name": "Maintenance Services",
+      "description": "Regular upkeep to keep your locs healthy, clean, and looking their best",
+      "services": ["dreadlock-wash", "dreadlock-twist"],
+      "recommendedFrequency": "Every 4-8 weeks"
+    },
+    "styling": {
+      "name": "Styling Services",
+      "description": "Transform your locs for special occasions or everyday elegance",
+      "services": ["twist-and-style", "crotchet-and-style"],
+      "recommendedFrequency": "As needed for events"
+    },
+    "installation": {
+      "name": "Installation Services",
+      "description": "Professional loc creation and extension services",
+      "services": ["crotchet-dreadlocks", "invisible-locks", "micro-locks"],
+      "recommendedFrequency": "One-time or as needed"
+    },
+    "repair": {
+      "name": "Repair Services",
+      "description": "Expert solutions for damaged, thin, or problem locs",
+      "services": ["dreadlock-repair"],
+      "recommendedFrequency": "As needed"
+    },
+    "coloring": {
+      "name": "Color Services",
+      "description": "Safe, professional coloring for dreadlocks",
+      "services": ["dreadlock-dye"],
+      "recommendedFrequency": "Every 8-12 weeks for color refresh"
+    }
+  },
+
+  "packageDeals": [
+    {
+      "name": "Wash & Twist Package",
+      "services": ["dreadlock-wash", "dreadlock-twist"],
+      "regularPrice": 200,
+      "packagePrice": 180,
+      "savings": 20,
+      "description": "Keep your locs clean and maintained with our popular combo service"
+    },
+    {
+      "name": "Special Occasion Package",
+      "services": ["dreadlock-wash", "twist-and-style"],
+      "regularPrice": 250,
+      "packagePrice": 230,
+      "savings": 20,
+      "description": "Perfect preparation for weddings, events, and special occasions"
+    }
+  ],
+
+  "bookingInformation": {
+    "advanceBookingRequired": [
+      "micro-locks",
+      "invisible-locks"
+    ],
+    "advanceBookingRecommended": [
+      "crotchet-dreadlocks",
+      "crotchet-and-style",
+      "dreadlock-repair"
+    ],
+    "walkInsAccepted": [
+      "dreadlock-wash"
+    ],
+    "depositRequired": [
+      {
+        "service": "micro-locks",
+        "amount": 500,
+        "refundable": false
+      }
+    ]
+  },
+
+  "popularCombinations": [
+    {
+      "name": "Full Maintenance Day",
+      "services": ["dreadlock-wash", "dreadlock-twist", "dreadlock-dye"],
+      "estimatedDuration": "2.5 hours",
+      "estimatedCost": "R350"
+    },
+    {
+      "name": "New Client Starter",
+      "services": ["crotchet-dreadlocks", "dreadlock-dye"],
+      "estimatedDuration": "3 hours",
+      "estimatedCost": "R400"
+    },
+    {
+      "name": "Wedding Ready",
+      "services": ["dreadlock-wash", "dreadlock-repair", "twist-and-style"],
+      "estimatedDuration": "4 hours",
+      "estimatedCost": "R550"
+    }
+  ],
+
+  "serviceAreaCoverage": {
+    "primaryArea": "Johannesburg Central",
+    "neighbourhoods": [
+      "Sandton",
+      "Rosebank",
+      "Bryanston",
+      "Fourways",
+      "Randburg",
+      "Melville",
+      "Parktown",
+      "Houghton",
+      "Hyde Park",
+      "Illovo",
+      "Morningside",
+      "Rivonia",
+      "Sunninghill",
+      "Woodmead",
+      "Parkhurst",
+      "Greenside",
+      "Northcliff",
+      "Cresta",
+      "Emmarentia",
+      "Auckland Park"
+    ],
+    "travelRadius": "15km from central Johannesburg"
+  },
+
+  "operatingHours": {
+    "monday": "9:00 AM - 6:00 PM",
+    "tuesday": "9:00 AM - 6:00 PM",
+    "wednesday": "9:00 AM - 6:00 PM",
+    "thursday": "9:00 AM - 6:00 PM",
+    "friday": "9:00 AM - 6:00 PM",
+    "saturday": "9:00 AM - 4:00 PM",
+    "sunday": "Closed (By appointment only for micro locs)",
+    "publicHolidays": "Closed"
+  },
+
+  "contactInformation": {
+    "phone": "+27 (0)XX XXX XXXX",
+    "whatsapp": "+27 (0)XX XXX XXXX",
+    "email": "bookings@kingtea.co.za",
+    "website": "www.kingtea.co.za",
+    "socialMedia": {
+      "instagram": "@kingteadreadlocks",
+      "facebook": "KingTeaDreadlocks",
+      "tiktok": "@kingteadreads"
+    }
+  },
+
+  "paymentMethods": [
+    "Cash",
+    "Card",
+    "EFT",
+    "SnapScan",
+    "Zapper"
+  ],
+
+  "cancellationPolicy": {
+    "standardServices": "24 hours notice required or 50% cancellation fee applies",
+    "premiumServices": "48 hours notice required for micro locs and invisible locs or deposit forfeited",
+    "rescheduling": "Free rescheduling with adequate notice"
+  }
+}

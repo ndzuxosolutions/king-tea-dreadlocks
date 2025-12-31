@@ -1,0 +1,265 @@
+{
+  "id": "dreadlock-twist-benoni",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Benoni",
+  "locationSlug": "benoni",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Benoni - Expert Loc Maintenance R150 | King Tea",
+  "metaDescription": "Professional dreadlock twisting in Benoni from R150. Expert loc maintenance in 1 hour. Keep your dreads tight and neat. East Rand's best! Call 074 790 3768",
+  "heroHeadline": "Expert Dreadlock Twist Service in Benoni",
+  "heroSubheadline": "Keep Your Locs Tight & Neat - R150 for 1 Hour Professional Service",
+
+  "description": "Maintaining tight, neat dreadlocks requires regular professional twisting. At King Tea Dreadlocks serving Benoni and the East Rand, we provide expert dreadlock twisting services that keep your locs looking fresh, well-maintained, and healthy. With over 10 years of specialization in loc care, we understand how to twist dreadlocks of all ages, sizes, and textures.\n\nOur professional twisting technique addresses new growth at the roots, preventing loosening and maintaining the cylindrical shape of each loc. We use the palm-rolling method combined with loc-safe products to ensure your dreadlocks stay tight without causing breakage or thinning. Regular twisting (every 4-6 weeks) is essential for loc health and appearance.\n\nServing Benoni residents and the wider East Rand community, we've built a reputation for exceptional loc maintenance at competitive prices. Our R150 twisting service includes root tightening, overall loc assessment, and styling advice. Whether you have traditional locs, sisterlocks, or freeform dreadlocks, our experienced stylists adapt the technique to your specific loc type.\n\nLocated conveniently for Benoni clients via the N12 or N3, King Tea Dreadlocks makes professional loc maintenance accessible and affordable. Don't let new growth compromise the neat appearance of your locs. Call 074 790 3768 today to book your twisting appointment and experience the difference professional care makes.",
+
+  "shortDescription": "Expert dreadlock twisting in Benoni for R150. Professional loc maintenance in 1 hour. Root tightening and palm rolling techniques. 10+ years experience. Serving Benoni and East Rand. Book King Tea Dreadlocks - call 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R250",
+    "currency": "ZAR",
+    "pricingNote": "Price may vary based on loc count and length. Very long or numerous locs may require additional time and cost."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, flexible hours. Call 074 790 3768 to book your appointment.",
+
+  "benefits": [
+    "Maintains tight, neat loc appearance",
+    "Addresses new growth at roots",
+    "Prevents loosening and unraveling",
+    "Professional palm-rolling technique",
+    "Suitable for all loc types and textures",
+    "Promotes healthy loc development",
+    "Affordable R150 price in Benoni",
+    "Quick 1-hour service"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Loc Assessment",
+      "description": "We examine your locs to assess new growth, identify any problem areas, and determine the best twisting approach for your specific loc type and texture."
+    },
+    {
+      "step": 2,
+      "title": "Product Application",
+      "description": "We apply loc-safe holding products sparingly to provide grip without causing buildup. Our products are residue-free and specifically chosen for dreadlock maintenance."
+    },
+    {
+      "step": 3,
+      "title": "Root Twisting",
+      "description": "Using expert palm-rolling and twisting techniques, we address new growth at each loc's root, tightening and securing the base while maintaining healthy tension."
+    },
+    {
+      "step": 4,
+      "title": "Full Loc Maintenance",
+      "description": "We work through each dreadlock systematically, twisting from root to tip to maintain cylindrical shape and address any loose areas along the loc shaft."
+    },
+    {
+      "step": 5,
+      "title": "Quality Check",
+      "description": "We inspect all locs to ensure consistent tightness, proper tension, and overall neat appearance. Any problem locs receive extra attention."
+    },
+    {
+      "step": 6,
+      "title": "Styling & Advice",
+      "description": "We style your newly twisted locs and provide aftercare instructions to maintain your fresh appearance between appointments."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief discussion of your loc journey, concerns, and goals. We'll assess how often you need twisting based on your hair growth rate.",
+    "preparation": "Come with clean, dry locs if possible. Wear comfortable clothing as you'll be seated for about 1 hour.",
+    "duringService": "Relaxing experience with gentle manipulation of your locs. Some scalp tenderness is normal but should not be painful.",
+    "aftercare": "Avoid wetting locs for 24-48 hours to allow the twist to set. Sleep with a satin bonnet or pillowcase. Next twist recommended in 4-6 weeks."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all loc maintenance methods",
+    "Trained in palm-rolling and interlocking techniques",
+    "Knowledge of hair growth patterns and loc development"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional, even twisting",
+    "Appropriate tension - not too tight",
+    "Neat, polished appearance",
+    "Satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?fm=jpg&q=80&w=1920&ixlib=rb-4.1.0",
+      "alt": "Professional dreadlock twisting service in Benoni",
+      "caption": "Expert Loc Twisting - King Tea Dreadlocks Benoni"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?fm=jpg&q=80&w=1200&ixlib=rb-4.1.0",
+        "alt": "Dreadlock maintenance in progress",
+        "caption": "Professional loc maintenance techniques"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?fm=jpg&q=80&w=1200&ixlib=rb-4.1.0",
+        "alt": "Well-maintained dreadlocks in Benoni",
+        "caption": "Fresh, professional twist results"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?fm=jpg&q=80&w=1200&ixlib=rb-4.1.0",
+        "alt": "Healthy dreadlocks after twisting",
+        "caption": "Maintained, healthy locs"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Twisting is Essential for Your Locs in Benoni",
+    "Our Professional Loc Twisting Process",
+    "Benefits of Professional vs DIY Twisting",
+    "How Often Should Benoni Residents Get Locs Twisted?",
+    "Dreadlock Twisting FAQs for East Rand Clients",
+    "Book Your Loc Twist in Benoni Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks twisted in Benoni?",
+      "answer": "Most people need professional twisting every 4-6 weeks, depending on hair growth rate. If you have fast-growing hair, you may need twisting every 3-4 weeks. Slower hair growth may allow 6-8 weeks between appointments. At King Tea, we'll assess your specific needs and recommend an optimal schedule. Regular twisting prevents excessive new growth from weakening your locs and maintains their neat appearance."
+    },
+    {
+      "question": "Will twisting damage my dreadlocks or cause thinning?",
+      "answer": "When done properly by professionals like King Tea, twisting should not damage your locs. We use appropriate tension - tight enough to maintain the loc but not so tight that it stresses the hair follicle or causes breakage. Over-twisting or twisting too frequently can cause thinning, which is why we recommend proper intervals between services. DIY twisting often causes problems due to excessive tension or improper technique."
+    },
+    {
+      "question": "What's the difference between twisting and re-twisting?",
+      "answer": "The terms are often used interchangeably. 'Re-twisting' typically refers to maintaining existing locs by twisting new growth at the roots. This is what we do during most maintenance appointments. Initial 'twisting' refers to creating new locs using the two-strand twist method. At King Tea in Benoni, our R150 service is for re-twisting/maintenance of existing locs."
+    },
+    {
+      "question": "Can I twist my own dreadlocks at home?",
+      "answer": "While some people successfully twist their own locs, professional twisting offers significant advantages. We can see and reach all areas of your head, ensure even tension throughout, identify potential problems early, and use proper techniques that prevent damage. DIY twisting often misses back sections, applies uneven pressure, or over-tightens causing breakage. For best results, East Rand residents trust King Tea's professional service."
+    },
+    {
+      "question": "What products do you use for twisting at King Tea?",
+      "answer": "We use residue-free, loc-safe holding products designed specifically for dreadlocks. These provide enough grip for twisting without leaving buildup that can weaken locs over time. We avoid heavy waxes, gels with petroleum, or products containing silicones. Product choice varies based on your hair type - coarser hair may need stronger hold while finer hair needs lighter products."
+    },
+    {
+      "question": "How long will my twist last?",
+      "answer": "With proper care, your professional twist should maintain a neat appearance for 4-6 weeks until new growth becomes visible. To maximize twist longevity: avoid wetting locs for 24-48 hours after service, sleep with satin protection, avoid excessive manipulation, and don't over-wash. Benoni's climate generally allows twists to last well with minimal maintenance between appointments."
+    },
+    {
+      "question": "Do you twist all types of dreadlocks?",
+      "answer": "Yes! King Tea twists all loc types including traditional dreadlocks, sisterlocks, micro locs, interlocked locs, freeform locs, and instant locs. We adapt our technique based on your loc method, size, age, and hair texture. We also work with colored locs, loc extensions, and locs on all hair types. Our 10+ years of experience means we've seen and successfully maintained every loc variety."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc retwist",
+    "dreadlock maintenance",
+    "loc tightening",
+    "palm rolling",
+    "root twisting",
+    "professional loc care"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Benoni",
+    "loc retwist Benoni",
+    "Benoni dreadlock maintenance",
+    "East Rand loc twisting",
+    "dreadlocks Benoni",
+    "Benoni loc specialist",
+    "King Tea Benoni"
+  ],
+
+  "serviceArea": "Benoni, Boksburg, Brakpan, Springs, Kempton Park, Edenvale, Bedfordview, East Rand",
+  "nearbyLandmarks": [
+    "Benoni Country Club",
+    "Lakeside Mall Benoni",
+    "Benoni Northerns",
+    "Rynfield Shopping Centre",
+    "Tom Jones Stadium"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Loc Twist - R150",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {
+      "name": "Sipho D.",
+      "location": "Benoni",
+      "text": "King Tea's twisting service is the best I've found in the East Rand. My locs always look fresh and neat for weeks. Worth every cent of the R150!",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Nomsa P.",
+      "location": "Benoni Central",
+      "text": "I've been going to King Tea for 2 years now. They know exactly how to handle my locs - perfect tension every time, never too tight. Highly recommend!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid wetting locs for 24-48 hours to allow twist to set properly",
+    "Sleep with satin or silk bonnet/pillowcase to protect locs",
+    "Avoid excessive touching or manipulation for first 48 hours",
+    "Don't apply additional products for at least 1 week",
+    "Palm roll locs gently daily to maintain cylindrical shape",
+    "Schedule next twist in 4-6 weeks depending on hair growth"
+  ],
+
+  "contraindications": [
+    "Active scalp infection or severe irritation",
+    "Recent chemical processing (wait 2 weeks)",
+    "Very weak or severely damaged locs (may need repair first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "In Gauteng's dry winter, locs may need less frequent washing but consistent twisting schedule. Summer sweating may require slightly more frequent maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twisting Service",
+    "description": "Expert dreadlock twisting and maintenance in Benoni. Root tightening and palm rolling for healthy, neat locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "+27747903768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Benoni",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Benoni and East Rand",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "dreadlock-wash-johannesburg-cbd",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Johannesburg CBD",
+  "locationSlug": "johannesburg-cbd",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Wash Johannesburg CBD - King Tea | Fresh Locs R50 in City",
+  "metaDescription": "Professional dreadlock wash in Johannesburg CBD from R50. King Tea serving city center - expert loc cleansing in 30 minutes. Fresh locs for busy professionals!",
+  "heroHeadline": "Professional Dreadlock Wash in Johannesburg CBD",
+  "heroSubheadline": "King Tea Serving City Center - R50 for Fresh, Clean Locs",
+  "description": "Keep your dreadlocks fresh and professional with King Tea Dreadlocks' washing service, conveniently serving Johannesburg CBD! Perfect for busy city professionals, office workers, and downtown residents, our expert loc care is accessible right in the heart of Johannesburg. With over 10 years of expertise, we deliver quick, professional service that fits your busy schedule.\n\nUrban living means your locs face pollution, dust, and daily wear. Our 30-minute washing service uses residue-free, loc-safe products to thoroughly cleanse without damaging your locks. We include a relaxing scalp massage - the perfect midday break from your busy CBD lifestyle.\n\nServing Johannesburg CBD, Marshalltown, Newtown, Braamfontein, and central Johannesburg at just R50, we make professional loc care affordable and convenient for everyone working or living in the city center.",
+  "shortDescription": "Expert dreadlock washing in Johannesburg CBD for R50. King Tea serves city professionals with 30-minute loc cleansing. Fresh locs, perfect for busy CBD lifestyles!",
+  "pricing": {"basePrice": "R50", "priceRange": "R50", "currency": "ZAR", "pricingNote": "Fixed price for standard wash. Convenient CBD location."},
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Walk-ins welcome for CBD professionals!",
+  "benefits": ["Removes urban pollution and buildup", "Quick 30-minute service for busy schedules", "Professional appearance for work", "Residue-free loc-safe products", "Relaxing midday break", "Convenient CBD location", "Extremely affordable at R50", "Perfect for city professionals", "Serving Johannesburg city center", "10+ years expertise"],
+  "process": [
+    {"step": 1, "title": "Quick Assessment", "description": "Fast assessment of your loc needs."},
+    {"step": 2, "title": "Efficient Preparation", "description": "Quick sectioning for thorough washing."},
+    {"step": 3, "title": "Shampooing", "description": "Residue-free cleansing removes city pollution."},
+    {"step": 4, "title": "Scalp Massage", "description": "Brief relaxing massage."},
+    {"step": 5, "title": "Thorough Rinsing", "description": "Complete residue removal."},
+    {"step": 6, "title": "Quick Aftercare", "description": "Fast aftercare advice for busy professionals."}
+  ],
+  "whatToExpect": {"consultation": "Brief loc condition check.", "preparation": "30-minute service perfect for lunch breaks.", "duringService": "Relaxing, efficient service.", "aftercare": "Fresh locs, ready to return to work."},
+  "qualifications": ["10+ years specialization", "Expert in all hair types", "Fast professional service", "CBD-friendly scheduling"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Gentle handling", "Residue-free shampooing", "Professional quick service", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Professional loc wash in Johannesburg CBD", "caption": "Expert Loc Washing - King Tea, Serving Joburg CBD"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Clean locs", "caption": "Fresh, professional locs"},
+      {"url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Scalp massage", "caption": "Midday relaxation"},
+      {"url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Maintained locs", "caption": "Professional care"}
+    ]
+  },
+  "h2Headings": ["Why CBD Professionals Choose King Tea", "Quick Loc Care for Busy Schedules", "Our Fast Professional Process", "Serving Johannesburg City Center", "Washing FAQs", "Book Your R50 CBD Wash"],
+  "faq": [
+    {"question": "Do you offer lunch-break appointments?", "answer": "Yes! Our 30-minute service is perfect for CBD professionals on lunch breaks. Walk-ins welcome or book ahead for guaranteed timing."},
+    {"question": "How do I get to your CBD location?", "answer": "We're conveniently accessible from Johannesburg CBD, Marshalltown, and central areas. Call 074 790 3768 for directions!"},
+    {"question": "Can I return to work immediately after?", "answer": "Absolutely! Your locs will be fresh and professional-looking. We provide quick drying tips for busy schedules."}
+  ],
+  "keywords": ["dreadlock wash", "loc washing", "professional loc care", "urban loc care"],
+  "localKeywords": ["dreadlock wash Johannesburg CBD", "loc care Joburg city", "CBD dreadlock specialist", "Johannesburg city center locs", "King Tea CBD"],
+  "serviceArea": "Johannesburg CBD, Marshalltown, Newtown, Braamfontein, Central Johannesburg, City Center",
+  "nearbyLandmarks": ["Johannesburg Stock Exchange", "Carlton Centre", "Gandhi Square", "Constitution Hill", "Park Station"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R50 CBD Wash",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+  "testimonials": [{"name": "Thabo W.", "location": "Johannesburg CBD", "text": "Perfect for my lunch break! Quick, professional, and my locs always feel fresh. Best R50 in the CBD!", "rating": 5, "service": "Wash"}],
+  "relatedServices": ["dreadlock-twist", "twist-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["Allow air drying", "Avoid heavy products", "Keep locs separated while drying", "Schedule next wash in 4-6 weeks"],
+  "contraindications": ["Active scalp infections", "Severe sensitivity", "Brand new locs (under 1 week)"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice preferred", "reschedulingPolicy": "Flexible rescheduling for CBD professionals"},
+  "seasonalNotes": "Extra cleansing important in Johannesburg CBD's urban environment year-round.",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Professional Dreadlock Wash", "description": "Expert dreadlock washing in Johannesburg CBD from R50 in 30 minutes. Perfect for busy professionals.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Johannesburg CBD", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Johannesburg CBD and City Center", "offers": {"@type": "Offer", "price": "50", "priceCurrency": "ZAR"}}
+}

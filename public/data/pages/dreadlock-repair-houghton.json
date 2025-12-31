@@ -1,0 +1,268 @@
+{
+  "id": "dreadlock-repair-houghton",
+  "service": "Dread Repair",
+  "serviceSlug": "dreadlock-repair",
+  "location": "Houghton",
+  "locationSlug": "houghton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Repair Houghton - Fix Damaged Locs R300 | King Tea",
+  "metaDescription": "Professional dreadlock repair in Houghton from R300. Fix thin, breaking, or damaged locs in 2 hours. Expert restoration for healthy beautiful locs. Book now!",
+  "heroHeadline": "Expert Dreadlock Repair Service in Houghton",
+  "heroSubheadline": "Restore Damaged, Thin, or Breaking Locs - Professional Repair R300",
+
+  "description": "When your beloved dreadlocks experience damage, thinning, breakage, or other issues, King Tea Dreadlocks in Houghton provides expert repair services that restore your locs to health and beauty. Our specialized 2-hour repair service addresses common loc problems including thinning at the roots, mid-shaft weakness, splitting, unraveling, and breakage. With over 10 years of experience, we've seen and successfully repaired virtually every type of loc damage.\n\nDreadlocks can become damaged for various reasons - excessive tension during maintenance, chemical treatments, environmental damage, lack of proper care, or simply aging. For Houghton residents who've invested time growing beautiful locs, damage can be distressing. The good news is that most loc damage is repairable with professional intervention. Our repair techniques include crochet hook reinforcement, loc combination (joining thin locs), strategic cutting and reattachment, and deep conditioning treatments.\n\nOur repair process begins with thorough assessment. We examine each damaged loc, identify the cause of damage, and develop a customized repair plan. Some locs may need tightening and reinforcement using crochet technique. Others might require combination with neighboring locs to increase thickness. Severely damaged sections may need trimming and reattachment. We're honest about what's achievable and work with you to restore your locs while maintaining your desired length and aesthetic.\n\nServing Houghton and surrounding areas, we understand the emotional attachment to your locs. They're not just hair - they're part of your identity and represent years of growth and care. Our R300 repair service provides professional restoration that can save your locs from further deterioration or the need for complete restart. Trust King Tea Dreadlocks for expert, compassionate loc repair in Houghton.",
+
+  "shortDescription": "Professional dreadlock repair in Houghton for R300. Expert restoration of thin, damaged, or breaking locs in 2 hours. Crochet reinforcement, loc combination, and specialized treatments. Save your locs with 10+ years expertise. Serving Houghton's discerning community.",
+
+  "pricing": {
+    "basePrice": "R300",
+    "priceRange": "R300 - R500",
+    "currency": "ZAR",
+    "pricingNote": "R300 for standard repair work (2 hours). Extensive damage may require multiple sessions or additional fees. Consultation provided."
+  },
+
+  "duration": "2 hours",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book consultation to assess damage before scheduling repair.",
+
+  "benefits": [
+    "Save locs from further deterioration or loss",
+    "Professional assessment and customized repair plan",
+    "Expert crochet reinforcement techniques",
+    "Loc combination for thin or weak locs",
+    "Strengthen and thicken damaged areas",
+    "Prevent future breakage",
+    "Restore confidence in your locs",
+    "Avoid starting over from scratch",
+    "10+ years repair expertise",
+    "Compassionate, understanding service"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Damage Assessment",
+      "description": "We thoroughly examine your locs to identify all areas of damage, assess severity, and determine the cause. This comprehensive assessment informs our repair strategy."
+    },
+    {
+      "step": 2,
+      "title": "Repair Plan Discussion",
+      "description": "We explain what we found, discuss repair options, and develop a customized plan. We're honest about what's achievable and make sure you understand the process before beginning."
+    },
+    {
+      "step": 3,
+      "title": "Repair Execution - Reinforcement",
+      "description": "Using crochet hooks and specialized techniques, we reinforce thin or weak areas. This involves pulling loose hairs back into the loc body, tightening weak sections, and strengthening the overall structure."
+    },
+    {
+      "step": 4,
+      "title": "Loc Combination (If Needed)",
+      "description": "For severely thin locs, we may combine them with neighboring locs to create thicker, healthier dreadlocks. This strategic combination maintains your overall loc count while eliminating weak areas."
+    },
+    {
+      "step": 5,
+      "title": "Treatment Application",
+      "description": "We apply strengthening treatments or conditioning as needed to improve loc health and prevent future damage. Only loc-safe products are used."
+    },
+    {
+      "step": 6,
+      "title": "Prevention Education",
+      "description": "We provide detailed aftercare instructions and guidance on preventing future damage. Understanding proper care is crucial for long-term loc health."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "15-20 minute assessment where we examine damage and discuss realistic outcomes. Bring photos of your locs before damage if available.",
+    "preparation": "Come with unwashed locs so we can see true condition. Wear comfortable clothing as you'll be seated for 2 hours. Be prepared for honest assessment.",
+    "duringService": "Some pulling sensation during crochet reinforcement is normal. Process requires patience but is generally comfortable. We work carefully to minimize discomfort.",
+    "aftercare": "Repaired locs will look immediately improved though full recovery takes weeks. Follow aftercare carefully. Avoid practices that caused original damage. Schedule follow-up if extensive damage."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in all repair techniques",
+    "Trained in crochet reinforcement methods",
+    "Extensive experience with damaged locs"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Honest assessment of damage",
+    "Professional repair techniques",
+    "Clear communication throughout",
+    "Prevention guidance provided"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock repair service in Houghton",
+      "caption": "Expert Loc Repair - King Tea Dreadlocks Houghton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Dreadlock repair process",
+        "caption": "Professional crochet repair technique"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Restored healthy dreadlocks",
+        "caption": "Beautiful results after professional repair"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Dreadlock maintenance and care",
+        "caption": "Expert care for long-lasting healthy locs"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Common Dreadlock Damage and Causes",
+    "The King Tea Repair Process",
+    "Can All Loc Damage Be Repaired?",
+    "Preventing Future Dreadlock Damage",
+    "Repair vs. Starting Over: What's Best?",
+    "Dreadlock Repair FAQs for Houghton Clients"
+  ],
+
+  "faq": [
+    {
+      "question": "What types of loc damage can you repair?",
+      "answer": "We repair most common types of loc damage including: thinning at roots or mid-shaft, splitting or unraveling locs, breakage, weak or fragile areas, loose or coming-undone locs, and locs damaged by chemicals or excessive heat. We use crochet reinforcement, loc combination, strategic trimming, and strengthening treatments. During assessment, we'll honestly tell you what's repairable and what might require more drastic measures like cutting or restarting."
+    },
+    {
+      "question": "How do I know if my locs need professional repair?",
+      "answer": "Signs your locs need repair include: visible thinning (you can see through the loc), frequent breakage, locs that feel weak or fragile when touched, unraveling at ends or mid-shaft, excessive shedding from locs, locs that won't stay twisted or maintain shape, or pain/tenderness at roots. If you're concerned about your locs' health, book a consultation. Early intervention prevents minor issues from becoming major problems requiring extensive repair or restart."
+    },
+    {
+      "question": "Will repair damage my locs further?",
+      "answer": "No! Our repair techniques are designed to strengthen and restore, not cause additional damage. We use gentle crochet methods with appropriate tension, and we avoid aggressive pulling or manipulation. The repair process might involve some discomfort as we work with damaged areas, but we're extremely careful. Many Houghton clients have saved their locs through our repair services when they thought restarting was the only option."
+    },
+    {
+      "question": "How long do repairs last?",
+      "answer": "When combined with proper aftercare, repairs should be permanent or last many months to years. The key is preventing the conditions that caused the original damage. If damage was caused by excessive tension, you must avoid this in future maintenance. If chemical damage, avoid further chemicals. We provide detailed prevention guidance. Some clients need occasional touch-up repairs (every 6-12 months) if they have naturally fine or fragile hair, which is normal and manageable."
+    },
+    {
+      "question": "Can you repair locs that are breaking at the root?",
+      "answer": "Root breakage is serious but often repairable if caught early. We assess whether the breakage is from excessive tension (traction alopecia), natural hair weakness, or other causes. Mild to moderate root thinning can be reinforced with crochet technique and reduced tension in future maintenance. Severe root damage may require combining the affected loc with a neighboring loc or, in worst cases, cutting that loc. Honest assessment during consultation determines the best approach for your specific situation."
+    },
+    {
+      "question": "Why does repair cost R300?",
+      "answer": "Dreadlock repair is intricate, time-consuming work requiring 2+ hours of focused expertise. We're not just maintaining healthy locs but actively rebuilding damaged ones, which is more complex and demanding. The R300 cost reflects the specialized skills, careful attention to detail, and the potential to save years of loc growth. Compared to starting over (which costs time, money, and emotional energy), professional repair is excellent value for preserving your investment in your locs."
+    },
+    {
+      "question": "Should I repair or start my locs over?",
+      "answer": "This depends on the extent of damage and your goals. If less than 30% of locs are damaged, repair is usually best. If damage is widespread (50%+ of locs) or very severe, starting fresh might be better. We provide honest assessment during consultation. Factors include: how much length you'd lose, your timeline (repairs take time), your budget, and your emotional attachment. Many Houghton clients choose repair to preserve their loc journey, while others embrace the fresh start opportunity."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock repair",
+    "loc repair",
+    "thin dreadlocks",
+    "breaking locs",
+    "damaged dreadlocks",
+    "loc restoration",
+    "dreadlock reinforcement"
+  ],
+
+  "localKeywords": [
+    "dreadlock repair Houghton",
+    "loc repair Houghton",
+    "fix damaged locs Houghton Johannesburg",
+    "thin locs repair Houghton",
+    "breaking dreadlocks Houghton",
+    "King Tea loc repair",
+    "professional loc restoration Houghton"
+  ],
+
+  "serviceArea": "Houghton, Killarney, Norwood, Orange Grove, Oaklands, Highlands North, Waverley, Parktown",
+  "nearbyLandmarks": [
+    "Nelson Mandela's Houghton Residence",
+    "Houghton Golf Club",
+    "Houghton Estate",
+    "Killarney Mall",
+    "Norwood Shopping Centre"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Repair Consultation - R300",
+  "ctaSecondary": "WhatsApp for Damage Assessment",
+
+  "testimonials": [
+    {
+      "name": "Naledi P.",
+      "location": "Houghton",
+      "text": "My locs were so thin and breaking - I thought I'd have to cut them all off. King Tea's repair work saved them! Used crochet to reinforce and now they're strong again. I'm so grateful!",
+      "rating": 5,
+      "service": "Dread Repair"
+    },
+    {
+      "name": "Robert S.",
+      "location": "Killarney",
+      "text": "Had several locs breaking at the roots. King Tea assessed the damage, combined some locs, reinforced others. Professional, honest service. My locs look great now. Highly recommend!",
+      "rating": 5,
+      "service": "Dread Repair"
+    }
+  ],
+
+  "relatedServices": [
+    "crotchet-dreadlocks",
+    "dreadlock-twist",
+    "dreadlock-wash"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid practices that caused original damage (excessive tension, chemicals, etc.)",
+    "Be extra gentle with repaired locs for 2-3 weeks",
+    "Use recommended strengthening treatments if provided",
+    "Sleep with satin scarf to minimize friction",
+    "Don't manipulate repaired areas excessively",
+    "Schedule follow-up assessment in 4-6 weeks",
+    "Maintain regular washing and maintenance schedule with gentle techniques"
+  ],
+
+  "contraindications": [
+    "Locs that are 80%+ damaged (restart may be better option)",
+    "Active scalp infections (treat first)",
+    "Severe traction alopecia (medical consultation needed first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": true,
+    "depositAmount": "R100 (non-refundable, applied to service)",
+    "cancellationPolicy": "48 hours notice required or deposit forfeited",
+    "reschedulingPolicy": "Reschedule once without penalty with 24 hours notice"
+  },
+
+  "seasonalNotes": "Address loc damage promptly - don't wait for special occasions. Early intervention prevents minor damage from becoming severe.",
+  "specialOffers": "Free follow-up assessment within 30 days of repair service!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Repair Service",
+    "description": "Expert dreadlock repair in Houghton. Restore damaged, thin, or breaking locs with professional techniques and care.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Houghton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Houghton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "300",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "dreadlock-dye-orange-farm",
+  "service": "Dye",
+  "serviceSlug": "dreadlock-dye",
+  "location": "Orange Farm",
+  "locationSlug": "orange-farm",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Dye Orange Farm - Color Your Locs R150 | King Tea",
+  "metaDescription": "Professional dreadlock coloring in Orange Farm from R150. Safe loc dyeing in 1 hour. All colors available. Call King Tea 074 790 3768!",
+  "heroHeadline": "Professional Dreadlock Dyeing Service in Orange Farm",
+  "heroSubheadline": "Transform Your Locs with Color - R150 for 1 Hour",
+  "description": "Add vibrancy, personality, and style to your dreadlocks with professional coloring from King Tea Dreadlocks. Serving Orange Farm's creative community of 180,000 residents, we specialize in safe, effective dreadlock dyeing that brings your color vision to life while maintaining your locs' health and integrity.\n\nColoring dreadlocks requires different techniques than coloring loose hair. The dense, compact nature of locs means color must be applied carefully to ensure even penetration and vibrant results. Our 10+ years of experience with loc coloring across all hair textures means we understand exactly how to achieve beautiful, long-lasting color on dreadlocks. Whether you want natural browns and blacks, vibrant reds and burgundies, fashion colors like blue or purple, or trendy ombre and highlight effects, we deliver stunning results.\n\nOrange Farm's vibrant youth culture embraces bold self-expression, and colored locs are increasingly popular. From subtle enhancements that add dimension to your natural color, to dramatic transformations with bright fashion shades, we work with you to create the perfect look. We use quality hair color products specifically chosen for effectiveness on locs, ensuring color penetrates thoroughly and lasts for months.\n\nAt R150 for professional dyeing service, Orange Farm residents can afford to express themselves through color. This price includes consultation, color application, and aftercare advice. Book your dye appointment today and discover your locs' colorful potential!",
+  "shortDescription": "Professional dreadlock dyeing in Orange Farm for R150. Safe, vibrant color in 1 hour. All shades available—natural, fashion, ombre. Expert application. Call King Tea Dreadlocks at 074 790 3768 to book your color transformation.",
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R300",
+    "currency": "ZAR",
+    "pricingNote": "R150 for standard single-color application. Multiple colors, ombre, or highlights R200-300. Very long locs may incur additional product charges."
+  },
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book color appointments in advance for Orange Farm.",
+  "benefits": [
+    "Express your unique style and personality",
+    "Safe coloring techniques for locs",
+    "Even, vibrant color results",
+    "All colors available—natural to fashion shades",
+    "Ombre and highlight options",
+    "Long-lasting color (3-6 months)",
+    "Expert application by 10+ years specialists",
+    "Affordable R150 starting price",
+    "Consultation included"
+  ],
+  "process": [
+    {"step": 1, "title": "Color Consultation", "description": "We discuss your desired color, show you shade options, and assess your current loc color and condition. We'll advise on what's realistically achievable and recommend complementary shades."},
+    {"step": 2, "title": "Preparation & Protection", "description": "Your locs are prepared for coloring. We protect your scalp, hairline, and skin from staining. If needed, we may wash locs first to ensure clean application."},
+    {"step": 3, "title": "Color Application", "description": "Professional hair color is applied systematically to each loc, ensuring thorough penetration and even coverage. For ombre or highlights, we use specialized techniques to create beautiful gradients or dimensional effects."},
+    {"step": 4, "title": "Processing Time", "description": "Color is allowed to process for the appropriate time based on desired shade intensity and your hair's absorption rate. We monitor throughout to ensure perfect results."},
+    {"step": 5, "title": "Thorough Rinsing", "description": "Color is rinsed completely until water runs clear. This is crucial for preventing color transfer and ensuring locs are clean and fresh."},
+    {"step": 6, "title": "Finishing & Aftercare Education", "description": "Locs are gently dried and we provide specific aftercare instructions on maintaining your new color, extending its vibrancy, and caring for colored locs."}
+  ],
+  "whatToExpect": {
+    "consultation": "Bring inspiration photos if you have specific color goals. We'll show you our color book and recommend shades that will look stunning on you.",
+    "preparation": "Come with clean locs if possible. Wear dark clothing that you don't mind potentially getting color on (though we're careful!).",
+    "duringService": "Color application (20-30 min), processing (20-30 min), rinsing and drying (15-20 min). Total about 1 hour. You'll see your transformation emerge!",
+    "aftercare": "Color will be vibrant immediately. Use sulfate-free shampoo. Avoid over-washing. Expect 3-6 months of beautiful color before fading."
+  },
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in loc-specific coloring techniques",
+    "Trained in all color application methods",
+    "Serving Orange Farm's creative community"
+  ],
+  "yearsExperience": "10+ years specializing in dreadlock coloring",
+  "guarantees": [
+    "Safe coloring methods",
+    "Even, vibrant color results",
+    "No excessive damage to locs",
+    "Professional color products only",
+    "Satisfaction guaranteed"
+  ],
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Colored dreadlocks in Orange Farm",
+      "caption": "Professional Loc Coloring - King Tea Dreadlocks Orange Farm"
+    },
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Vibrant dyed dreadlocks", "caption": "Beautiful color transformations"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Professional loc dyeing Orange Farm", "caption": "Expert color application"},
+      {"url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Creative dreadlock colors", "caption": "Express yourself with color"}
+    ]
+  },
+  "h2Headings": [
+    "Popular Dreadlock Colors in Orange Farm",
+    "How We Color Dreadlocks Safely",
+    "Color Options: Natural, Fashion & Ombre",
+    "Maintaining Your Colored Locs",
+    "Dreadlock Dye FAQs for Orange Farm Residents",
+    "Book Your Loc Coloring in Orange Farm Today"
+  ],
+  "faq": [
+    {"question": "What colors can I dye my dreadlocks?", "answer": "Almost any color is possible! Popular choices in Orange Farm include: natural shades (blacks, dark browns, chestnuts, mahogany), vibrant reds and burgundies, fashion colors (purple, blue, green, pink), ombre effects (dark roots fading to lighter or colored tips), and highlights or lowlights for dimension. During consultation, we'll show you our full color range and recommend what will work best with your natural hair color and skin tone."},
+    {"question": "Will dyeing damage my dreadlocks?", "answer": "Professional coloring with quality products causes minimal damage when done correctly. There's always some effect from chemical processing, but we use techniques that minimize stress on your locs. The compact nature of locs actually protects the hair somewhat compared to loose hair coloring. We don't recommend frequent color changes or excessive bleaching (which is very damaging). For Orange Farm clients wanting dramatic color changes, we'll advise on the safest approach."},
+    {"question": "Do I need to bleach my locs first for bright colors?", "answer": "It depends on your natural hair color and desired result. Dark hair (most Orange Farm residents) requires bleaching or lightening to achieve bright fashion colors like blue, purple, pink, or pastel shades. However, vibrant reds, burgundies, and some purples can show up on dark hair without bleaching. Bleaching costs extra (R200-300 additional) and takes longer (2-3 hours total). During consultation, we'll explain what's needed for your desired color."},
+    {"question": "How long will my loc color last?", "answer": "Permanent color lasts until it grows out (your natural color grows from the roots). Fashion colors and semi-permanent dyes gradually fade over 3-6 months depending on washing frequency, sun exposure, and loc porosity. Orange Farm's sunny climate can accelerate fading. To extend color life: wash less frequently, use sulfate-free shampoo, protect from prolonged sun, and return for color refresh every 4-6 months. Many clients refresh just the faded areas rather than full re-coloring."},
+    {"question": "Can you do ombre or two-tone color on locs?", "answer": "Absolutely! Ombre (gradient from one color to another, typically dark roots to lighter or colored tips) is very popular in Orange Farm. This costs R200-250 depending on complexity. We can also do highlights throughout, two-tone sections, or color just the tips. Creative color placement adds dimension and style to your locs. Bring inspiration photos and we'll create a custom look for you."},
+    {"question": "Should I wash my locs before dyeing?", "answer": "Yes, come with clean locs washed 1-2 days before your appointment. Clean locs allow better color penetration. However, don't wash the same day—your scalp's natural oils provide some protection during coloring. If your locs are very dirty, we can wash them first for an additional R50 charge. Completely dry locs are essential—wet locs dilute color and prevent proper absorption."},
+    {"question": "Why is dreadlock coloring R150 in Orange Farm?", "answer": "R150 is our community price for standard single-color application on medium-length locs. This includes consultation, professional color products, expert application, and aftercare advice. More complex services cost more: bleaching + color (R300-400), ombre or highlights (R200-300), very long locs (R200-250). We believe Orange Farm residents deserve affordable access to quality coloring services. Our pricing reflects our commitment to serving our community fairly while using professional products and techniques."}
+  ],
+  "keywords": ["dreadlock dye", "loc coloring", "colored locs", "dreadlock color", "loc hair dye", "fashion color locs", "ombre dreadlocks"],
+  "localKeywords": ["dreadlock dye Orange Farm", "colored locs Orange Farm", "loc coloring Orange Farm township", "dye dreadlocks Orange Farm", "Orange Farm loc color", "King Tea coloring Orange Farm"],
+  "serviceArea": "Orange Farm, Drieziek, Stretford, Golden Gardens, and surrounding southern Johannesburg areas",
+  "nearbyLandmarks": ["Orange Farm Mall", "Stretford Extension", "Drieziek Township", "Golden Gardens", "Orange Farm Clinic"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Coloring - R150",
+  "ctaSecondary": "WhatsApp for Color Consultation",
+  "testimonials": [
+    {"name": "Kgotso R.", "location": "Orange Farm", "text": "Dyed my locs burgundy and they look FIRE! Color came out so vibrant and even. Everyone's asking where I got it done. King Tea is the best!", "rating": 5, "service": "Dye"},
+    {"name": "Zinhle M.", "location": "Stretford, Orange Farm", "text": "Got ombre locs—black to brown tips. Absolutely love it! Professional service and the price is unbeatable. My locs look amazing!", "rating": 5, "service": "Dye"}
+  ],
+  "relatedServices": ["dreadlock-wash", "dreadlock-twist", "twist-and-style"],
+  "aftercareInstructions": [
+    "Wait 48-72 hours before first wash after coloring",
+    "Use sulfate-free shampoo only (sulfates strip color)",
+    "Wash less frequently to extend color life",
+    "Protect from prolonged sun exposure (fades color)",
+    "Avoid chlorine (swimming pools) which damages color",
+    "Schedule color refresh every 4-6 months as needed"
+  ],
+  "contraindications": [
+    "Severely damaged or breaking locs (repair first)",
+    "Recent chemical treatments (wait 4 weeks)",
+    "Scalp conditions or allergies to hair dye (patch test required)",
+    "Pregnancy (consult doctor first)"
+  ],
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for color appointments",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+  "seasonalNotes": "Orange Farm's sunny summer (November-February) can accelerate color fading. Consider refreshing color more frequently or using color-protecting products.",
+  "specialOffers": "",
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Dyeing Service",
+    "description": "Expert dreadlock coloring in Orange Farm. All colors available—natural, fashion, ombre. Safe, vibrant results.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Orange Farm",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Orange Farm and Southern Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

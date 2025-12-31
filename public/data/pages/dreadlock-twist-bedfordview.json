@@ -1,0 +1,66 @@
+{
+  "id": "dreadlock-twist-bedfordview",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Bedfordview",
+  "locationSlug": "bedfordview",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Twist Bedfordview - Expert Retwist R150 | King Tea",
+  "metaDescription": "Professional loc twisting in Bedfordview from R150. Expert retwist in 1 hour. Serving Bedfordview, Edenvale & East Rand. Book King Tea today!",
+  "heroHeadline": "Professional Dreadlock Twist Service in Bedfordview",
+  "heroSubheadline": "Expert Retwist for East Rand Residents - Only R150",
+  "description": "Maintaining neat, tight dreadlocks requires regular professional twisting. At King Tea Dreadlocks serving Bedfordview, we offer expert dreadlock twisting services that tighten your locs, encourage healthy growth, and keep your hairstyle looking fresh. Our skilled stylists use proven techniques that promote maturation without damage.\n\nBedfordview residents appreciate our professional approach and attention to detail. Regular twisting maintains the cylindrical shape of your locs and prevents them from becoming loose. We work with locs at all stages using appropriate tension that achieves neatness without causing thinning.\n\nServing Bedfordview, Edenvale, Kensington, and East Rand areas, we've built a strong reputation for quality loc maintenance. Our R150 twisting service delivers exceptional results in just 1 hour.",
+  "shortDescription": "Expert dreadlock twisting in Bedfordview for R150. Professional retwist in 1 hour. Safe techniques for healthy locs. Serving Bedfordview & East Rand. Book today.",
+  "pricing": {"basePrice": "R150", "priceRange": "R150", "currency": "ZAR", "pricingNote": "Fixed price for standard twist service."},
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM.",
+  "benefits": ["Maintains neat appearance", "Encourages growth", "Prevents looseness", "Safe tension", "All loc stages", "Affordable R150", "Quick 1-hour service", "10+ years experience"],
+  "process": [
+    {"step": 1, "title": "Assessment", "description": "Examine locs and determine approach."},
+    {"step": 2, "title": "Sectioning", "description": "Systematic sectioning of all locs."},
+    {"step": 3, "title": "Root Twisting", "description": "Careful twisting at appropriate tension."},
+    {"step": 4, "title": "Palm Rolling", "description": "Smoothing for uniform maturation."},
+    {"step": 5, "title": "Quality Check", "description": "Inspection for consistency."},
+    {"step": 6, "title": "Aftercare Advice", "description": "Professional maintenance guidance."}
+  ],
+  "whatToExpect": {"consultation": "Brief loc discussion.", "preparation": "Clean, dry locs preferred.", "duringService": "Some pulling is normal.", "aftercare": "Neat locs. No washing for 3-5 days."},
+  "qualifications": ["10+ years specialization", "All hair types", "Multiple techniques", "Healthy practices"],
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": ["Safe tension", "Uniform look", "Professional technique", "Satisfaction guaranteed"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Professional dreadlock twisting in Bedfordview", "caption": "Expert Loc Twisting - King Tea Bedfordview"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Twisting service", "caption": "Professional maintenance"},
+      {"url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Freshly twisted locs", "caption": "Fresh, neat locs"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Maintained locs", "caption": "Well-maintained locs"}
+    ]
+  },
+  "h2Headings": ["Why Twisting Matters", "Our Process", "Serving Bedfordview & East Rand", "Retwist Frequency", "FAQs", "Book Your Retwist"],
+  "faq": [
+    {"question": "How often for retwisting?", "answer": "Every 4-6 weeks for most clients. New locs monthly, mature locs 6-8 weeks."},
+    {"question": "Will twisting damage locs?", "answer": "Not with proper technique! We use safe tension for healthy locs."},
+    {"question": "Wash before or after?", "answer": "Wash 1-2 days before. Wait 3-5 days after twisting."},
+    {"question": "Serve Edenvale and Kensington?", "answer": "Yes! We serve all of Bedfordview and East Rand areas."},
+    {"question": "What's included in R150?", "answer": "Complete twisting, palm rolling, quality check, and aftercare advice."}
+  ],
+  "keywords": ["dreadlock twist", "loc retwist", "maintenance"],
+  "localKeywords": ["dreadlock twist Bedfordview", "loc retwist Bedfordview", "Edenvale loc care", "East Rand dreadlocks"],
+  "serviceArea": "Bedfordview, Edenvale, Kensington, Germiston, East Rand",
+  "nearbyLandmarks": ["Eastgate Shopping Centre", "Bedford Centre", "Bedfordview Main Road"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Retwist - R150",
+  "ctaSecondary": "WhatsApp Now",
+  "testimonials": [
+    {"name": "Zanele P.", "location": "Bedfordview", "text": "Excellent service! My locs stay neat for weeks. Great value at R150!", "rating": 5, "service": "Twist"},
+    {"name": "John S.", "location": "Edenvale", "text": "Professional and quick. My go-to for loc maintenance in East Rand!", "rating": 5, "service": "Twist"}
+  ],
+  "relatedServices": ["dreadlock-wash", "twist-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["No washing 3-5 days", "Satin bonnet", "Minimal manipulation", "Light oil if needed", "Next retwist 4-6 weeks"],
+  "contraindications": ["Scalp conditions", "Extreme breakage", "Allergies"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice", "reschedulingPolicy": "4 hours before"},
+  "seasonalNotes": "Year-round service.",
+  "specialOffers": "",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Dreadlock Twist", "description": "Expert twisting in Bedfordview.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Bedfordview", "addressRegion": "Gauteng", "addressCountry": "ZA"}}, "areaServed": "Bedfordview, Edenvale, East Rand", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "ZAR"}}
+}

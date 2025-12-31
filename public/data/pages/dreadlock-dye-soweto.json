@@ -1,0 +1,277 @@
+{
+  "id": "dreadlock-dye-soweto",
+  "service": "Dye",
+  "serviceSlug": "dreadlock-dye",
+  "location": "Soweto",
+  "locationSlug": "soweto",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Dye Soweto - Color Your Locs R150 | King Tea Dreads",
+  "metaDescription": "Professional dreadlock coloring in Soweto from R150. Bold colors, highlights, or natural tones in 1 hour. Expert loc-safe dyeing. Book 074 790 3768!",
+
+  "heroHeadline": "Professional Dreadlock Dye Service in Soweto",
+  "heroSubheadline": "Express Yourself with Color - R150 for 1 Hour of Expert Coloring",
+
+  "description": "Ready to add color to your loc journey? At King Tea Dreadlocks, we offer professional dreadlock dyeing services for Soweto residents who want to express their personality, switch up their look, or cover gray with beautiful color.\n\nColoring dreadlocks requires special knowledge and technique. Unlike loose hair, dye must penetrate the loc structure thoroughly for even, lasting color. Our expert locticians understand how to work with locked hair, ensuring your color is vibrant, even, and doesn't damage your locs. We can create bold fashion colors, natural-looking tones, subtle highlights, ombre effects, or whatever color vision you have.\n\nWith over 10 years of dreadlock experience, we use quality, loc-safe dyes that won't cause excessive buildup or damage your loc structure. Whether you want to go blonde, try vibrant reds or blues, add subtle highlights, or just cover gray hair, we can help you achieve your color goals. We consider your natural hair color, loc maturity, and desired outcome to recommend the best approach.\n\nServing Soweto and greater Johannesburg, we understand that colored locs are a powerful form of self-expression. Our R150 dyeing service makes professional loc coloring accessible and affordable. From conservative natural colors perfect for professional settings to bold statement colors that turn heads in Soweto's streets, we bring your color vision to life while maintaining your locs' health and integrity.",
+
+  "shortDescription": "Professional dreadlock dyeing in Soweto for R150. Bold colors, natural tones, highlights, ombre effects in 1 hour. Loc-safe dyes that don't damage. Express yourself with color. Expert technique from King Tea Dreadlocks. Book 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R300",
+    "currency": "ZAR",
+    "pricingNote": "R150 for single color. Highlights, ombre, or multiple colors R250-R300."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended.",
+
+  "benefits": [
+    "Affordable R150 starting price",
+    "Loc-safe dyeing techniques",
+    "Wide range of color options",
+    "Even, vibrant color results",
+    "Can cover gray hair effectively",
+    "Bold fashion colors or natural tones",
+    "Highlights and ombre available",
+    "Won't damage loc structure",
+    "Expert color consultation included"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Color Consultation",
+      "description": "We discuss your color goals, assess your current hair color and loc condition, and recommend options. We'll show you color examples and discuss realistic expectations based on your starting shade."
+    },
+    {
+      "step": 2,
+      "title": "Loc Preparation",
+      "description": "Your locs should be clean and dry before dyeing. If needed, we can wash them first (separate wash service). Clean locs absorb color more evenly."
+    },
+    {
+      "step": 3,
+      "title": "Color Application",
+      "description": "We carefully apply professional hair dye to your locs, ensuring thorough saturation. For locs, we work the dye into the structure, not just coating the surface, for lasting, even color."
+    },
+    {
+      "step": 4,
+      "title": "Processing Time",
+      "description": "The dye processes for 30-45 minutes depending on the color and desired intensity. We monitor the color development to ensure optimal results."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Your locs are thoroughly rinsed until water runs clear. This is crucial for preventing color bleeding and removing excess dye that could cause buildup."
+    },
+    {
+      "step": 6,
+      "title": "Color Care Education",
+      "description": "We provide specific aftercare instructions for maintaining your color, including washing schedules, recommended products, and how to prevent fading."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring photos of colors you love! We'll discuss what's achievable with your current hair color.",
+    "preparation": "Come with clean, dry locs. Wear old clothing that won't be ruined by potential dye drips.",
+    "duringService": "You'll sit while dye processes. Some scalp tingling is normal but tell us if you experience burning or severe discomfort.",
+    "aftercare": "Your locs will be vibrant! Avoid washing for 3-5 days to let color set. Expect some color fade over first few washes - this is normal."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Trained in loc-safe coloring techniques",
+    "Knowledge of hair color theory",
+    "Experience with all color types and effects",
+    "Understanding of loc structure and dye penetration"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional, even color application",
+    "Loc-safe dyeing methods",
+    "Honest color consultation",
+    "Quality hair dye products",
+    "Thorough rinsing to prevent buildup"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1662991859083-86e0b45208b0?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Beautifully colored dreadlocks in Soweto",
+      "caption": "Professional Loc Coloring - King Tea Dreadlocks Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1624561272659-224ea122b2e9?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Styled colored dreadlocks",
+        "caption": "Vibrant color on beautiful locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Woman with colored locs",
+        "caption": "Express yourself with colored locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Natural colored dreadlocks",
+        "caption": "Natural or bold - your choice"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Healthy colored locs",
+        "caption": "Color without damage"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Color Your Dreadlocks?",
+    "Popular Loc Color Options",
+    "The Professional Loc Dyeing Process",
+    "Maintaining Your Colored Dreadlocks",
+    "Natural vs Bold Colors: Choosing What's Right",
+    "Dreadlock Dyeing FAQs for Soweto Residents",
+    "Book Your Loc Coloring Service Today"
+  ],
+
+  "faq": [
+    {
+      "question": "Can you dye any dreadlock color, regardless of my natural hair?",
+      "answer": "Color results depend on your starting shade. Dark hair (typical for most Soweto residents) can be dyed darker colors easily, or brightened with vibrant colors like burgundy, blue, or purple that show up on dark hair. For very light colors like blonde or pastel shades, dark hair needs bleaching first (additional cost and time). We'll give honest advice during consultation about what colors will work on your natural shade without damaging your locs."
+    },
+    {
+      "question": "Will dyeing damage my dreadlocks?",
+      "answer": "When done professionally with proper products and technique, dyeing should not significantly damage your locs. All chemical coloring causes some stress to hair, but our loc-safe methods minimize damage. We use quality dyes, ensure thorough rinsing to prevent buildup, and provide aftercare guidance. The key is not over-processing - if you want dramatic lightening, we spread it across multiple sessions to protect your locs' integrity."
+    },
+    {
+      "question": "How long will the color last in my locs?",
+      "answer": "Permanent dye lasts until your hair grows out (essentially forever in the colored portions of your locs). The color may fade slightly over time, especially with regular washing, but the base color remains. Semi-permanent colors fade over 4-8 weeks. For vibrant fashion colors, expect gradual fading but the color should last several months with proper care. We recommend color-safe, sulfate-free shampoos to maximize longevity."
+    },
+    {
+      "question": "Can you do highlights or ombre on dreadlocks?",
+      "answer": "Yes! Highlights and ombre effects look beautiful on locs. For highlights, we select specific locs to color, creating dimension. For ombre, we color the bottom portion of all locs, creating a gradient effect. These techniques cost R250-R300 depending on complexity as they require more time and precision than single-color application. The results are stunning and add incredible visual interest to your locs."
+    },
+    {
+      "question": "Do I need to bleach my dark hair first for bright colors?",
+      "answer": "For very bright or pastel colors, yes - dark hair needs lightening first. However, many vibrant colors like burgundy, violet, blue, and deep red show up beautifully on dark hair without bleaching. If you want blonde, silver, or light pastels, we recommend bleaching in a separate session, letting your locs recover for 2-4 weeks, then applying the final color. This protects your locs from excessive damage."
+    },
+    {
+      "question": "Can you cover my gray hair with dreadlock dye?",
+      "answer": "Absolutely! Gray coverage is one of the most common reasons Soweto clients dye their locs. We use permanent colors that fully cover gray, matching your natural color or going slightly different if you prefer. Gray hair accepts color easily, so coverage is typically excellent. We recommend touch-ups every 8-12 weeks as new gray growth appears at the roots."
+    },
+    {
+      "question": "How soon after dyeing can I wash my locs?",
+      "answer": "Wait at least 3-5 days after dyeing before washing your locs. This allows the color to fully set and bond with the hair. When you do wash, use cool water and color-safe, sulfate-free shampoo. Hot water and harsh shampoos cause color to fade faster. We'll provide specific product recommendations for maintaining your color between washes."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock dye",
+    "color dreadlocks",
+    "loc coloring",
+    "dreadlock highlights",
+    "colored locs",
+    "dye locs",
+    "dreadlock ombre"
+  ],
+
+  "localKeywords": [
+    "dreadlock dye Soweto",
+    "color locs Soweto",
+    "Soweto loc coloring",
+    "dye dreadlocks Soweto",
+    "colored locs Johannesburg",
+    "King Tea Dreadlocks Soweto"
+  ],
+
+  "serviceArea": "Soweto, Diepkloof, Orlando, Meadowlands, Dobsonville, Kliptown, Pimville, surrounding townships",
+  "nearbyLandmarks": [
+    "Baragwanath Hospital",
+    "Soweto Towers",
+    "Vilakazi Street",
+    "FNB Stadium",
+    "Maponya Mall",
+    "Hector Pieterson Museum"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Loc Dyeing - R150",
+  "ctaSecondary": "WhatsApp for Color Consultation",
+
+  "testimonials": [
+    {
+      "name": "Naledi S.",
+      "location": "Soweto, Kliptown",
+      "text": "King Tea dyed my locs burgundy and they look AMAZING! The color is even and vibrant. I get compliments everywhere I go. Love it!",
+      "rating": 5,
+      "service": "Dye"
+    },
+    {
+      "name": "David M.",
+      "location": "Soweto, Pimville",
+      "text": "I needed to cover gray in my locs and King Tea did it perfectly. The color matches my natural black perfectly. Very professional service!",
+      "rating": 5,
+      "service": "Dye"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "dreadlock-twist",
+    "twist-and-style"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 3-5 days before washing colored locs",
+    "Use color-safe, sulfate-free shampoo",
+    "Wash with cool water (hot water fades color faster)",
+    "Limit washing frequency to preserve color",
+    "Avoid chlorine and salt water which strip color",
+    "Consider color-depositing conditioner to refresh between dyes",
+    "Touch up roots every 8-12 weeks if covering gray"
+  ],
+
+  "contraindications": [
+    "Severely damaged locs may not tolerate chemical processing",
+    "Active scalp conditions or open wounds",
+    "Allergies to hair dye (patch test recommended)",
+    "Very new locs (less than 2 months) - wait for maturity"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice required for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment"
+  },
+
+  "seasonalNotes": "Consider that vibrant colors may fade faster in Johannesburg's strong summer sun (November-March). Use UV-protectant products if spending lots of time outdoors.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Dyeing Service in Soweto",
+    "description": "Expert dreadlock coloring service for Soweto residents. Bold colors, natural tones, highlights, and ombre effects using loc-safe techniques.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Soweto and Greater Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

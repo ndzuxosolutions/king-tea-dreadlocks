@@ -1,0 +1,740 @@
+{
+  "serviceArea": {
+    "mainCity": "Johannesburg",
+    "region": "Gauteng Province",
+    "country": "South Africa",
+    "serviceRadius": {
+      "value": 40,
+      "unit": "km"
+    },
+    "businessLocations": [
+      "Roodepoort",
+      "Kensington"
+    ],
+    "serviceType": "Dreadlock specialist salon - clients travel to location"
+  },
+  "totalLocations": 52,
+  "locations": [
+    {
+      "id": "johannesburg-cbd",
+      "name": "Johannesburg CBD",
+      "type": "city_center",
+      "isMainCity": true,
+      "distanceFromCenter": {
+        "value": 0,
+        "unit": "km"
+      },
+      "region": "Central Johannesburg",
+      "population": 200000,
+      "demographics": "Diverse urban center",
+      "notes": "Central business district, high foot traffic"
+    },
+    {
+      "id": "roodepoort",
+      "name": "Roodepoort",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 18,
+        "unit": "km"
+      },
+      "region": "West Johannesburg",
+      "population": 155000,
+      "demographics": "Mixed middle-class, growing Black middle-class population",
+      "notes": "Primary business location - salon here"
+    },
+    {
+      "id": "kensington",
+      "name": "Kensington",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 5,
+        "unit": "km"
+      },
+      "region": "East Johannesburg",
+      "population": 15000,
+      "demographics": "Diverse inner-city suburb",
+      "notes": "Secondary business location - salon here"
+    },
+    {
+      "id": "sandton",
+      "name": "Sandton",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 18,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 220000,
+      "demographics": "Affluent, 'Africa's richest square mile'",
+      "notes": "Major commercial hub, high-income clientele"
+    },
+    {
+      "id": "soweto",
+      "name": "Soweto",
+      "type": "township",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 20,
+        "unit": "km"
+      },
+      "region": "Southwest Johannesburg",
+      "population": 1271628,
+      "demographics": "98.5% Black African, primarily Zulu and Sotho speakers",
+      "notes": "Largest township, strong cultural identity, active hair care market"
+    },
+    {
+      "id": "alexandra",
+      "name": "Alexandra",
+      "type": "township",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 15,
+        "unit": "km"
+      },
+      "region": "Northeast Johannesburg",
+      "population": 180000,
+      "demographics": "Densely populated Black township",
+      "notes": "Near Sandton, vibrant community"
+    },
+    {
+      "id": "randburg",
+      "name": "Randburg",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 15,
+        "unit": "km"
+      },
+      "region": "Northwest Johannesburg",
+      "population": 140000,
+      "demographics": "Middle-class, commercial hub",
+      "notes": "Shopping and business district"
+    },
+    {
+      "id": "rosebank",
+      "name": "Rosebank",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 8,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 25000,
+      "demographics": "Affluent, high-end retail area",
+      "notes": "Shopping destination, trendy area"
+    },
+    {
+      "id": "midrand",
+      "name": "Midrand",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 30,
+        "unit": "km"
+      },
+      "region": "North of Johannesburg",
+      "population": 95000,
+      "demographics": "Mixed residential and business",
+      "notes": "Between Johannesburg and Pretoria"
+    },
+    {
+      "id": "fourways",
+      "name": "Fourways",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 22,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 35000,
+      "demographics": "Affluent residential and commercial",
+      "notes": "Major shopping area"
+    },
+    {
+      "id": "bedfordview",
+      "name": "Bedfordview",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 12,
+        "unit": "km"
+      },
+      "region": "East Rand",
+      "population": 45000,
+      "demographics": "Middle to upper-class",
+      "notes": "Well-established suburb"
+    },
+    {
+      "id": "benoni",
+      "name": "Benoni",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 26,
+        "unit": "km"
+      },
+      "region": "East Rand",
+      "population": 96000,
+      "demographics": "Mixed working and middle-class",
+      "notes": "Industrial and residential area"
+    },
+    {
+      "id": "boksburg",
+      "name": "Boksburg",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 22,
+        "unit": "km"
+      },
+      "region": "East Rand",
+      "population": 145000,
+      "demographics": "Diverse population",
+      "notes": "Major East Rand town"
+    },
+    {
+      "id": "germiston",
+      "name": "Germiston",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 15,
+        "unit": "km"
+      },
+      "region": "East Rand",
+      "population": 180000,
+      "demographics": "Working and middle-class",
+      "notes": "Industrial hub"
+    },
+    {
+      "id": "springs",
+      "name": "Springs",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 40,
+        "unit": "km"
+      },
+      "region": "East Rand",
+      "population": 120000,
+      "demographics": "Working-class",
+      "notes": "Mining town heritage"
+    },
+    {
+      "id": "kempton-park",
+      "name": "Kempton Park",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 20,
+        "unit": "km"
+      },
+      "region": "East Rand",
+      "population": 95000,
+      "demographics": "Middle-class",
+      "notes": "Near OR Tambo Airport"
+    },
+    {
+      "id": "edenvale",
+      "name": "Edenvale",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 16,
+        "unit": "km"
+      },
+      "region": "East Rand",
+      "population": 60000,
+      "demographics": "Middle-class residential",
+      "notes": "Residential suburb near airport"
+    },
+    {
+      "id": "braamfontein",
+      "name": "Braamfontein",
+      "type": "neighborhood",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 2,
+        "unit": "km"
+      },
+      "region": "Central Johannesburg",
+      "population": 30000,
+      "demographics": "Students, young professionals, diverse",
+      "notes": "University area, vibrant cultural scene"
+    },
+    {
+      "id": "hillbrow",
+      "name": "Hillbrow",
+      "type": "neighborhood",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 3,
+        "unit": "km"
+      },
+      "region": "Central Johannesburg",
+      "population": 75000,
+      "demographics": "Dense, diverse African and immigrant communities",
+      "notes": "High-density residential"
+    },
+    {
+      "id": "yeoville",
+      "name": "Yeoville",
+      "type": "neighborhood",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 4,
+        "unit": "km"
+      },
+      "region": "East of CBD",
+      "population": 40000,
+      "demographics": "Pan-African community",
+      "notes": "Diverse, vibrant nightlife"
+    },
+    {
+      "id": "melville",
+      "name": "Melville",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 6,
+        "unit": "km"
+      },
+      "region": "West Johannesburg",
+      "population": 15000,
+      "demographics": "Bohemian, artistic, diverse",
+      "notes": "Trendy restaurants and cafes"
+    },
+    {
+      "id": "parktown",
+      "name": "Parktown",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 4,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 20000,
+      "demographics": "Affluent, historic",
+      "notes": "University campus area"
+    },
+    {
+      "id": "houghton",
+      "name": "Houghton",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 7,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 8000,
+      "demographics": "Very affluent",
+      "notes": "Former Nelson Mandela residence"
+    },
+    {
+      "id": "hyde-park",
+      "name": "Hyde Park",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 10,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 12000,
+      "demographics": "Wealthy residential",
+      "notes": "Upscale shopping"
+    },
+    {
+      "id": "parkhurst",
+      "name": "Parkhurst",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 9,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 10000,
+      "demographics": "Young professionals, trendy",
+      "notes": "Village atmosphere, cafes"
+    },
+    {
+      "id": "greenside",
+      "name": "Greenside",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 8,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 8000,
+      "demographics": "Young urban professionals",
+      "notes": "Trendy dining area"
+    },
+    {
+      "id": "morningside",
+      "name": "Morningside",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 12,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 15000,
+      "demographics": "Affluent",
+      "notes": "Near Sandton"
+    },
+    {
+      "id": "northcliff",
+      "name": "Northcliff",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 10,
+        "unit": "km"
+      },
+      "region": "Northwest Johannesburg",
+      "population": 18000,
+      "demographics": "Middle to upper-class",
+      "notes": "Hillside suburb"
+    },
+    {
+      "id": "florida",
+      "name": "Florida",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 14,
+        "unit": "km"
+      },
+      "region": "West Johannesburg",
+      "population": 25000,
+      "demographics": "Middle-class",
+      "notes": "Near Roodepoort"
+    },
+    {
+      "id": "cresta",
+      "name": "Cresta",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 12,
+        "unit": "km"
+      },
+      "region": "Northwest Johannesburg",
+      "population": 10000,
+      "demographics": "Middle to upper-class",
+      "notes": "Shopping center area"
+    },
+    {
+      "id": "diepsloot",
+      "name": "Diepsloot",
+      "type": "township",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 28,
+        "unit": "km"
+      },
+      "region": "Far North Johannesburg",
+      "population": 138000,
+      "demographics": "76% informal housing, working-class",
+      "notes": "Fast-growing informal settlement"
+    },
+    {
+      "id": "alberton",
+      "name": "Alberton",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 20,
+        "unit": "km"
+      },
+      "region": "South Johannesburg",
+      "population": 110000,
+      "demographics": "Middle-class",
+      "notes": "Southern suburbs"
+    },
+    {
+      "id": "orange-farm",
+      "name": "Orange Farm",
+      "type": "township",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 35,
+        "unit": "km"
+      },
+      "region": "Far South Johannesburg",
+      "population": 180000,
+      "demographics": "Working-class township",
+      "notes": "Large informal settlement"
+    },
+    {
+      "id": "lenasia",
+      "name": "Lenasia",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 25,
+        "unit": "km"
+      },
+      "region": "South Johannesburg",
+      "population": 85000,
+      "demographics": "Predominantly Indian community",
+      "notes": "Historic Indian area"
+    },
+    {
+      "id": "orlando",
+      "name": "Orlando",
+      "type": "township_area",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 18,
+        "unit": "km"
+      },
+      "region": "Soweto",
+      "population": 150000,
+      "demographics": "Historic Soweto area",
+      "notes": "Part of Soweto, cultural heritage site"
+    },
+    {
+      "id": "diepkloof",
+      "name": "Diepkloof",
+      "type": "township_area",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 22,
+        "unit": "km"
+      },
+      "region": "Soweto",
+      "population": 120000,
+      "demographics": "Soweto residential area",
+      "notes": "Part of Soweto"
+    },
+    {
+      "id": "meadowlands",
+      "name": "Meadowlands",
+      "type": "township_area",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 20,
+        "unit": "km"
+      },
+      "region": "Soweto",
+      "population": 100000,
+      "demographics": "Soweto residential area",
+      "notes": "Part of Soweto"
+    },
+    {
+      "id": "kliptown",
+      "name": "Kliptown",
+      "type": "township_area",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 17,
+        "unit": "km"
+      },
+      "region": "Soweto",
+      "population": 45000,
+      "demographics": "Historic township",
+      "notes": "Freedom Charter site, part of Soweto"
+    },
+    {
+      "id": "fordsburg",
+      "name": "Fordsburg",
+      "type": "neighborhood",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 3,
+        "unit": "km"
+      },
+      "region": "West of CBD",
+      "population": 25000,
+      "demographics": "Predominantly Indian and Muslim community",
+      "notes": "Cultural and religious diversity"
+    },
+    {
+      "id": "newtown",
+      "name": "Newtown",
+      "type": "neighborhood",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 2,
+        "unit": "km"
+      },
+      "region": "Central Johannesburg",
+      "population": 5000,
+      "demographics": "Cultural precinct",
+      "notes": "Cultural hub, museums, arts venues"
+    },
+    {
+      "id": "berea",
+      "name": "Berea",
+      "type": "neighborhood",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 3,
+        "unit": "km"
+      },
+      "region": "East of CBD",
+      "population": 35000,
+      "demographics": "Mixed residential",
+      "notes": "High-rise residential"
+    },
+    {
+      "id": "maboneng",
+      "name": "Maboneng",
+      "type": "neighborhood",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 2,
+        "unit": "km"
+      },
+      "region": "East of CBD",
+      "population": 8000,
+      "demographics": "Gentrified, young creatives",
+      "notes": "Arts district, trendy"
+    },
+    {
+      "id": "cyrildene",
+      "name": "Cyrildene",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 8,
+        "unit": "km"
+      },
+      "region": "East Johannesburg",
+      "population": 12000,
+      "demographics": "Chinese community hub",
+      "notes": "Chinatown"
+    },
+    {
+      "id": "douglasdale",
+      "name": "Douglasdale",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 20,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 8000,
+      "demographics": "Affluent residential",
+      "notes": "Near Fourways"
+    },
+    {
+      "id": "bryanston",
+      "name": "Bryanston",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 17,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 15000,
+      "demographics": "Upscale residential",
+      "notes": "Near Sandton"
+    },
+    {
+      "id": "ferndale",
+      "name": "Ferndale",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 14,
+        "unit": "km"
+      },
+      "region": "Northwest Johannesburg",
+      "population": 12000,
+      "demographics": "Middle-class",
+      "notes": "Near Randburg"
+    },
+    {
+      "id": "linden",
+      "name": "Linden",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 7,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 9000,
+      "demographics": "Middle to upper-class",
+      "notes": "Established residential area"
+    },
+    {
+      "id": "emmarentia",
+      "name": "Emmarentia",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 6,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 10000,
+      "demographics": "Affluent, family-oriented",
+      "notes": "Emmarentia Dam area"
+    },
+    {
+      "id": "westdene",
+      "name": "Westdene",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 5,
+        "unit": "km"
+      },
+      "region": "Northwest Johannesburg",
+      "population": 8000,
+      "demographics": "Middle-class",
+      "notes": "Residential suburb"
+    },
+    {
+      "id": "craighall",
+      "name": "Craighall",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromCenter": {
+        "value": 8,
+        "unit": "km"
+      },
+      "region": "North Johannesburg",
+      "population": 7000,
+      "demographics": "Affluent",
+      "notes": "Part of 'The Parks' area"
+    }
+  ],
+  "researchSummary": {
+    "sourcesUsed": [
+      "Wikipedia - Suburbs of Johannesburg",
+      "Wikipedia - Soweto",
+      "Wikipedia - East Rand",
+      "Distance calculators for geographic data"
+    ],
+    "regions": {
+      "central": "CBD, Braamfontein, Hillbrow, Newtown, Yeoville, Berea, Fordsburg",
+      "north": "Sandton, Rosebank, Houghton, Hyde Park, Parktown, Morningside, Parkhurst, Greenside, Fourways, Bryanston",
+      "northwest": "Randburg, Northcliff, Cresta, Ferndale, Linden, Emmarentia, Westdene, Craighall",
+      "west": "Roodepoort, Melville, Florida",
+      "east": "Kensington, Bedfordview, Edenvale, Cyrildene",
+      "eastRand": "Germiston, Boksburg, Benoni, Kempton Park, Springs",
+      "south": "Alberton, Lenasia",
+      "southwest": "Soweto (Orlando, Diepkloof, Meadowlands, Kliptown)",
+      "townships": "Soweto, Alexandra, Diepsloot, Orange Farm"
+    },
+    "serviceRadiusRationale": "40km radius appropriate for Johannesburg dreadlock specialist - clients willing to travel for quality specialist services, covers all major residential areas and townships where target market resides",
+    "targetMarket": "All demographics seek professional dreadlock services, with particularly strong market in townships (Soweto, Alexandra, Diepsloot), urban areas (Hillbrow, Yeoville, Braamfontein), and middle-class suburbs. Cultural and professional dreadlock maintenance crosses all socioeconomic groups in Johannesburg."
+  }
+}

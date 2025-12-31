@@ -1,0 +1,260 @@
+{
+  "id": "twist-and-style-sandton",
+  "service": "Twist & Style",
+  "serviceSlug": "twist-and-style",
+  "location": "Sandton",
+  "locationSlug": "sandton",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Twist & Style Sandton - R200 Loc Retwist + Styling | King Tea",
+  "metaDescription": "Complete dreadlock twist and styling in Sandton from R200. 1.5-hour service includes professional retwist plus creative styling. Call 074 790 3768 - King Tea Dreadlocks.",
+  "heroHeadline": "Professional Twist & Style Service in Sandton",
+  "heroSubheadline": "Retwist + Creative Styling - R200 for 1.5 Hours of Expert Care",
+
+  "description": "Make a statement in Sandton with professionally twisted and styled dreadlocks. King Tea Dreadlocks combines expert maintenance with creative styling to give you locs that turn heads in boardrooms, at networking events, and throughout Johannesburg's most prestigious business district.\n\nOur Twist & Style service goes beyond basic maintenance. Not only do we professionally retwist your locs to maintain tightness and neatness, but we also create stunning styles that showcase your personality while maintaining professional polish. Whether you prefer elegant updos for corporate meetings, creative styles for special events, or sophisticated arrangements for everyday wear, our 10+ years of experience ensures flawless execution.\n\nSandton professionals understand that appearance matters. Your dreadlocks are a powerful statement of individuality and style. Our 1.5-hour service includes thorough root twisting using expert palm-rolling techniques, followed by creative styling that complements your face shape, loc length, and personal aesthetic. We use quality products that hold styles without buildup, ensuring your locs look fresh for days.\n\nFrom barrel rolls and loc buns to braided styles and twisted arrangements, we offer diverse styling options that work for Sandton's dynamic environment. Serving Sandton, Morningside, Rivonia, and surrounding areas, King Tea Dreadlocks has become the trusted choice for professionals who demand both maintenance excellence and styling creativity. Book your appointment at 074 790 3768 and experience the perfect combination of expert care and artistic flair.",
+
+  "shortDescription": "Professional dreadlock twist and styling in Sandton for R200. Complete 1.5-hour service with expert retwist plus creative styling. Perfect for events, meetings, or everyday elegance. Call King Tea Dreadlocks at 074 790 3768.",
+
+  "pricing": {
+    "basePrice": "R200",
+    "priceRange": "R200",
+    "currency": "ZAR",
+    "pricingNote": "Includes complete retwist service plus creative styling. Serving Sandton area."
+  },
+
+  "duration": "1.5 hours",
+  "availability": "Monday to Saturday with flexible scheduling. Call 074 790 3768 to book.",
+
+  "benefits": [
+    "Complete maintenance and styling in one appointment",
+    "Professional retwist ensures tight, healthy locs",
+    "Creative styling options for any occasion",
+    "Perfect for Sandton business events and meetings",
+    "Expert techniques perfected over 10+ years",
+    "Styles that last days with proper care",
+    "Quality products prevent buildup",
+    "Personalized styling to complement your features",
+    "Affordable R200 pricing for complete service"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Style Planning",
+      "description": "We discuss your styling preferences, occasion requirements, and maintenance needs. This ensures we create a look that matches your vision and lifestyle."
+    },
+    {
+      "step": 2,
+      "title": "Thorough Retwisting",
+      "description": "We perform complete loc retwisting using expert palm-rolling techniques. New growth is tightened at roots, each loc is shaped, and the foundation for beautiful styling is established."
+    },
+    {
+      "step": 3,
+      "title": "Creative Styling Design",
+      "description": "Based on your consultation, we begin creating your chosen style. Whether updo, braided arrangement, or flowing style, we work methodically to achieve the perfect look."
+    },
+    {
+      "step": 4,
+      "title": "Detail Work & Refinement",
+      "description": "We perfect every detail - edges are laid smoothly, arrangements are secure, and the overall appearance is polished. This attention to detail distinguishes our work."
+    },
+    {
+      "step": 5,
+      "title": "Product Application",
+      "description": "Quality, lightweight products are applied to hold your style without creating heavy buildup. The right products ensure longevity and maintain hair health."
+    },
+    {
+      "step": 6,
+      "title": "Final Touches & Styling Guidance",
+      "description": "We add finishing touches, ensure you're completely satisfied, and provide guidance on maintaining your style between appointments."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Discuss desired styles, occasions, and maintenance preferences. Bring reference photos if you have specific looks in mind.",
+    "preparation": "Come with clean, dry locs. Allow 1.5 hours for the complete service. Wear clothing that won't interfere with styling.",
+    "duringService": "Retwisting portion involves normal pulling sensations. Styling is generally comfortable. Communicate any discomfort immediately.",
+    "aftercare": "Your locs will be beautifully styled and well-maintained. Follow care instructions to extend style longevity. Some styles last several days with proper nighttime care."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in diverse styling techniques",
+    "Professional retwisting mastery",
+    "Trusted by Sandton's professionals"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlock maintenance and styling",
+  "guarantees": [
+    "Expert retwisting every service",
+    "Creative, personalized styling",
+    "Long-lasting results",
+    "Customer satisfaction guaranteed"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1634926878768-2a5b3c42f139?w=1920&q=80",
+      "alt": "Professional dreadlock twist and styling in Sandton",
+      "caption": "Expert Twist & Style - King Tea Dreadlocks Sandton"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1200&q=80",
+        "alt": "Creative dreadlock styling options",
+        "caption": "Diverse styling possibilities for any occasion"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1594306657852-73f47f2afb0b?w=1200&q=80",
+        "alt": "Elegant dreadlock updo for professionals",
+        "caption": "Sophisticated styles for Sandton professionals"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1200&q=80",
+        "alt": "Professional loc twisting and styling process",
+        "caption": "Expert technique meets creative artistry"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Choose Twist & Style Service in Sandton?",
+    "Our Complete Retwist & Styling Process",
+    "Popular Dreadlock Styles for Sandton Professionals",
+    "King Tea Dreadlocks: Maintenance Meets Artistry",
+    "Twist & Style FAQs - Sandton Clients",
+    "Book Your R200 Twist & Style in Sandton"
+  ],
+
+  "faq": [
+    {
+      "question": "What styling options are available with this service?",
+      "answer": "We offer extensive styling options including elegant updos, barrel rolls, loc buns, braided arrangements, half-up styles, twisted designs, and flowing styles with creative parting. During consultation, we discuss what works best for your loc length, thickness, face shape, and occasion. Sandton professionals often choose sophisticated updos for business settings and creative styles for events. We can also recreate styles you've seen or help you discover new looks. Our 10+ years of experience means we can execute virtually any dreadlock style."
+    },
+    {
+      "question": "How long will my styled locs last after the service?",
+      "answer": "Style longevity depends on several factors including the specific style, your activities, and nighttime care. Updos and secured arrangements typically last 3-7 days with proper care. Flowing styles with creative parting maintain their look for weeks. We provide specific aftercare instructions for your chosen style. Protecting locs with a silk or satin scarf at night significantly extends style life. Most Sandton clients find their styles remain fresh for at least a week, with the retwist benefits lasting 4-6 weeks until the next maintenance appointment."
+    },
+    {
+      "question": "Is the Twist & Style service worth the extra R50 compared to basic twisting?",
+      "answer": "Absolutely! For just R50 more than basic twisting, you receive complete styling that would typically cost additional if done separately. This service is perfect when you have special events, important meetings, or simply want to elevate your everyday look. The combination of fresh retwisting plus professional styling gives you maximum value and versatility. Many Sandton professionals alternate between basic twist and Twist & Style services - choosing the complete service when they want to make an impression or have important events scheduled."
+    },
+    {
+      "question": "Can you create professional styles suitable for corporate Sandton environments?",
+      "answer": "Definitely! We specialize in creating polished, sophisticated styles perfect for Sandton's professional settings. Elegant updos, neat buns, and refined arrangements project professionalism while showcasing your unique style. We understand the balance between creative expression and corporate appropriateness. Our experience with Sandton business professionals means we know exactly what works in boardrooms, client meetings, and formal business environments while still allowing your personality to shine through your locs."
+    },
+    {
+      "question": "Do I need to book in advance for Twist & Style services?",
+      "answer": "We recommend booking in advance, especially for weekend appointments or if you have a specific event date. The 1.5-hour service requires adequate scheduling to ensure unhurried, quality work. Call 074 790 3768 as soon as you know when you'd like to come in. For special events, book at least 1-2 weeks ahead to secure your preferred time slot. We do our best to accommodate same-day appointments when possible, but advance booking guarantees availability."
+    },
+    {
+      "question": "Can I request specific styles I've seen on social media or Pinterest?",
+      "answer": "Yes! Bring reference photos to your appointment. While we can often recreate styles you've seen, we'll also assess whether a particular style works for your loc length, thickness, and texture. Sometimes modifications are needed to achieve the best result for your specific locs. Our expertise allows us to adapt styles while maintaining the essence of what you love about the reference image. We're happy to work with you to create a look that matches your vision and flatters your features."
+    },
+    {
+      "question": "What makes King Tea Dreadlocks the best choice for Twist & Style in Sandton?",
+      "answer": "Our combination of expert maintenance skills and creative styling ability sets us apart. With 10+ years of experience, we've perfected both the technical aspects of retwisting and the artistry of styling. We work with all hair types and textures, understand the needs of Sandton professionals, offer affordable pricing without compromising quality, and deliver consistent, beautiful results. Our reputation is built on satisfied clients who trust us with both their loc health and their appearance for important occasions."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock styling",
+    "loc retwist and style",
+    "professional loc styling",
+    "dreadlock updo",
+    "loc barrel rolls",
+    "creative loc styles",
+    "dreadlock maintenance and styling"
+  ],
+
+  "localKeywords": [
+    "dreadlock styling Sandton",
+    "twist and style Sandton",
+    "loc updo Sandton",
+    "professional loc styling Sandton",
+    "King Tea Dreadlocks Sandton",
+    "Sandton dreadlock specialist",
+    "Johannesburg loc styling"
+  ],
+
+  "serviceArea": "Sandton, Morningside, Rivonia, Bryanston, Sunninghill, Woodmead, Fourways, Hyde Park",
+  "nearbyLandmarks": [
+    "Sandton City",
+    "Nelson Mandela Square",
+    "Sandton Convention Centre",
+    "Gautrain Sandton Station",
+    "Sandton Sun Hotel",
+    "Alice Lane Towers"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R200 Twist & Style in Sandton",
+  "ctaSecondary": "Call 074 790 3768 for Creative Loc Styling",
+
+  "testimonials": [
+    {
+      "name": "Nomvula P.",
+      "location": "Sandton",
+      "text": "The Twist & Style service is perfect! My locs are always beautifully maintained and the styling is creative yet professional. Perfect for my corporate job in Sandton. Worth every cent of R200!",
+      "rating": 5,
+      "service": "Twist & Style"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "dreadlock-wash",
+    "invisible-locks"
+  ],
+
+  "aftercareInstructions": [
+    "Sleep with silk or satin scarf to protect style",
+    "Avoid wetting locs for 24-48 hours after service",
+    "Gently pat edges with light oil if needed, don't disturb style",
+    "Avoid excessive touching or manipulation of styled areas",
+    "For updos, you can carefully take down after 3-7 days",
+    "Schedule next Twist & Style or basic twist in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Severe scalp irritation or wounds",
+    "Very recent chemical treatments",
+    "Active scalp infections"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "24 hours notice requested for cancellations",
+    "reschedulingPolicy": "Flexible rescheduling with advance notice"
+  },
+
+  "seasonalNotes": "Johannesburg's climate is generally excellent for maintaining styled locs. Summer humidity may affect certain styles - discuss with your stylist.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Twist & Style Service",
+    "description": "Complete dreadlock retwist and creative styling in Sandton. 1.5-hour service combining expert maintenance with artistic styling.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sandton",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Sandton and Northern Johannesburg Suburbs",
+    "offers": {
+      "@type": "Offer",
+      "price": "200",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

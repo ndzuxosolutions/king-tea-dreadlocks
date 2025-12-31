@@ -1,0 +1,277 @@
+{
+  "id": "dreadlock-twist-roodepoort",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Roodepoort",
+  "locationSlug": "roodepoort",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Twist Roodepoort - King Tea | Expert Retwist R150 Cosmo City",
+  "metaDescription": "Professional dreadlock twisting in Roodepoort from R150. King Tea at Cosmo City - expert loc maintenance in 1 hour. Keep your locs tight and fresh. Book today!",
+  "heroHeadline": "Expert Dreadlock Twisting Service in Roodepoort",
+  "heroSubheadline": "King Tea Dreadlocks at Cosmo City - R150 for Professional Loc Maintenance",
+
+  "description": "Maintain tight, neat, and healthy dreadlocks with King Tea Dreadlocks' professional twisting service in Roodepoort. Located at 2 Chisnau Crescent, Cosmo City, we're your trusted local dreadlock maintenance specialists with over 10 years of experience serving the Roodepoort community.\n\nRegular twisting is essential for keeping your dreadlocks looking their best and maintaining their structure. Our expert locticians use proven techniques to tighten new growth at the roots, address any loose or frizzy areas, and ensure your locs continue maturing properly. Whether you have traditional locs, two-strand twists, or interlocked dreadlocks, we have the expertise to maintain them beautifully.\n\nDuring your 1-hour twisting session at our Cosmo City location, we carefully work through each individual loc, palm rolling and twisting to encourage proper locking and a neat appearance. We assess your locs for any areas that need extra attention, address frizz or loose hairs, and ensure consistent tightness throughout. Our technique promotes healthy loc development while preventing excessive tension that could damage your hairline or scalp.\n\nServing Roodepoort, Cosmo City, Honeydew, Florida, and surrounding western Johannesburg areas, we understand the importance of regular loc maintenance. Most clients need retwisting every 4-6 weeks to maintain their locs' appearance and health. At just R150 for professional service, we make quality dreadlock care affordable and accessible to the entire Roodepoort community.",
+
+  "shortDescription": "Professional dreadlock twisting service in Roodepoort for R150. King Tea Dreadlocks at Cosmo City offers expert loc maintenance in 1 hour. Keep your locs tight, neat, and healthy. Over 10 years experience serving Roodepoort. Book your retwist today!",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard twist service. Price may vary for extremely long or thick locs. Ask about combination packages."
+  },
+
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended. Walk-ins welcome when available.",
+
+  "benefits": [
+    "Tightens new growth and maintains loc structure",
+    "Addresses frizz and loose hairs professionally",
+    "Promotes healthy loc maturation",
+    "Prevents thinning and breakage from DIY maintenance",
+    "Expert palm rolling technique",
+    "Consistent, professional results every time",
+    "Affordable at R150 for 1-hour service",
+    "Suitable for all loc types and stages",
+    "Local Roodepoort service at Cosmo City",
+    "Over 10 years of specialized experience"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Loc Assessment & Consultation",
+      "description": "We begin by examining your locs to assess their current condition, identify areas needing extra attention, and discuss any concerns you have about frizz, thinning, or growth. This helps us customize the twisting service to your specific needs."
+    },
+    {
+      "step": 2,
+      "title": "Preparation & Sectioning",
+      "description": "Your locs are carefully sectioned to ensure we work through each one systematically. We check for any loose or combining locs that need separation, and prepare the workspace for efficient, thorough service."
+    },
+    {
+      "step": 3,
+      "title": "Root Tightening & Palm Rolling",
+      "description": "Working section by section, we apply our expert palm rolling technique to tighten new growth at the roots. This encourages the loose hair to incorporate into the loc structure and promotes continued locking."
+    },
+    {
+      "step": 4,
+      "title": "Frizz Management & Smoothing",
+      "description": "We address any frizzy or loose hairs along the length of each loc, using gentle techniques to encourage them to merge with the loc. This creates a neater, more polished appearance while maintaining loc health."
+    },
+    {
+      "step": 5,
+      "title": "Overall Shape & Form Refinement",
+      "description": "Each loc is individually assessed and shaped to ensure proper cylindrical form. We ensure consistent thickness throughout and address any irregularities that may have developed since your last maintenance."
+    },
+    {
+      "step": 6,
+      "title": "Final Inspection & Aftercare Advice",
+      "description": "We do a final check to ensure all locs have been properly maintained and provide personalized aftercare advice. You'll leave with fresh, tight locs and knowledge on how to maintain them until your next visit to King Tea."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief discussion about your loc journey, how long since last retwist, and any areas of concern. We'll assess growth rate and recommend maintenance frequency.",
+    "preparation": "Come with dry locs (we can wash them first for additional fee). Wear comfortable clothing as you'll be seated for approximately 1 hour at our Cosmo City location.",
+    "duringService": "You'll feel gentle pulling and twisting as we work through each loc. Some scalp tenderness is normal, especially if your locs are very tight, but should not be painful. Communicate any discomfort immediately.",
+    "aftercare": "Your locs will look noticeably neater and tighter. Avoid washing for 3-4 days to allow the twists to set properly. Scalp may feel slightly tender for a day or two."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization and maintenance expertise",
+    "Trained in multiple twisting and palm rolling techniques",
+    "Expert in all African hair types and textures",
+    "Knowledge of healthy tension levels to prevent damage",
+    "Trusted Roodepoort community loc specialist"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle technique to prevent hairline damage",
+    "Consistent, professional results",
+    "Proper tension - tight but not painful",
+    "Complete customer satisfaction",
+    "Local Roodepoort reliability"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Professional dreadlock twisting service at King Tea Dreadlocks Roodepoort",
+      "caption": "Expert Dreadlock Twisting - King Tea, Cosmo City, Roodepoort"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Well-maintained dreadlocks after professional twisting",
+        "caption": "Fresh retwist results - neat, tight, healthy locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional loctician performing dreadlock maintenance",
+        "caption": "Expert palm rolling technique at King Tea"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beautiful maintained dreadlocks on client",
+        "caption": "Healthy, well-maintained locs - Roodepoort's trusted specialist"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542295297-b22e37e4904f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fresh dreadlock retwist showing neat roots",
+        "caption": "Professional maintenance keeps your locs looking their best"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Regular Dreadlock Twisting is Essential",
+    "Our Professional Twisting Process at Cosmo City",
+    "How Often Should You Retwist Your Locs in Roodepoort?",
+    "King Tea's Expertise in Loc Maintenance",
+    "Serving Roodepoort, Cosmo City & Western Johannesburg",
+    "Dreadlock Twisting FAQs",
+    "Book Your R150 Dreadlock Twist in Roodepoort"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks retwisted in Roodepoort?",
+      "answer": "Most clients need retwisting every 4-6 weeks to maintain neat, healthy locs. This frequency depends on your hair growth rate, loc maturity, and personal preference for neatness. Faster-growing hair may need more frequent maintenance, while slower growth can extend the time between visits. At King Tea in Cosmo City, we'll assess your individual needs and recommend the optimal schedule. Avoid retwisting too frequently (less than 3 weeks) as this can cause thinning and damage."
+    },
+    {
+      "question": "Will frequent twisting damage my dreadlocks or hairline?",
+      "answer": "When done professionally with proper technique and appropriate tension, regular twisting should not cause damage. At King Tea Dreadlocks, we use gentle palm rolling methods that tighten locs without excessive tension that could stress your hairline or cause thinning. The key is avoiding over-tightening and allowing adequate time between retwists (4-6 weeks minimum). DIY twisting often causes more damage than professional service because of improper technique or excessive tension."
+    },
+    {
+      "question": "Can you twist all types of dreadlocks?",
+      "answer": "Yes! At our Roodepoort location, we work with all loc types and installation methods - traditional two-strand twists, interlocked locs, crochet locs, freeform locs, and microlocs. We also maintain locs at all stages from brand new starter locs to decade-old mature locs. Our technique adapts to your specific loc type, hair texture, and maturity stage to provide optimal maintenance."
+    },
+    {
+      "question": "Should I wash my locs before getting them twisted?",
+      "answer": "We can twist clean or dirty locs, but many clients prefer starting with clean locs. If you'd like to wash them first, we offer our R50 washing service which can be combined with twisting. If you wash at home, ensure locs are completely dry before your appointment. Some clients prefer twisting first and washing after, which also works well. We can discuss the best approach for your locs during your visit to our Cosmo City location."
+    },
+    {
+      "question": "How long should I wait to wash my locs after twisting?",
+      "answer": "We recommend waiting 3-4 days after twisting before washing your locs. This allows the twists to set properly and gives the palm rolling time to take effect. Washing too soon can undo some of the tightening work. However, if your locs are very mature (12+ months), they may be stable enough to wash sooner. In Roodepoort's climate, this wait time also helps the twists settle nicely."
+    },
+    {
+      "question": "What's the difference between twisting and retwisting?",
+      "answer": "These terms are often used interchangeably, but technically 'twisting' can refer to the initial installation method for creating locs, while 'retwisting' refers to maintenance on existing locs. At King Tea, our R150 service is maintenance twisting/retwisting for existing dreadlocks - we tighten new growth, address frizz, and maintain your locs' appearance. This is different from initial installation which would be priced differently based on length and hair type."
+    },
+    {
+      "question": "Why is professional twisting better than DIY at home?",
+      "answer": "Professional twisting ensures consistent results, proper tension throughout all locs, and expert assessment of your loc health. At King Tea with our 10+ years experience, we can identify potential problems early (like thinning, combining locs, or weak spots) and address them before they become serious. We also work much faster than DIY attempts and can reach all areas easily, including the back of your head. Our technique prevents common DIY issues like over-tightening, uneven results, and hairline damage."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock twist",
+    "loc retwist",
+    "dreadlock maintenance",
+    "palm rolling",
+    "loc tightening",
+    "professional retwist",
+    "dreadlock upkeep"
+  ],
+
+  "localKeywords": [
+    "dreadlock twist Roodepoort",
+    "loc retwist Roodepoort",
+    "Roodepoort dreadlock maintenance",
+    "Cosmo City retwist",
+    "dreadlock specialist Roodepoort",
+    "loc maintenance Roodepoort",
+    "King Tea Dreadlocks Roodepoort"
+  ],
+
+  "serviceArea": "Roodepoort, Cosmo City, Honeydew, Florida, Northgate, Randburg, Constantia Kloof",
+  "nearbyLandmarks": [
+    "Cosmo City Shopping Centre",
+    "Clearwater Mall",
+    "Northgate Shopping Centre",
+    "Johannesburg Botanical Garden",
+    "Florida Lake"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R150 Dreadlock Twist Now",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {
+      "name": "Sipho T.",
+      "location": "Cosmo City, Roodepoort",
+      "text": "King Tea is the only place I trust with my locs. Been going for 2 years and my locs have never looked better. The retwist is always perfect and R150 is such good value. Right here in our community!",
+      "rating": 5,
+      "service": "Twist"
+    },
+    {
+      "name": "Lerato M.",
+      "location": "Florida",
+      "text": "I was doing my own retwists and damaging my hairline. King Tea fixed everything and now maintains my locs professionally. The difference is incredible. Worth every cent and the drive to Roodepoort!",
+      "rating": 5,
+      "service": "Twist"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Avoid washing locs for 3-4 days after twisting",
+    "Sleep with satin or silk scarf to protect your fresh retwist",
+    "Avoid heavy manipulation for the first few days",
+    "Keep scalp moisturized with light oils if needed",
+    "Don't use heavy products that cause buildup",
+    "Protect locs from excessive moisture for first week",
+    "Schedule your next retwist in 4-6 weeks with King Tea"
+  ],
+
+  "contraindications": [
+    "Severe scalp infections or conditions",
+    "Recent relaxer or chemical treatment (wait 2-3 weeks)",
+    "Extremely damaged or breaking locs (may need repair first)"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "During Johannesburg's dry winter (May-August), your scalp may need extra moisture between retwists. Summer months (November-February) may require more frequent maintenance due to increased sweating and faster growth.",
+  "specialOffers": "Ask about our Wash + Twist combo package for extra savings!",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twisting Service",
+    "description": "Expert dreadlock twisting and retwisting service in Roodepoort, Cosmo City. Professional loc maintenance for R150 in 1 hour.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 Chisnau Crescent, Cosmo City",
+        "addressLocality": "Roodepoort",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "+27747903768"
+    },
+    "areaServed": "Roodepoort, Cosmo City, Honeydew, Florida, and Western Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

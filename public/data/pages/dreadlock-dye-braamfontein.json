@@ -1,0 +1,273 @@
+{
+  "id": "dreadlock-dye-braamfontein",
+  "service": "Dye",
+  "serviceSlug": "dreadlock-dye",
+  "location": "Braamfontein",
+  "locationSlug": "braamfontein",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Dye Braamfontein - Creative Loc Coloring R150",
+  "metaDescription": "Professional dreadlock dyeing in Braamfontein from R150. Bold colors, natural tones, highlights & ombre. 1-hour creative transformation. Book King Tea now!",
+  "heroHeadline": "Dreadlock Dye - Express Yourself with Color in Braamfontein",
+  "heroSubheadline": "Professional Loc Coloring - R150 for 1-Hour Creative Transformation",
+
+  "description": "In Braamfontein's creative and artistic community, expressing your personality through your dreadlocks is a beautiful form of self-expression. At King Tea Dreadlocks, we offer professional loc dyeing services from R150, bringing vibrant colors, natural tones, highlights, or ombre effects to your dreadlocks. Our 1-hour coloring service transforms your locs while maintaining their health and integrity.\n\nWhether you want bold statement colors for Braamfontein's artistic scene, natural brown or blonde tones for a subtle change, creative highlights that catch the light, or trendy ombre effects, we have the expertise to deliver. We use quality hair dyes appropriate for locked hair, ensuring even color distribution and minimal damage. Our experience with all hair textures means we understand how different hair types accept color and can predict results accurately.\n\nStudents and young professionals in Braamfontein love using color to express creativity, celebrate cultural identity, or simply stand out in the crowd. Popular choices include vibrant reds, burgundy, honey blonde, platinum, purple, blue, and creative multicolor combinations. We can match your vision whether you have reference photos or want professional color advice.\n\nImportant note: Dyeing affects hair health, and locs require special consideration. We provide honest consultation about what's possible with your hair type, existing color, and loc condition. We also give detailed aftercare instructions to maintain color vibrancy and loc health. With 10+ years of experience, we balance creative color transformation with responsible hair care.",
+
+  "shortDescription": "Professional dreadlock dyeing service in Braamfontein for R150. Bold creative colors, natural tones, highlights, and ombre effects. Expert 1-hour service for all hair types. Express yourself through color. Maintain loc health while transforming your look. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R150",
+    "priceRange": "R150 - R300",
+    "currency": "ZAR",
+    "pricingNote": "R150 for single color. Complex colors (ombre, highlights, multicolor) cost R200-R300. Bleaching costs extra."
+  },
+
+  "duration": "1 hour (simple colors) to 2 hours (complex)",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Book appointments for coloring services.",
+
+  "benefits": [
+    "Express creativity and personality",
+    "Wide color range available",
+    "Professional quality dyes",
+    "Expert color application",
+    "Minimal loc damage with proper technique",
+    "Natural or bold color options",
+    "Highlights and ombre available",
+    "Affordable starting at R150"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Color Consultation",
+      "description": "We discuss your color vision, show examples, and assess your current hair color and condition. Honest advice about what's achievable and how to maintain color health."
+    },
+    {
+      "step": 2,
+      "title": "Color Preparation",
+      "description": "Professional hair dye is mixed according to your chosen shade. We protect your clothing and prepare your locs for even color distribution."
+    },
+    {
+      "step": 3,
+      "title": "Bleaching (If Required)",
+      "description": "For light colors on dark hair, bleaching may be necessary. We use careful technique to minimize damage while achieving the lightness needed for vibrant color."
+    },
+    {
+      "step": 4,
+      "title": "Dye Application",
+      "description": "Professional application ensuring even color distribution throughout locs. We work systematically to cover all locs thoroughly, paying special attention to roots and tips."
+    },
+    {
+      "step": 5,
+      "title": "Processing Time",
+      "description": "Color is left to process for optimal time (20-45 minutes depending on desired intensity). We monitor carefully to achieve perfect color without over-processing."
+    },
+    {
+      "step": 6,
+      "title": "Rinsing & Aftercare",
+      "description": "Thorough rinsing until water runs clear. We apply color-protecting conditioner if appropriate. Detailed aftercare instructions to maintain color vibrancy and loc health."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Bring reference photos of desired colors. We'll be honest about what's achievable with your hair type and current color.",
+    "preparation": "Come with clean, dry locs. Wear dark clothing as dye may transfer. Appointment length depends on color complexity.",
+    "duringService": "You'll smell the dye and may experience scalp tingling (normal). Processing time varies. Relaxing overall experience.",
+    "aftercare": "Color will be vibrant initially, may fade over weeks. Special care needed to maintain color and loc health. We provide detailed instructions."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Expert in loc-safe coloring techniques",
+    "Trained in color theory and application",
+    "Serving Braamfontein's creative community"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Professional quality dyes",
+    "Even color application",
+    "Honest consultation about expectations",
+    "Aftercare guidance provided"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1625536658536-a94c4349850b?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Creative dreadlock coloring in Braamfontein",
+      "caption": "Expert Dreadlock Dye Service - King Tea Braamfontein"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1702236240794-58dc4c6895e5?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Colorful dyed dreadlocks",
+        "caption": "Bold creative colors for expression"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1725114076972-8bbe826d792b?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional hair coloring",
+        "caption": "Expert color application"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1706629503650-cade709d15e3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Natural tone dyed locs",
+        "caption": "Natural and bold colors available"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1692726485953-5138cee215fe?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Styled colored dreadlocks",
+        "caption": "Transform your look with color"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Popular Dreadlock Color Options in Braamfontein",
+    "Our Professional Loc Dyeing Process",
+    "Natural vs Bold Colors for Locs",
+    "Maintaining Color-Treated Dreadlocks",
+    "Dreadlock Dyeing FAQs",
+    "Book Your Color Transformation in Braamfontein"
+  ],
+
+  "faq": [
+    {
+      "question": "What colors are possible on my natural hair color?",
+      "answer": "On dark African hair (most common in Braamfontein), you can achieve rich colors like burgundy, deep red, purple, blue, and brown tones without bleaching. Vibrant colors (bright red, blue, purple) show well on dark hair. For lighter colors (blonde, platinum, pastel shades), bleaching is required first. We'll honestly assess what's possible during consultation. Bleaching adds cost (R100-150 extra) and more damage risk, so we discuss pros/cons carefully."
+    },
+    {
+      "question": "Will dyeing damage my dreadlocks?",
+      "answer": "All chemical coloring causes some level of damage - this is unavoidable. However, with professional application, quality products, and proper aftercare, damage can be minimized. Single-color dyeing without bleach causes minimal damage. Bleaching causes more damage but may be necessary for light colors. We use techniques that protect loc structure while achieving color transformation. After dyeing, extra moisturizing and gentle care help maintain loc health. Most Braamfontein clients successfully color locs without major issues when following aftercare."
+    },
+    {
+      "question": "How long does dreadlock dye last?",
+      "answer": "Permanent dyes last until hair grows out and is cut (months to years), though color may fade slightly over time especially with washing. Semi-permanent dyes (vibrant fashion colors) fade gradually over 4-8 weeks depending on washing frequency. To maintain vibrancy, use color-safe, sulfate-free shampoos, wash less frequently, and rinse with cool water. Many students in Braamfontein love semi-permanent colors because they can change looks seasonally. We can reapply or change colors as often as every 6-8 weeks."
+    },
+    {
+      "question": "Can I get highlights or ombre on my locs?",
+      "answer": "Yes! Highlights and ombre are popular loc coloring styles. Highlights (R250) involve selectively coloring individual locs or sections for a dimensional look. Ombre (R250-300) creates a gradient from your natural color at roots to lighter/colored tips. Both require bleaching on dark hair. These techniques take longer (1.5-2 hours) than single color and cost more due to complexity. The results are stunning - very popular for Braamfontein's creative community!"
+    },
+    {
+      "question": "Should I wash my locs before or after dyeing?",
+      "answer": "Wash locs 1-2 days before dyeing - clean but not freshly washed. This removes buildup that could interfere with color absorption while maintaining natural scalp oils that protect during coloring. Don't wash the same day as dyeing. After dyeing, wait 3-5 days before washing to allow color to set fully. Then use color-safe, sulfate-free shampoo to maintain vibrancy. We provide specific washing schedules during your appointment."
+    },
+    {
+      "question": "Can I dye my locs multiple colors?",
+      "answer": "Absolutely! Multicolor locs are a creative favorite in Braamfontein's artistic scene. Popular combinations: red and blonde, purple and blue, natural brown with colored tips, rainbow sections. Multicolor work costs R250-300 depending on complexity and time required (up to 2 hours). Bring inspiration photos and we'll create your custom color combination. Perfect for making a bold statement or expressing your unique creative identity!"
+    },
+    {
+      "question": "How much does bleaching cost and is it necessary?",
+      "answer": "Bleaching costs an additional R100-150 depending on how much lightening is needed. It's necessary if you want light colors (blonde, platinum, pastels, bright neon shades) on dark hair. Without bleaching, these colors won't show. Bleaching is most damaging to hair, so we're careful and honest about whether it's worth the risk for your desired look. If your locs are already damaged or weak, we may advise against bleaching. For healthy locs, bleaching is generally safe with proper aftercare."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock dye",
+    "loc coloring",
+    "colored dreadlocks",
+    "loc hair dye",
+    "dreadlock highlights",
+    "ombre locs",
+    "creative loc colors"
+  ],
+
+  "localKeywords": [
+    "dreadlock dye Braamfontein",
+    "loc coloring Braamfontein",
+    "colored locs Johannesburg",
+    "Wits dreadlock dye",
+    "creative hair color Braamfontein",
+    "bold locs Braamfontein",
+    "King Tea coloring"
+  ],
+
+  "serviceArea": "Braamfontein, Wits University, Parktown, Hillbrow, Newtown, Johannesburg CBD",
+  "nearbyLandmarks": [
+    "Wits Art Museum",
+    "44 Stanley Avenue",
+    "Arts on Main (Maboneng)",
+    "Market Theatre",
+    "Constitutional Hill"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Dreadlock Dye - From R150",
+  "ctaSecondary": "WhatsApp Color Inspiration Photos",
+
+  "testimonials": [
+    {
+      "name": "Kgothatso P.",
+      "location": "Braamfontein",
+      "text": "Got burgundy color on my locs and they look AMAZING! The color is so rich and vibrant. King Tea gave great advice and the application was perfect. Love my new look!",
+      "rating": 5,
+      "service": "Dye"
+    },
+    {
+      "name": "Jessica M.",
+      "location": "Wits Student",
+      "text": "Wanted something creative for my art project. Got purple and blue multicolor locs. So many compliments! The color lasted weeks and my locs stayed healthy. Professional work!",
+      "rating": 5,
+      "service": "Dye"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-wash",
+    "twist-and-style",
+    "dreadlock-twist"
+  ],
+
+  "aftercareInstructions": [
+    "Wait 3-5 days before first wash after dyeing",
+    "Use sulfate-free, color-safe shampoo only",
+    "Wash less frequently to maintain color (every 2-3 weeks)",
+    "Rinse with cool water (hot water fades color faster)",
+    "Deep condition regularly to maintain moisture",
+    "Avoid chlorine (swimming pools) which fades color",
+    "Protect from excessive sun exposure",
+    "Expect gradual fading - recolor every 6-8 weeks for vibrancy"
+  ],
+
+  "contraindications": [
+    "Severely damaged or over-processed locs (high risk)",
+    "Active scalp conditions or sensitivities",
+    "Pregnancy (consult doctor first)",
+    "Known allergies to hair dye"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please give notice if you can't make your appointment",
+    "reschedulingPolicy": "Flexible rescheduling available"
+  },
+
+  "seasonalNotes": "Popular before major events, start of school year (January), and spring/summer for bold looks.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Dreadlock Dye Service",
+    "description": "Professional dreadlock coloring and dyeing in Braamfontein. Creative colors, natural tones, highlights and ombre from R150.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "telephone": "074 790 3768",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Braamfontein",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      }
+    },
+    "areaServed": "Braamfontein and surrounding Johannesburg areas",
+    "offers": {
+      "@type": "Offer",
+      "price": "150",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

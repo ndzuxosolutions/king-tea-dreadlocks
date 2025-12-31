@@ -1,0 +1,277 @@
+{
+  "id": "dreadlock-wash-soweto",
+  "service": "Wash",
+  "serviceSlug": "dreadlock-wash",
+  "location": "Soweto",
+  "locationSlug": "soweto",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+
+  "pageTitle": "Dreadlock Wash Soweto - Professional Loc Cleansing R50 | King Tea",
+  "metaDescription": "Expert dreadlock washing in Soweto from R50. Fresh, clean locs in 30 mins. Residue-free products, scalp massage included. Serving South Africa's largest township. Book now!",
+
+  "heroHeadline": "Professional Dreadlock Wash Service in Soweto",
+  "heroSubheadline": "Keep Your Locs Fresh & Healthy - Only R50 for 30 Minutes",
+
+  "description": "Maintaining clean and healthy dreadlocks is essential for their longevity and appearance, especially in Soweto's vibrant, active community. At King Tea Dreadlocks, we bring professional dreadlock washing services to Soweto residents who understand the importance of proper loc care.\n\nOur expert stylists specialize in the unique needs of dreadlocks, using techniques that thoroughly cleanse your locs without causing damage or loosening. We understand that Soweto's dusty environment and active lifestyle mean your locs work hard - our washing service removes buildup, dirt, and environmental pollutants while preserving the integrity of your carefully cultivated dreadlocks.\n\nUnlike regular hair washing, dreadlock cleansing requires specific methods to prevent unraveling. We use gentle, residue-free shampoos specifically formulated for dreadlocks that won't leave behind wax or buildup. Our washing process includes a relaxing scalp massage to promote healthy hair growth and circulation, ensuring your scalp remains clean and free from dandruff.\n\nWith over 10 years of experience serving Johannesburg's diverse communities, we're proud to bring our expertise to Soweto. Whether you're maintaining established locs or caring for newer dreadlocks, our washing service is an essential part of your loc care routine. Regular professional washing helps prevent odor, removes township dust and grime, and keeps your locs looking and feeling their best.",
+
+  "shortDescription": "Professional dreadlock washing in Soweto for just R50. Expert cleansing in 30 minutes using residue-free products. Keep your locs fresh, clean, and healthy. Scalp massage included. Convenient service for Soweto residents. Book King Tea Dreadlocks today.",
+
+  "pricing": {
+    "basePrice": "R50",
+    "priceRange": "R50",
+    "currency": "ZAR",
+    "pricingNote": "Fixed price for standard wash service. Combination packages available."
+  },
+
+  "duration": "30 minutes",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended for Soweto visits.",
+
+  "benefits": [
+    "Affordable R50 price - accessible for Soweto community",
+    "Removes dust, buildup and environmental pollutants",
+    "Prevents odor and keeps locs fresh in township environment",
+    "Promotes healthy scalp and hair growth",
+    "Uses residue-free, loc-safe shampoo",
+    "Includes relaxing scalp massage",
+    "Maintains loc structure and tightness",
+    "Quick 30-minute service fits busy schedules",
+    "Professional service from experienced loctician"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Consultation & Assessment",
+      "description": "We examine your locs to identify any specific needs, buildup areas, or scalp concerns. This helps us tailor the washing process to your individual requirements and lifestyle."
+    },
+    {
+      "step": 2,
+      "title": "Pre-Wash Preparation",
+      "description": "Your locs are carefully sectioned and prepared for washing. We check for any areas requiring special attention and ensure all locs are accessible for thorough cleansing."
+    },
+    {
+      "step": 3,
+      "title": "Gentle Shampooing",
+      "description": "Using residue-free, loc-safe shampoo, we carefully wash each section of your dreadlocks. The shampoo penetrates deep into the locs to remove dirt, dust, oil, and buildup while maintaining their structure."
+    },
+    {
+      "step": 4,
+      "title": "Scalp Massage",
+      "description": "We perform a relaxing scalp massage to promote circulation, stimulate hair growth, and ensure your scalp is thoroughly cleansed and free from flakes or irritation."
+    },
+    {
+      "step": 5,
+      "title": "Thorough Rinsing",
+      "description": "Your locs are rinsed completely to remove all shampoo and loosened debris. We ensure no residue remains, as this is crucial for maintaining healthy, clean dreadlocks in Soweto's environment."
+    },
+    {
+      "step": 6,
+      "title": "Drying & Aftercare Advice",
+      "description": "Locs are gently squeezed to remove excess water and prepared for air drying. We provide specific aftercare advice for Soweto's climate and lifestyle."
+    }
+  ],
+
+  "whatToExpect": {
+    "consultation": "Brief assessment of your loc condition and discussion of any concerns specific to living in Soweto's environment.",
+    "preparation": "Your hair will be sectioned for easy access. Wear comfortable clothing as you'll be seated for about 30 minutes.",
+    "duringService": "Relaxing experience with gentle handling of your locs. You may feel slight pulling during sectioning but the process should be comfortable.",
+    "aftercare": "Your locs will feel lighter and fresher. Allow 4-8 hours for air drying depending on thickness. Perfect for Soweto's sunny climate."
+  },
+
+  "qualifications": [
+    "10+ years dreadlock specialization",
+    "Trained in multiple loc maintenance techniques",
+    "Expert in all African hair types and textures",
+    "Knowledge of loc-safe products",
+    "Experience serving diverse Johannesburg communities"
+  ],
+
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": [
+    "Gentle handling to prevent loc damage",
+    "Residue-free shampooing",
+    "Satisfaction guaranteed",
+    "Professional service every time",
+    "Respect for your loc journey"
+  ],
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1489980557514-251d61e3eeb6?ixlib=rb-4.1.0&w=1920&q=80",
+      "alt": "Professional dreadlock washing service in Soweto",
+      "caption": "Expert Loc Washing - King Tea Dreadlocks Serving Soweto"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1606459249576-f00b2e5e0917?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Man with healthy dreadlocks in black tank top",
+        "caption": "Healthy, well-maintained locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625536658395-2bd89a631e37?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Person with clean fresh dreadlocks",
+        "caption": "Fresh, clean locs after professional wash"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1676293038867-84ee4e09c24b?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Professional loctician working on client's hair",
+        "caption": "Expert care for your locs"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.1.0&w=1200&q=80",
+        "alt": "Close-up of healthy dreadlocks",
+        "caption": "Residue-free, healthy locs"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Professional Dreadlock Washing Matters in Soweto",
+    "Our Loc-Safe Washing Process",
+    "Benefits of Regular Dreadlock Maintenance",
+    "What Makes King Tea Different for Soweto Residents",
+    "Caring for Locs in Soweto's Environment",
+    "Dreadlock Washing FAQs",
+    "Book Your Dreadlock Wash in Soweto Today"
+  ],
+
+  "faq": [
+    {
+      "question": "How often should I get my dreadlocks professionally washed in Soweto?",
+      "answer": "We recommend professional washing every 4-6 weeks for Soweto residents. Given the township's dusty environment and active lifestyle, regular professional washing is especially important. If you work outdoors, play sports, or are frequently exposed to dust and pollution, monthly washes will help maintain healthy, fresh-smelling locs. Between professional washes, you can rinse with water, but avoid over-washing which can weaken new locs."
+    },
+    {
+      "question": "Will washing my dreadlocks cause them to unravel?",
+      "answer": "No, not when done professionally by King Tea Dreadlocks. Our expert technique and loc-safe products are specifically designed to cleanse without loosening your dreadlocks. We use gentle squeezing motions rather than rubbing, and our residue-free shampoo won't create slippage. Mature locs are quite stable during washing. For newer locs, we take extra care to maintain their structure while still providing thorough cleansing."
+    },
+    {
+      "question": "What products do you use for dreadlock washing?",
+      "answer": "We use premium, residue-free shampoos specifically formulated for dreadlocks. These products contain no wax, heavy oils, or conditioning agents that could create buildup inside your locs. Our shampoos are pH-balanced to cleanse effectively while maintaining scalp health. This is especially important in Soweto's environment where dust and pollutants can accumulate. We avoid products with silicones, sulfates, or heavy fragrances."
+    },
+    {
+      "question": "Is R50 really the full price for dreadlock washing?",
+      "answer": "Yes! R50 is our complete, fixed price for a standard dreadlock wash service. We believe in making professional loc care accessible to everyone in Soweto and throughout Johannesburg. This includes residue-free shampooing, scalp massage, thorough rinsing, and aftercare advice. The price doesn't vary based on hair length or thickness for this basic service. We offer transparent, affordable pricing because healthy locs should be accessible to all."
+    },
+    {
+      "question": "Do you come to Soweto or do I need to travel?",
+      "answer": "We serve Soweto residents at our studios in Roodepoort and Kensington, both easily accessible from Soweto via taxi or car. While we don't currently offer mobile services in Soweto, our locations are convenient and worth the journey for professional loc care. Call or WhatsApp 074 790 3768 to book your appointment and get directions."
+    },
+    {
+      "question": "How long does it take for dreadlocks to dry after washing?",
+      "answer": "Drying time varies based on loc thickness and length. Thin or medium locs typically dry in 4-6 hours with air drying. Thick or very mature locs can take 6-12 hours or longer. Fortunately, Soweto's sunny climate is perfect for air drying your locs naturally. We recommend sitting in sunlight or using a fan to speed drying. Avoid going to bed with wet locs as this can cause mildew odor."
+    },
+    {
+      "question": "Can you wash dreadlocks of any age or type?",
+      "answer": "Absolutely! We wash dreadlocks at all stages - from brand new starter locs to decade-old mature locs. We work with all installation methods including twist, crochet, interlocking, freeform, and microlocs. Our technique adjusts based on your loc age, hair texture, and specific needs. Having served Johannesburg's diverse communities for over 10 years, we understand all hair types and loc styles popular in Soweto."
+    }
+  ],
+
+  "keywords": [
+    "dreadlock wash",
+    "loc washing",
+    "professional dreadlock care",
+    "loc cleansing",
+    "dreadlock maintenance",
+    "residue-free shampoo",
+    "loc scalp care",
+    "affordable loc care"
+  ],
+
+  "localKeywords": [
+    "dreadlock wash Soweto",
+    "loc care Soweto",
+    "Soweto dreadlock specialist",
+    "dreadlocks Soweto township",
+    "Soweto loc maintenance",
+    "King Tea Dreadlocks Soweto",
+    "affordable dreadlock wash Johannesburg"
+  ],
+
+  "serviceArea": "Soweto, Diepkloof, Orlando, Meadowlands, Dobsonville, Kliptown, Pimville, surrounding townships",
+  "nearbyLandmarks": [
+    "Baragwanath Hospital",
+    "Soweto Towers",
+    "Vilakazi Street",
+    "FNB Stadium",
+    "Maponya Mall",
+    "Hector Pieterson Museum"
+  ],
+
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your Dreadlock Wash - R50",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+
+  "testimonials": [
+    {
+      "name": "Thabo M.",
+      "location": "Soweto, Orlando East",
+      "text": "Best loc wash I've had! King Tea knows how to handle locs properly. My dreads feel so fresh and clean, and the price is perfect. I come every month now!",
+      "rating": 5,
+      "service": "Wash"
+    },
+    {
+      "name": "Zanele K.",
+      "location": "Soweto, Diepkloof",
+      "text": "As someone living in Soweto, keeping my locs clean from dust is important. King Tea's washing service is affordable and professional. The scalp massage is amazing too!",
+      "rating": 5,
+      "service": "Wash"
+    }
+  ],
+
+  "relatedServices": [
+    "dreadlock-twist",
+    "twist-and-style",
+    "dreadlock-repair"
+  ],
+
+  "aftercareInstructions": [
+    "Allow locs to air dry completely before sleeping (4-12 hours)",
+    "Sit in Soweto's sunshine to speed natural drying",
+    "Avoid applying heavy products immediately after washing",
+    "Don't re-twist or palm roll for at least 24 hours",
+    "Keep locs loose and separated while drying to prevent mildew",
+    "Schedule your next professional wash in 4-6 weeks"
+  ],
+
+  "contraindications": [
+    "Active scalp infections (seek medical treatment first)",
+    "Severe scalp sensitivity or open wounds",
+    "Brand new locs (less than 1 week old) - consult first"
+  ],
+
+  "bookingInfo": {
+    "depositRequired": false,
+    "depositAmount": "N/A",
+    "cancellationPolicy": "Please provide 24 hours notice for cancellations",
+    "reschedulingPolicy": "Reschedule up to 4 hours before appointment without penalty"
+  },
+
+  "seasonalNotes": "Johannesburg's dry winter months (May-August) may require more frequent washing to address dry scalp. In summer (November-February), Soweto's dust and increased sweating may require more regular maintenance.",
+  "specialOffers": "",
+
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Wash Service in Soweto",
+    "description": "Expert dreadlock washing service for Soweto residents using residue-free products. Includes scalp massage and thorough cleansing for healthy locs.",
+    "provider": {
+      "@type": "LocalBusiness",
+      "name": "King Tea Dreadlocks",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Soweto",
+        "addressRegion": "Gauteng",
+        "addressCountry": "ZA"
+      },
+      "telephone": "074 790 3768"
+    },
+    "areaServed": "Soweto and Greater Johannesburg",
+    "offers": {
+      "@type": "Offer",
+      "price": "50",
+      "priceCurrency": "ZAR"
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "dreadlock-twist-alexandra",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Alexandra",
+  "locationSlug": "alexandra",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Twist Alexandra - Expert Retwisting R150 | King Tea",
+  "metaDescription": "Professional dreadlock twisting in Alexandra from R150. Maintain tight, neat locs in 1 hour. Expert retwisting. Serving Alex township. Book 074 790 3768!",
+  "heroHeadline": "Expert Dreadlock Twist Service in Alexandra",
+  "heroSubheadline": "Keep Your Locs Tight & Neat - R150 for 1 Hour",
+  "description": "Maintaining dreadlocks requires regular twisting to keep them tight and professional-looking. At King Tea Dreadlocks, we provide expert retwisting services for Alexandra residents who take pride in their locs.\n\nOur professional technique addresses new growth at roots, tightens loose areas, and ensures uniform maturation. For Alexandra's active, densely populated community, regular twisting prevents locs from combining and maintains their shape whether you're working, studying, or socializing.\n\nWith over 10 years experience, we understand African hair and how it locks. Our method is thorough yet gentle, providing tension needed to maintain structure without causing breakage. Serving Alexandra, East Bank, Far East Bank and surrounding areas, we make professional loc maintenance accessible at R150.",
+  "shortDescription": "Professional dreadlock twisting in Alexandra for R150. Expert 1-hour retwisting service. Maintains tight, neat locs. Affordable for Alex township. Book King Tea - 074 790 3768.",
+  "pricing": {"basePrice": "R150", "priceRange": "R150", "currency": "ZAR", "pricingNote": "Fixed price for standard twist service."},
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM.",
+  "benefits": ["Affordable R150 for Alex residents", "Maintains professional appearance", "Prevents loc combining", "Promotes uniform maturation", "Addresses new root growth", "Gentle technique", "Quick 1-hour service", "Expert care", "All loc types welcome"],
+  "process": [
+    {"step": 1, "title": "Loc Assessment", "description": "Examine locs to assess condition and determine best approach."},
+    {"step": 2, "title": "Sectioning & Preparation", "description": "Systematically section locs to ensure every dread is addressed."},
+    {"step": 3, "title": "Root Twisting", "description": "Professional palm rolling and twisting technique at roots."},
+    {"step": 4, "title": "Full Loc Maintenance", "description": "Work down each loc for uniform tightness."},
+    {"step": 5, "title": "Product Application", "description": "Apply loc-safe products for shine and control."},
+    {"step": 6, "title": "Final Styling & Advice", "description": "Style as desired and provide maintenance guidance."}
+  ],
+  "whatToExpect": {"consultation": "Discussion of loc journey and concerns.", "preparation": "Come with dry, clean locs if possible.", "duringService": "Some tension during twisting but shouldn't be painful.", "aftercare": "Locs feel tighter, look neater. Avoid washing 1-2 weeks."},
+  "qualifications": ["10+ years dreadlock specialization", "Expert in African hair", "Trained in retwisting techniques", "Knowledge of loc development"],
+  "yearsExperience": "10+ years specializing in dreadlocks",
+  "guarantees": ["Professional retwisting", "Gentle technique", "Consistent results", "Satisfaction guaranteed"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1551493923-9a1b98921caa?ixlib=rb-4.1.0&w=1920&q=80", "alt": "Professional dreadlock twisting in Alexandra", "caption": "Expert Twisting - King Tea Alexandra"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1625536658679-42d76fd167c0?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Well-maintained locs", "caption": "Tight, neat locs"},
+      {"url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Professionally twisted dreadlocks", "caption": "Professional maintenance"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Beautiful maintained locs", "caption": "Healthy, strong locs"},
+      {"url": "https://images.unsplash.com/photo-1730922017956-b5cd14dba480?ixlib=rb-4.1.0&w=1200&q=80", "alt": "Fresh twist", "caption": "Fresh professional twist"}
+    ]
+  },
+  "h2Headings": ["Why Regular Twisting is Essential", "Professional Retwisting Process", "Benefits of Expert Maintenance", "How Often to Twist Locs", "Twist vs Retwist Explained", "FAQs for Alexandra Residents", "Book Your Twist in Alexandra"],
+  "faq": [
+    {"question": "How often should I retwist living in Alexandra?", "answer": "Every 4-6 weeks for optimal health and appearance. Alexandra residents with faster growth may come every 3-4 weeks for consistently neat locs."},
+    {"question": "Will frequent twisting damage locs?", "answer": "Professional twisting every 4-6 weeks won't cause damage. We use appropriate tension without stressing scalp or hairline."},
+    {"question": "Difference between R150 Twist and R200 Twist & Style?", "answer": "R150 Twist is maintenance only. R200 Twist & Style includes maintenance PLUS creative styling like updos or braids."},
+    {"question": "Can you twist all loc types?", "answer": "Yes! We work with traditional locs, two-strand twists, interlocked locs, freeform, sisterlocks, and microlocs."},
+    {"question": "Should I wash before getting twisted?", "answer": "Ideally wash 2-3 days before appointment. Avoid washing day-of as wet locs don't hold the twist well."}
+  ],
+  "keywords": ["dreadlock twist", "loc retwisting", "dreadlock maintenance", "professional loc care", "root twisting"],
+  "localKeywords": ["dreadlock twist Alexandra", "loc retwisting Alexandra", "Alexandra loctician", "Alex township locs", "King Tea Alexandra"],
+  "serviceArea": "Alexandra, East Bank, Far East Bank, Wynberg, Marlboro, surrounding areas",
+  "nearbyLandmarks": ["Alexandra Mall", "Eastgate Shopping Centre", "Alex FM", "Alexandra Stadium", "Pan Africa Mall"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Dreadlock Twist - R150",
+  "ctaSecondary": "WhatsApp to Schedule",
+  "testimonials": [
+    {"name": "Thabo S.", "location": "Alexandra, East Bank", "text": "King Tea's retwisting is always perfect! My locs stay neat and tight. Best loctician serving Alexandra!", "rating": 5, "service": "Twist"},
+    {"name": "Ntombi L.", "location": "Alexandra, Far East Bank", "text": "I've been going to King Tea for 2 years. The twists are professional and my locs are healthy. Definitely recommend to all Alex residents!", "rating": 5, "service": "Twist"}
+  ],
+  "relatedServices": ["dreadlock-wash", "twist-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["Avoid washing 1-2 weeks after retwist", "Sleep with satin/silk scarf", "Avoid heavy manipulation", "Use light oil on scalp if needed", "Don't palm roll excessively", "Schedule next retwist in 4-6 weeks"],
+  "contraindications": ["Scalp infections", "Recent chemical treatments (wait 2 weeks)", "Extremely fragile locs"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice required", "reschedulingPolicy": "Reschedule up to 4 hours before"},
+  "seasonalNotes": "Winter (May-August) may require less frequent washing between retwists. Summer may see faster growth.",
+  "specialOffers": "",
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Professional Dreadlock Twisting in Alexandra",
+    "description": "Expert dreadlock retwisting for Alexandra residents. Maintains tight, neat locs with professional care.",
+    "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Alexandra", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "074 790 3768"},
+    "areaServed": "Alexandra and Greater Johannesburg",
+    "offers": {"@type": "Offer", "price": "150", "priceCurrency": "ZAR"}
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "dreadlock-twist-kensington",
+  "service": "Twist",
+  "serviceSlug": "dreadlock-twist",
+  "location": "Kensington",
+  "locationSlug": "kensington",
+  "serviceNiche": "Dreadlock Specialist",
+  "businessName": "King Tea Dreadlocks",
+  "pageTitle": "Dreadlock Twist Kensington - King Tea | Expert Retwist R150 Near You",
+  "metaDescription": "Professional dreadlock twisting in Kensington from R150. King Tea serving Kensington - expert loc maintenance in 1 hour. Tight, fresh locs. Book today!",
+  "heroHeadline": "Expert Dreadlock Twisting Service in Kensington",
+  "heroSubheadline": "King Tea Dreadlocks Serving Kensington - R150 for Professional Loc Maintenance",
+  "description": "Maintain tight, neat, and healthy dreadlocks with King Tea Dreadlocks' professional twisting service, proudly serving the Kensington community! With over 10 years of dreadlock expertise and convenient accessibility for Kensington residents, we're your trusted eastern Johannesburg loc maintenance specialists.\n\nRegular twisting is essential for keeping your dreadlocks looking their best and maintaining their structure. Our expert locticians use proven techniques to tighten new growth at the roots, address frizz, and ensure your locs continue maturing properly. Whether you have traditional locs, two-strand twists, or interlocked dreadlocks, we have the expertise to maintain them beautifully.\n\nDuring your 1-hour twisting session, we carefully work through each individual loc, palm rolling and twisting to encourage proper locking and a neat appearance. We assess your locs for any areas needing extra attention, address frizz, and ensure consistent tightness throughout. Our technique promotes healthy loc development while preventing excessive tension that could damage your hairline.\n\nServing Kensington, Fairview, Bez Valley, Jeppe, Observatory, and surrounding eastern Johannesburg areas, we understand the importance of regular loc maintenance. Most clients need retwisting every 4-6 weeks. At just R150 for professional service, we make quality dreadlock care affordable and accessible to the entire eastern Johannesburg community.",
+  "shortDescription": "Professional dreadlock twisting in Kensington for R150. King Tea Dreadlocks serves Kensington with expert loc maintenance in 1 hour. Keep locs tight, neat, and healthy. Over 10 years serving eastern Johannesburg!",
+  "pricing": {"basePrice": "R150", "priceRange": "R150", "currency": "ZAR", "pricingNote": "Fixed price for standard twist. Ask about packages."},
+  "duration": "1 hour",
+  "availability": "Monday to Saturday, 9 AM - 6 PM. Appointments recommended.",
+  "benefits": ["Tightens new growth", "Addresses frizz professionally", "Promotes healthy maturation", "Expert palm rolling", "Consistent professional results", "Affordable at R150", "Suitable for all loc types", "Serving Kensington area", "Over 10 years expertise"],
+  "process": [
+    {"step": 1, "title": "Loc Assessment", "description": "We examine your locs to assess condition and identify areas needing extra attention."},
+    {"step": 2, "title": "Preparation & Sectioning", "description": "Careful sectioning ensures systematic work through each loc."},
+    {"step": 3, "title": "Root Tightening", "description": "Expert palm rolling technique tightens new growth at roots."},
+    {"step": 4, "title": "Frizz Management", "description": "Address frizzy or loose hairs for neat appearance."},
+    {"step": 5, "title": "Shape Refinement", "description": "Each loc shaped for proper cylindrical form."},
+    {"step": 6, "title": "Final Inspection", "description": "Quality check and personalized aftercare advice."}
+  ],
+  "whatToExpect": {"consultation": "Discussion about your loc journey and maintenance needs.", "preparation": "Come with dry locs. Wear comfortable clothing for 1 hour.", "duringService": "Gentle pulling and twisting. Some scalp tenderness is normal.", "aftercare": "Locs will look tighter. Avoid washing for 3-4 days."},
+  "qualifications": ["10+ years specialization", "Multiple twisting techniques", "Expert in all hair types", "Healthy tension knowledge"],
+  "yearsExperience": "10+ years",
+  "guarantees": ["Gentle technique", "Consistent results", "Proper tension", "Customer satisfaction"],
+  "images": {
+    "heroImage": {"url": "https://images.unsplash.com/photo-1535146981003-d37e3e2428c3?ixlib=rb-4.0.3&w=1920&q=80", "alt": "Professional dreadlock twisting in Kensington", "caption": "Expert Twisting - King Tea, Serving Kensington"},
+    "gallery": [
+      {"url": "https://images.unsplash.com/photo-1492681958267-2bf4c22a7e71?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Fresh retwist results", "caption": "Neat, tight, healthy locs"},
+      {"url": "https://images.unsplash.com/photo-1653263170120-573922b5b820?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Professional maintenance", "caption": "Expert palm rolling"},
+      {"url": "https://images.unsplash.com/photo-1635627091599-aedcf8241102?ixlib=rb-4.0.3&w=1200&q=80", "alt": "Maintained dreadlocks", "caption": "Professional loc care"}
+    ]
+  },
+  "h2Headings": ["Why Regular Twisting is Essential", "Our Professional Process", "How Often to Retwist in Kensington", "King Tea's Expertise", "Serving Eastern Johannesburg", "Twisting FAQs", "Book Your R150 Retwist"],
+  "faq": [
+    {"question": "How often should I retwist?", "answer": "Every 4-6 weeks depending on hair growth rate and personal preference. We'll recommend the optimal schedule for you."},
+    {"question": "Will twisting damage my hairline?", "answer": "Not with professional technique and proper tension. We use gentle palm rolling that tightens without excessive stress."},
+    {"question": "Do you serve Kensington residents?", "answer": "Yes! We proudly serve Kensington, Fairview, Bez Valley, and all eastern Johannesburg areas. Call 074 790 3768 to book."}
+  ],
+  "keywords": ["dreadlock twist", "loc retwist", "dreadlock maintenance", "palm rolling"],
+  "localKeywords": ["dreadlock twist Kensington", "loc retwist Kensington", "Kensington dreadlock maintenance", "King Tea Kensington"],
+  "serviceArea": "Kensington, Fairview, Bez Valley, Jeppe, Observatory, Bedfordview, Troyeville, Eastern Johannesburg",
+  "nearbyLandmarks": ["Ellis Park Stadium", "Eastgate Shopping Centre", "Kensington Ridge"],
+  "ctaPhone": "074 790 3768",
+  "ctaWhatsApp": "074 790 3768",
+  "ctaText": "Book Your R150 Twist Now",
+  "ctaSecondary": "WhatsApp for Quick Booking",
+  "testimonials": [
+    {"name": "Thabo N.", "location": "Kensington", "text": "King Tea's retwists are always perfect! Convenient for Kensington residents. R150 for quality work is amazing!", "rating": 5, "service": "Twist"}
+  ],
+  "relatedServices": ["dreadlock-wash", "twist-and-style", "dreadlock-repair"],
+  "aftercareInstructions": ["Avoid washing 3-4 days", "Sleep with satin scarf", "Avoid heavy manipulation", "Keep scalp moisturized", "Schedule next retwist in 4-6 weeks"],
+  "contraindications": ["Severe scalp infections", "Recent chemical treatment", "Extremely damaged locs"],
+  "bookingInfo": {"depositRequired": false, "depositAmount": "N/A", "cancellationPolicy": "24 hours notice", "reschedulingPolicy": "Reschedule up to 4 hours before"},
+  "seasonalNotes": "Winter may need extra scalp moisture. Summer may require more frequent maintenance.",
+  "specialOffers": "Ask about Wash + Twist combo!",
+  "schema": {"@context": "https://schema.org", "@type": "Service", "name": "Professional Dreadlock Twisting", "description": "Expert dreadlock twisting in Kensington for R150 in 1 hour.", "provider": {"@type": "LocalBusiness", "name": "King Tea Dreadlocks", "address": {"@type": "PostalAddress", "addressLocality": "Kensington", "addressRegion": "Gauteng", "addressCountry": "ZA"}, "telephone": "+27747903768"}, "areaServed": "Kensington and Eastern Johannesburg", "offers": {"@type": "Offer", "price": "150", "priceCurrency": "ZAR"}}
+}
